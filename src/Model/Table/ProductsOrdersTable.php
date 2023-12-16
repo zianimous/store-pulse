@@ -120,4 +120,22 @@ class ProductsOrdersTable extends Table
 
         return $rules;
     }
+
+    public function getTotalSalesAndTurnover() 
+    {
+        $ordersproducts = $this->find('all')->toArray();
+        $totalSales = 0;
+        $totalTurnOver = 0;
+        foreach ($ordersproducts as $ordersproduct ) {
+            $totalPmp = $ordersproduct->pmp * $ordersproduct->quantity;
+            $opTurnOver = $ordersproduct->ttc - $totalPmp;
+            $totalSales += $ordersproduct->ttc;
+            $totalTurnOver += $opTurnOver;
+
+        }
+        return [
+            'totalSales' => $totalSales,
+            'totalTurnOver' => $totalTurnOver,
+        ];
+    }
 }

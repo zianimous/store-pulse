@@ -17,8 +17,10 @@ class DashboardController extends AppController
     public function index()
     {
         $productsTable = $this->fetchTable('Products');
+        $productsOrdersTable = $this->fetchTable('ProductsOrders');
         $stockValue = $productsTable->getStockValue();
-        $this->set(compact('stockValue'));
+        $totalSales = $productsOrdersTable->getTotalSalesAndTurnover();
+        $this->set(compact('stockValue', 'totalSales'));
     }
 
 }

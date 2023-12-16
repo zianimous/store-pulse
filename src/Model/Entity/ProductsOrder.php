@@ -13,6 +13,7 @@ use Cake\ORM\Entity;
  * @property int $product_id
  * @property int $quantity
  * @property int $pmp
+ * @property int $unit_price
  * @property int $ht
  * @property int $tva
  * @property int $ttc
@@ -38,6 +39,7 @@ class ProductsOrder extends Entity
         'product_id' => true,
         'quantity' => true,
         'pmp' => true,
+        'unit_price' => true,
         'ht' => true,
         'tva' => true,
         'ttc' => true,

@@ -34,9 +34,9 @@ $(document).ready(function () {
             // Add Edit and Delete buttons as FontAwesome icons in a single "Actions" column
             var actionsColumnIndex = columns.indexOf('actions');
 
-            var editIcon = '<a href="<?= $this->Url->build(['action' => 'edit']) ?>/' + data.id + '" class="btn btn-info btn-sm"><i class="fas fa-edit"></i></a>';
-            var viewIcon = '<a href="<?= $this->Url->build(['action' => 'view']) ?>/' + data.id + '" class="btn btn-warning btn-sm"><i class="fas fa-eye"></i></a>';
-            var deleteIcon = '<a href="<?= $this->Url->build(['action' => 'delete']) ?>/' + data.id + '" class="btn btn-danger btn-sm" onclick="return confirm(\'Are you sure you want to delete?\')"><i class="fas fa-trash"></i></a>';
+            var editIcon = '<a href="<?= $this->Url->build(['action' => 'edit']) ?>/' + data.id + '" class="btn btn-outline-info btn-sm"><i class="fas fa-edit"></i></a>';
+            var viewIcon = '<a href="<?= $this->Url->build(['action' => 'view']) ?>/' + data.id + '" class="btn btn-outline-warning btn-sm"><i class="fas fa-eye"></i></a>';
+            var deleteIcon = '<a href="<?= $this->Url->build(['action' => 'delete']) ?>/' + data.id + '" class="btn btn-outline-danger btn-sm" onclick="return confirm(\'Are you sure you want to delete?\')"><i class="fas fa-trash"></i></a>';
 
             // Combine icons into the "Actions" column
             var actionsColumnHtml = editIcon + ' ' + viewIcon + ' ' + deleteIcon;

@@ -34,8 +34,9 @@ class PosController extends AppController
         $this->viewBuilder()->setLayout('pos');
         $categories = $this->ProductCategories->find('list', limit: 200)->all();
         $brands = $this->ProductBrands->find('list', limit: 200)->all();
-        $products = $this->Products->find('all', limit: 30)->toArray();
-        $this->set(compact('brands', 'categories', 'products'));
+        $products = $this->Products->find('all', limit: 20)->toArray();
+        $productsList = $this->Products->getProductsListWithBrandsAndModelAndCatgories();
+        $this->set(compact('brands', 'categories', 'products', 'productsList'));
     }
 
     /**
@@ -139,15 +140,16 @@ class PosController extends AppController
             $saved = 0;
             foreach ($sales['selectedProducts'] as $sale) {
                 $newOrderProduct = $this->ProductsOrders->newEmptyEntity();
+                $product = $this->Products->get($sale['productId']);
                 $newOrderProduct->order_id = $result->id;
                 $newOrderProduct->product_id = $sale['productId'];
                 $newOrderProduct->quantity = floatval($sale['quantity']);
-                $newOrderProduct->pmp = floatval($sale['price']);
+                $newOrderProduct->pmp = floatval(!empty($product->pmp) ? $product->pmp : $product->last_buy_price);
+                $newOrderProduct->unit_price = floatval($sale['price']);
                 $newOrderProduct->tva = 0;
                 $newOrderProduct->ht = floatval($sale['price']) * floatval($sale['quantity']);
                 $newOrderProduct->ttc = floatval($sale['price']) * floatval($sale['quantity']);
                 if ($this->ProductsOrders->save($newOrderProduct)) {
-                    $product = $this->Products->get($sale['productId']);
                     $product->quantity -= floatval($sale['quantity']);
                     $this->Products->save($product);
                     $saved ++;

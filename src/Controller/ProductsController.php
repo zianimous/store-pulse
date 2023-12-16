@@ -148,6 +148,7 @@ class ProductsController extends AppController
         $products = $this->Products->find('all');
         $categoryId = $this->getRequest()->getData('categoryId');
         $brandId = $this->getRequest()->getData('brandId');
+        $productId = $this->getRequest()->getData('productId');
         if (!empty($categoryId)) {
             $products->where([
                 'category_id' => $categoryId
@@ -156,6 +157,11 @@ class ProductsController extends AppController
         if (!empty($brandId)) {
             $products->where([
                 'brand_id' => $brandId
+            ]);
+        }
+        if (!empty($productId)) {
+            $products->where([
+                'Products.id' => $productId
             ]);
         }
         $this->response = $this->response->withType('application/json')

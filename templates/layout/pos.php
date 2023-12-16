@@ -71,8 +71,8 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index'])?>" >
-                            <i class="fas fa-cash-register"></i>
+                            <a class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Dashboard', 'action' => 'index'])?>" >
+                            <i class="fas fa-times-circle"></i>
                                 <!-- Counter - Alerts -->
                             </a>
                         </li>
@@ -221,7 +221,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <!-- End of Topbar -->
 
                 <!-- Begin Page Content -->
-                <div class="container-fluid">
+                <div class="container-fluid ">
                     <?= $this->Flash->render() ?>
                     <?= $this->fetch('content') ?>
                 </div>

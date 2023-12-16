@@ -157,4 +157,16 @@ class ProductsTable extends Table
         return $stockValue;
     }
 
+    function getProductsListWithBrandsAndModelAndCatgories() {
+        $products = $this->find('all')->contain(['ProductBrands', 'ProductCategories'])->toArray();
+        $productsList = [];
+        foreach ($products as $product) {
+            $productsList[$product->id] = !empty($product->product_category) ? $product->product_category->category_name . " " : "";
+            $productsList[$product->id] .= !empty($product->product_brand) ? $product->product_brand->brand_name . " ": "";
+            $productsList[$product->id] .= $product->name;
+        }
+
+        return $productsList;
+    }
+
 }

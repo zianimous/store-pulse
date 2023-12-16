@@ -73,5 +73,5 @@ class ProductCategoriesTable extends Table
 
         return $validator;
     }
-
+    
 }
