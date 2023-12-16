@@ -1,0 +1,173 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Controller;
+
+/**
+ * Products Controller
+ *
+ * @property \App\Model\Table\ProductsTable $Products
+ */
+class ProductsController extends AppController
+{
+    /**
+     * Index method
+     *
+     * @return \Cake\Http\Response|null|void Renders view
+     */
+    public function index()
+    {
+        $columns = $this->DataTableUtility->getTableColumns('Products');
+        $columns = array_slice($columns, 0, -2);
+        unset($columns[8]);
+        unset($columns[3]);
+        unset($columns[2]);
+        $columns = array_values($columns);
+        $associatedDatas = [
+            'brand_id' => $this->Products->ProductBrands->find('list'),
+            'category_id' => $this->Products->ProductCategories->find('list'),
+            'model_id' => $this->Products->ProductModels->find('list'),
+        ];
+        $this->set(compact('columns', 'associatedDatas'));
+    }
+
+    /**
+     * View method
+     *
+     * @param string|null $id Product id.
+     * @return \Cake\Http\Response|null|void Renders view
+     * @throws \Cake\Datasource\Exception\RecordNotFoundException When record not found.
+     */
+    public function view($id = null)
+    {
+        $product = $this->Products->get($id, contain: ['Suppliers', 'Orders']);
+        $this->set(compact('product'));
+    }
+
+    /**
+     * Add method
+     *
+     * @return \Cake\Http\Response|null|void Redirects on successful add, renders view otherwise.
+     */
+    public function add()
+    {
+        $product = $this->Products->newEmptyEntity();
+        if ($this->request->is('post')) {
+            $product = $this->Products->patchEntity($product, $this->request->getData());
+            if ($this->Products->save($product)) {
+                $this->Flash->success(__('The product has been saved.'));
+
+                return $this->redirect(['action' => 'index']);
+            }
+            $this->Flash->error(__('The product could not be saved. Please, try again.'));
+        }
+        $suppliers = $this->Products->Suppliers->find('list', limit: 200)->all();
+        $categories = $this->Products->ProductCategories->find('list', limit: 200)->all();
+        $brands = $this->Products->ProductBrands->find('list', limit: 200)->all();
+        $models = $this->Products->ProductModels->getModelNameWithBrandAndCategory();
+        $this->set(compact('product', 'suppliers', 'categories', 'brands', 'models'));
+    }
+
+    /**
+     * Edit method
+     *
+     * @param string|null $id Product id.
+     * @return \Cake\Http\Response|null|void Redirects on successful edit, renders view otherwise.
+     * @throws \Cake\Datasource\Exception\RecordNotFoundException When record not found.
+     */
+    public function edit($id = null)
+    {
+        $product = $this->Products->get($id, contain: ['Orders']);
+        if ($this->request->is(['patch', 'post', 'put'])) {
+            $product = $this->Products->patchEntity($product, $this->request->getData());
+            if ($this->Products->save($product)) {
+                $this->Flash->success(__('The product has been saved.'));
+
+                return $this->redirect(['action' => 'index']);
+            }
+            $this->Flash->error(__('The product could not be saved. Please, try again.'));
+        }
+        $suppliers = $this->Products->Suppliers->find('list', limit: 200)->all();
+        $categories = $this->Products->ProductCategories->find('list', limit: 200)->all();
+        $brands = $this->Products->ProductBrands->find('list', limit: 200)->all();
+        $models = $this->Products->ProductModels->getModelNameWithBrandAndCategory();
+        $this->set(compact('product', 'suppliers', 'categories', 'brands', 'models'));
+    }
+
+    /**
+     * Delete method
+     *
+     * @param string|null $id Product id.
+     * @return \Cake\Http\Response|null Redirects to index.
+     * @throws \Cake\Datasource\Exception\RecordNotFoundException When record not found.
+     */
+    public function delete($id = null)
+    {
+        $this->request->allowMethod(['post', 'delete']);
+        $product = $this->Products->get($id);
+        if ($this->Products->delete($product)) {
+            $this->Flash->success(__('The product has been deleted.'));
+        } else {
+            $this->Flash->error(__('The product could not be deleted. Please, try again.'));
+        }
+
+        return $this->redirect(['action' => 'index']);
+    }
+
+    public function ajaxData()
+    {
+        $this->autoRender = false; // Disable the view rendering
+        $data = $this->Products->find('all')->toArray();
+
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
+        return $this->response;
+    }
+
+    public function ajaxDelete()
+    {
+        $this->autoRender = false;
+        $selectedIds = $this->getRequest()->getData('selectedIds');
+        $deleteCount = false;
+        if ($selectedIds[0] == "on") {
+            $deleteCount = $this->Products->deleteAll([]);
+        }else {
+            $deleteCount = $this->Products->deleteAll(['Products.id IN' => $selectedIds], false);
+        }
+        $data = [
+            "result" => !empty($deleteCount),
+            "count" => intval($deleteCount),
+        ];
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
+        return $this->response;
+    }
+
+    function getFilteredProductsAjax() {
+        $this->autoRender = false;
+        $products = $this->Products->find('all');
+        $categoryId = $this->getRequest()->getData('categoryId');
+        $brandId = $this->getRequest()->getData('brandId');
+        if (!empty($categoryId)) {
+            $products->where([
+                'category_id' => $categoryId
+            ]);
+        }
+        if (!empty($brandId)) {
+            $products->where([
+                'brand_id' => $brandId
+            ]);
+        }
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode([
+                'data' => [
+                    'passed' => true,
+                    'products' => $products
+                    ]
+                ])); // Return data as JSON
+        return $this->response;
+        
+    }
+
+    
+}

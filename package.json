@@ -1,0 +1,39 @@
+{
+  "name": "pos",
+  "version": "1.0.0",
+  "description": "Your description here",
+  "scripts": {
+    "start": "electron index.js",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "directories": {
+      "output": "dist"
+    },
+    "appId": "Innovex",
+    "productName": "StorePulse",
+    "files": [
+      "index.js"
+    ],
+    "extraResources": [
+      {
+        "from": "webroot",
+        "to": "webroot"
+      }
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "asarUnpack": [
+      "tests"
+    ]
+  },
+  
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron-builder": "^24.9.1"
+  }
+}

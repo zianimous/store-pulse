@@ -1,0 +1,55 @@
+<?php
+/**
+ * @var \App\View\AppView $this
+ */
+$columns[] = "actions";
+?>
+
+<div class="card shadow mb-4 col-md-12">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary"><?= __("$entityName") . " " . __('list') ?></h6>
+    </div>
+    <div class="card-body">
+    <div class="table-responsive">
+        <div class="row">
+            <div class="col">
+                <a id="add-info" type="link" href="<?= $this->Url->build(['action' => 'add']) ?>" class="btn btn-info btn-icon-split">
+                    <span class="icon text-white-50">
+                    <i class="fas fa-plus"></i>
+                    </span>
+                    <span class="text"><?= __('Add') ?></span>
+                </a>
+                <a id="delete-info" type="link" class="btn btn-danger btn-icon-split">
+                    <span class="icon text-white-50">
+                    <i class="fas fa-trash-alt"></i>
+                    </span>
+                    <span class="text"><?= __('Delete') ?></span>
+                </a>
+            </div>
+        </div>
+        <hr>
+        
+        <table id="<?= strToLower($entityName)?>-data-table" class="table">
+            <thead>
+                <tr>
+                    <?php 
+                    $index = 0;
+                    foreach ($columns as $column) : 
+                        if ($index == 0) {?>
+                        <th><input type="checkbox" class="select-checkbox" id="select-all"> </th>
+                    <?php }else { ?>
+                        <th><?= $this->DataTableView->extractHeaderNameFromColumn($column) ?></th>
+                    <?php } $index ++?>
+                    <?php endforeach; ?>
+                </tr>
+            </thead>
+        </table>
+    </div>
+    </div>
+</div>
+<?php
+    echo $this->element('data-table-script', [
+        'columns' => $columns,
+        'enitityName' => strToLower($entityName),
+    ]);
+?>
