@@ -406,5 +406,8 @@ return [
      */
     'Session' => [
         'defaults' => 'php',
+        'timeout' => 10800, // 3 hours in seconds
+        'cookieTimeout' => 10800, // 3 hours in seconds
+        'autoRegenerate' => true, // Regenerate session data on every request
     ],
 ];
