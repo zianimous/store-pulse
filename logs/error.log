@@ -49059,3 +49059,77 @@ Stack Trace:
 Request URL: /products/get-filtered-products-ajax
 Referer URL: http://localhost/pos/pos
 Client IP: 127.0.0.1
+2023-12-16 20:44:43 error: [Cake\Http\Exception\MissingControllerException] Controller class `Index.html` could not be found. in C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php on line 308
+Exception Attributes: array (
+  'controller' => 'Index.html',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+)
+Stack Trace:
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php:293
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php:72
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\BaseApplication.php:330
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:86
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\CsrfProtectionMiddleware.php:169
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\authentication\src\Middleware\AuthenticationMiddleware.php:87
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\BodyParserMiddleware.php:157
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\RoutingMiddleware.php:118
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\BodyParserMiddleware.php:157
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\RoutingMiddleware.php:118
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\AssetMiddleware.php:78
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Error\Middleware\ErrorHandlerMiddleware.php:115
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\debug_kit\src\Middleware\DebugKitMiddleware.php:60
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:67
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Server.php:103
+- C:\wamp64\www\store-pulse\webroot\index.php:37
+- [main]:
+
+Request URL: /index.html
+Referer URL: http://localhost/store-pulse/
+2023-12-16 20:44:53 error: [Cake\Http\Exception\MissingControllerException] Controller class `Index.html` could not be found. in C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php on line 308
+Exception Attributes: array (
+  'controller' => 'Index.html',
+  'plugin' => NULL,
+  'prefix' => NULL,
+  '_ext' => NULL,
+)
+Stack Trace:
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php:293
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Controller\ControllerFactory.php:72
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\BaseApplication.php:330
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:86
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\CsrfProtectionMiddleware.php:169
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\authentication\src\Middleware\AuthenticationMiddleware.php:87
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\BodyParserMiddleware.php:157
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\RoutingMiddleware.php:118
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Middleware\BodyParserMiddleware.php:157
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\RoutingMiddleware.php:118
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Routing\Middleware\AssetMiddleware.php:78
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Error\Middleware\ErrorHandlerMiddleware.php:115
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\debug_kit\src\Middleware\DebugKitMiddleware.php:60
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:82
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Runner.php:67
+- C:\wamp64\www\store-pulse\vendor\cakephp\cakephp\src\Http\Server.php:103
+- C:\wamp64\www\store-pulse\webroot\index.php:37
+- [main]:
+
+Request URL: /index.html
+Referer URL: http://localhost/store-pulse/
