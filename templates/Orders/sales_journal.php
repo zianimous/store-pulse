@@ -32,8 +32,8 @@
                         <th>Product Name</th>
                         <th>Category</th>
                         <th>Brand</th>
-                        <th>Unit Price</th>
                         <th>PMP</th>
+                        <th>Unit Price</th>
                         <th>Quantity</th>
                         <th>TTC</th>
                     </tr>
