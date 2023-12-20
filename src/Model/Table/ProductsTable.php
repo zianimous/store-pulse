@@ -61,6 +61,9 @@ class ProductsTable extends Table
         $this->belongsTo('ProductBrands', [
             'foreignKey' => 'brand_id',
         ]);
+        $this->hasMany('ProductsOrders', [
+            'foreignKey' => 'product_id',
+        ]);
         $this->belongsToMany('Orders', [
             'foreignKey' => 'product_id',
             'targetForeignKey' => 'order_id',

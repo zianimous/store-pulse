@@ -56,6 +56,9 @@ class OrdersTable extends Table
             'targetForeignKey' => 'product_id',
             'joinTable' => 'products_orders',
         ]);
+        $this->hasMany('ProductsOrders', [
+            'foreignKey' => 'order_id',
+        ]);
     }
 
     /**

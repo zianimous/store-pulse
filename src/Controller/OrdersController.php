@@ -113,4 +113,26 @@ class OrdersController extends AppController
             ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
         return $this->response;
     }
+
+    /**
+     * View method
+     *
+     * @param string|null $id Order id.
+     * @return \Cake\Http\Response|null|void Renders view
+     * @throws \Cake\Datasource\Exception\RecordNotFoundException When record not found.
+     */
+    public function salesJournal()
+    {
+        $selectedDate = $this->getRequest()->getQuery('date');
+        $where = [];
+        if (!empty($selectedDate)) {
+            $where['DATE(order_date)'] = $selectedDate;
+        }
+        $sales = $this->Orders->find('all')->where($where)->contain(['ProductsOrders', 'ProductsOrders.Products', 'ProductsOrders.Products.ProductBrands', 'ProductsOrders.Products.ProductCategories'])->toArray();
+        $journal = [];
+        foreach ($sales as $sale) {
+            $journal[$sale->order_date->format('Y-m-d')][] = $sale; 
+        }
+        $this->set(compact('journal', 'selectedDate'));
+    }
 }

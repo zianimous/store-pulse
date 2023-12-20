@@ -19,6 +19,14 @@ $columns[] = "actions";
                     </span>
                     <span class="text"><?= __('Add') ?></span>
                 </a>
+                <?php if ($entityName == "Order") {?>
+                <a id="sales-journal-info" type="link" href="<?= $this->Url->build(['action' => 'salesJournal']) ?>" class="btn btn-success btn-icon-split">
+                    <span class="icon text-white-50">
+                    <i class="fas fa-chart-line"></i>
+                    </span>
+                    <span class="text"><?= __('Sales Journal') ?></span>
+                </a>
+                <?php }?>
                 <a id="delete-info" type="link" class="btn btn-danger btn-icon-split">
                     <span class="icon text-white-50">
                     <i class="fas fa-trash-alt"></i>
