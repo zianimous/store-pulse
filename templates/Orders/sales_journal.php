@@ -26,34 +26,41 @@
             <table class="table  rounded">
                 <thead>
                     <tr>
-                        <th class="bg-dark text-white" colspan="7"><?= $date ?></th>
+                        <th class="bg-dark text-white" colspan="9"><?= $date ?></th>
                     </tr>
                     <tr>
-                        <th>Product Name</th>
-                        <th>Category</th>
-                        <th>Brand</th>
-                        <th>PMP</th>
-                        <th>Unit Price</th>
-                        <th>Quantity</th>
-                        <th>TTC</th>
+                        <th><?=__('Product Name')?></th>
+                        <th><?=__('Category')?></th>
+                        <th><?=__('Brand')?></th>
+                        <th><?=__('PMP')?></th>
+                        <th><?=__('Unit Price')?></th>
+                        <th><?=__('Profit')?></th>
+                        <th><?=__('Quantity')?></th>
+                        <th><?=__('TTC')?></th>
+                        <th><?=__('Total profit')?></th>
                     </tr>
                 </thead>
                 <tbody>
                     <?php
                         $totalQuantity = 0;
                         $totalTtc = 0;
+                        $totalProfit = 0;
                     ?>
                     <?php foreach ($sales as $sale): ?>
-                        <?php foreach ($sale->products_orders as $productOrder): ?>
+                        <?php foreach ($sale->products_orders as $productOrder): 
+                            $totalProfit += ($productOrder->unit_price - $productOrder->pmp) * $productOrder->quantity;
+                            ?>
                             <tr>
                                 <?php if ($productOrder->product): ?>
-                                    <td><?= h($productOrder->product->product_category->category_name) ?></td>
-                                    <td><?= h($productOrder->product->product_brand->brand_name) ?></td>
+                                    <td><?= !empty($productOrder->product->product_category) ? h($productOrder->product->product_category->category_name) : "" ?></td>
+                                    <td><?= !empty($productOrder->product->product_brand) ? h($productOrder->product->product_brand->brand_name) : "" ?></td>
                                     <td><?= h($productOrder->product->name) ?></td>
-                                    <td><?= h($productOrder->pmp) ?></td>
-                                    <td><?= h($productOrder->unit_price) ?></td>
-                                    <td><?= h($productOrder->quantity) ?></td>
-                                    <td><?= h($productOrder->ttc) ?></td>
+                                    <td><?= $this->Math->format($productOrder->pmp) ?></td>
+                                    <td><?= $this->Math->format($productOrder->unit_price) ?></td>
+                                    <td><?= $this->Math->format($productOrder->unit_price - $productOrder->pmp) ?></td>
+                                    <td><?= $this->Math->format($productOrder->quantity) ?></td>
+                                    <td><?= $this->Math->format($productOrder->ttc) ?></td>
+                                    <td><?= $this->Math->format(($productOrder->unit_price - $productOrder->pmp) * $productOrder->quantity) ?></td>
                                 <?php endif; ?>
                             </tr>
                             <?php
@@ -65,9 +72,10 @@
                 </tbody>
                 <tfoot>
                     <tr class="bg-secondary text-white">
-                        <td colspan="5">Totals:</td>
-                        <td><?= h($totalQuantity) ?></td>
-                        <td><?= h($totalTtc) ?></td>
+                        <td colspan="6"><?=__('Totals')?>:</td>
+                        <td><?= $this->Math->format($totalQuantity) ?></td>
+                        <td><?= $this->Math->format($totalTtc) ?></td>
+                        <td><?= $this->Math->format($totalProfit) ?></td>
                     </tr>
                 </tfoot>
             </table><br><hr><br>

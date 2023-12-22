@@ -43,6 +43,25 @@ $(document).ready(function () {
 
             // Append the combined icons to the "Actions" column
             $('td:eq(' + actionsColumnIndex + ')', row).html(actionsColumnHtml);
+            var entityName = '<?= strtolower($enitityName) ?>';
+            var quantityColumnIndex = columns.indexOf('quantity');
+
+            if (entityName === 'product' && quantityColumnIndex !== -1) {
+                var quantityValue = data['quantity'];
+
+                // Check if quantity is 0, then change background color to red
+                if (quantityValue === 0) {
+                    $('td:eq(' + quantityColumnIndex + ')', row).css({
+                        'color': 'red',
+                        'font-weight': 'bold'
+                    });
+                }else {
+                    $('td:eq(' + quantityColumnIndex + ')', row).css({
+                        'color': 'gray',
+                        'font-weight': 'bold'
+                    });
+                }
+            }
         }
     });
 

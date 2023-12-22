@@ -17,9 +17,14 @@
                     <!-- Product Models Squares -->
                     <div class="row mt-3 flex-grow-1">
                         <?php foreach ($products as $product) : ?>
-                            <div class="col-md-6 mb-3 product-card" data-product-id="<?= $product->id; ?>" data-product-price="<?= $product->price; ?>">
+                            <div class="col-md-6 mb-3 product-card" data-product-name="<?= $product->name; ?>" data-product-id="<?= $product->id; ?>" data-product-price="<?= $product->price; ?>">
                                 <div class="bg-light border rounded p-3 h-100">
-                                    <?php echo h($product->name); ?>
+                                    <strong><?= h($product->name); ?></strong><br>
+                                    <p>
+                                        <small><?= __('Quantity') ?> : </small>
+                                        <?php $textClass = ($product->quantity > 0) ? "success" : "danger"?>
+                                        <small class="text-<?=$textClass?>"><strong><?php echo h($product->quantity); ?></strong></small>
+                                    </p>
                                 </div>
                             </div>
                         <?php endforeach; ?>
@@ -116,7 +121,7 @@
 
         $('.flex-grow-1').on('click', '.product-card', function() {
             const productId = $(this).data('product-id');
-            const productName = $(this).text();
+            const productName = $(this).data('product-name');
             const productPrice = parseFloat($(this).data('product-price'));
 
             if (selectedProducts.has(productId)) {
@@ -156,7 +161,7 @@
                                 <button class="btn btn-sm btn-outline-success" onclick="updateQuantity(${productId}, 1)">+</button>
                             </td>
                             <td width="25%">
-                                <input type="number" class="form-control" value="${product.price}" step="10" data-product-id="${productId}" onfocusout="updatePrice(${productId}, this.value)">
+                                <input type="number" class="form-control" value="${product.price}" step="10" data-product-id="${productId}" onfocusout="updatePrice(${productId}, this.value)" onchange="updatePrice(${productId}, this.value)">
                             </td>
                             <td>${subtotal.toFixed(2)}</td>
                             <td>
@@ -264,9 +269,15 @@
 
             // Add new product cards based on the filtered products
             products.forEach(function(product) {
-                const productCard = `<div class="col-md-6 mb-3 product-card" data-product-id="${product.id}" data-product-price="${product.price}">
+                let textClass = product.quantity > 0 ? "success" : "danger" ;
+                const productCard = `<div class="col-md-6 mb-3 product-card" data-product-name="${product.name}" data-product-id="${product.id}" data-product-price="${product.price}">
                                     <div class="bg-light border rounded p-3 h-100">
-                                        ${product.name}
+                                        <strong>${product.name}</strong><br>
+                                        <p>
+                                            <small><?= __('Quantity') ?> : </small>
+
+                                            <small class="text-`+ textClass + `"><strong>` + product.quantity + `</strong></small>
+                                        </p>
                                     </div>
                                 </div>`;
                 $('.flex-grow-1').append(productCard);
@@ -294,7 +305,6 @@
         // Add click event for product list items
         $('#complete-sale-btn').on('click', function() {
             const selectedProductIdsArray = Array.from(selectedProducts.keys());
-            console.log(selectedProductIdsArray);
 
             // Now you have an array of selected product IDs
             // You can use this array for further processing.
