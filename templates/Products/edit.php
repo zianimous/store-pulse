@@ -19,7 +19,7 @@
         </div>
         <div class="row">
             <div class="col"><?= $this->Form->control('price', ['class' => 'form-control bg-light border-0 small']); ?></div>
-            <div class="col"><?= $this->Form->control('pmp', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col"><?= $this->Form->control('last_buy_price', ['class' => 'form-control bg-light border-0 small']); ?></div>
         </div>
         <div class="row">
             <div class="col"><?= $this->Form->control('new_quantity', ['class' => 'form-control bg-light border-0 small']); ?></div>

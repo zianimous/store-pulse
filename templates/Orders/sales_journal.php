@@ -57,10 +57,10 @@
                                     <td><?= h($productOrder->product->name) ?></td>
                                     <td><?= $this->Math->format($productOrder->pmp) ?></td>
                                     <td><?= $this->Math->format($productOrder->unit_price) ?></td>
-                                    <td><?= $this->Math->format($productOrder->unit_price - $productOrder->pmp) ?></td>
-                                    <td><?= $this->Math->format($productOrder->quantity) ?></td>
-                                    <td><?= $this->Math->format($productOrder->ttc) ?></td>
-                                    <td><?= $this->Math->format(($productOrder->unit_price - $productOrder->pmp) * $productOrder->quantity) ?></td>
+                                    <td><?= $this->Math->format(floatval($productOrder->unit_price) - floatval($productOrder->pmp)) ?></td>
+                                    <td><?= $this->Math->format(floatval($productOrder->quantity)) ?></td>
+                                    <td><?= $this->Math->format(floatval($productOrder->ttc)) ?></td>
+                                    <td><?= $this->Math->format((floatval($productOrder->unit_price) - floatval($productOrder->pmp)) * floatval($productOrder->quantity)) ?></td>
                                 <?php endif; ?>
                             </tr>
                             <?php
