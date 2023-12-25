@@ -29,9 +29,9 @@
                         <th class="bg-dark text-white" colspan="9"><?= $date ?></th>
                     </tr>
                     <tr>
-                        <th><?=__('Product Name')?></th>
                         <th><?=__('Category')?></th>
                         <th><?=__('Brand')?></th>
+                        <th><?=__('Product Name')?></th>
                         <th><?=__('PMP')?></th>
                         <th><?=__('Unit Price')?></th>
                         <th><?=__('Profit')?></th>
@@ -48,19 +48,23 @@
                     ?>
                     <?php foreach ($sales as $sale): ?>
                         <?php foreach ($sale->products_orders as $productOrder): 
-                            $totalProfit += ($productOrder->unit_price - $productOrder->pmp) * $productOrder->quantity;
+                            $unitPrice = floatval($productOrder->ht) / floatval($productOrder->quantity);
+                            $pmp = !empty($productOrder->pmp) ? $productOrder->pmp : $productOrder->product->last_buy_price;
+                            
+                            $totalProfit += ($unitPrice - $pmp) * $productOrder->quantity;
                             ?>
                             <tr>
                                 <?php if ($productOrder->product): ?>
                                     <td><?= !empty($productOrder->product->product_category) ? h($productOrder->product->product_category->category_name) : "" ?></td>
                                     <td><?= !empty($productOrder->product->product_brand) ? h($productOrder->product->product_brand->brand_name) : "" ?></td>
                                     <td><?= h($productOrder->product->name) ?></td>
-                                    <td><?= $this->Math->format($productOrder->pmp) ?></td>
-                                    <td><?= $this->Math->format($productOrder->unit_price) ?></td>
-                                    <td><?= $this->Math->format(floatval($productOrder->unit_price) - floatval($productOrder->pmp)) ?></td>
+                                    <td><?= $this->Math->format(floatval($pmp)) ;
+                                    ?></td>
+                                    <td><?= $this->Math->format(floatval($unitPrice)) ?></td>
+                                    <td><?= $this->Math->format(floatval($unitPrice) - floatval($pmp)) ?></td>
                                     <td><?= $this->Math->format(floatval($productOrder->quantity)) ?></td>
                                     <td><?= $this->Math->format(floatval($productOrder->ttc)) ?></td>
-                                    <td><?= $this->Math->format((floatval($productOrder->unit_price) - floatval($productOrder->pmp)) * floatval($productOrder->quantity)) ?></td>
+                                    <td><?= $this->Math->format((floatval($unitPrice) - floatval($pmp)) * floatval($productOrder->quantity)) ?></td>
                                 <?php endif; ?>
                             </tr>
                             <?php
