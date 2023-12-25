@@ -80,11 +80,15 @@ class ProductsController extends AppController
         $product = $this->Products->get($id, contain: ['Orders']);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $product = $this->Products->patchEntity($product, $this->request->getData());
-            if (!empty($this->request->getData('new_quantity')) && !empty($this->request->getData('new_buy_price'))) {
+            if (!empty($this->request->getData('new_buy_price'))) {
                 $oldPmp = !empty($product->pmp) ? $product->pmp : $product->last_buy_price;
                 $newQuantity = floatval($this->request->getData('new_quantity'));
                 $newBP = floatval($this->request->getData('new_buy_price'));
                 $product->pmp = (($product->quantity * $oldPmp ) + ($newQuantity * $newBP)) / ($product->quantity + $newQuantity);
+            }
+            if (!empty($this->request->getData('new_quantity'))) {
+                $newQuantity = floatval($this->request->getData('new_quantity'));
+                $product->quantity += $newQuantity;
             }
             if ($this->Products->save($product)) {
                 $this->Flash->success(__('The product has been saved.'));
