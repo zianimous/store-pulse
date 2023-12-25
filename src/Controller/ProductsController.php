@@ -85,6 +85,7 @@ class ProductsController extends AppController
                 $newQuantity = floatval($this->request->getData('new_quantity'));
                 $newBP = floatval($this->request->getData('new_buy_price'));
                 $product->pmp = (($product->quantity * $oldPmp ) + ($newQuantity * $newBP)) / ($product->quantity + $newQuantity);
+                $product->last_buy_pice =  $newBP;
             }
             if (!empty($this->request->getData('new_quantity'))) {
                 $newQuantity = floatval($this->request->getData('new_quantity'));
