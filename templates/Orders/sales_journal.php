@@ -64,8 +64,8 @@
                                 <?php endif; ?>
                             </tr>
                             <?php
-                                $totalQuantity += $productOrder->quantity;
-                                $totalTtc += $productOrder->ttc;
+                                $totalQuantity += floatval($productOrder->quantity);
+                                $totalTtc += floatval($productOrder->ttc);
                             ?>
                         <?php endforeach; ?>
                     <?php endforeach; ?>
