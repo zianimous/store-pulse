@@ -9,4 +9,4 @@ REM Set the current date as a variable (to use in the backup filename)
 set CURRENT_DATE=%DATE:~-4%_%DATE:~3,2%_%DATE:~0,2%
 
 REM Use the mysqldump command to export the database
-%MYSQL_PATH%\mysqldump -u root -p pos > %BACKUP_PATH%\database_backup_%CURRENT_DATE%.sql
+%MYSQL_PATH%\mysqldump -u root pos > %BACKUP_PATH%\database_backup_%CURRENT_DATE%.sql
