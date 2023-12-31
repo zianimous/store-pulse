@@ -121,8 +121,10 @@ class OrdersController extends AppController
         $deleteCount = false;
         if ($selectedIds[0] == "on") {
             $deleteCount = $this->Orders->deleteAll([]);
+            $this->Orders->ProductsOrders->deleteAll([]);
         }else {
             $deleteCount = $this->Orders->deleteAll(['Orders.id IN' => $selectedIds], false);
+            $deleteCount = $this->Orders->ProductsOrders->deleteAll(['ProductsOrders.order_id IN' => $selectedIds], false);
         }
         $data = [
             "result" => !empty($deleteCount),
