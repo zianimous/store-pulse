@@ -93,7 +93,7 @@ class OrdersController extends AppController
      */
     public function delete($id = null)
     {
-        $this->request->allowMethod(['post', 'delete']);
+        $this->request->allowMethod(['post', 'delete', 'get']);
         $order = $this->Orders->get($id);
         if ($this->Orders->delete($order)) {
             $this->Flash->success(__('The order has been deleted.'));
@@ -109,6 +109,25 @@ class OrdersController extends AppController
         $this->autoRender = false; // Disable the view rendering
         $data = $this->Orders->find('all')->toArray();
 
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
+        return $this->response;
+    }
+
+    public function ajaxDelete()
+    {
+        $this->autoRender = false;
+        $selectedIds = $this->getRequest()->getData('selectedIds');
+        $deleteCount = false;
+        if ($selectedIds[0] == "on") {
+            $deleteCount = $this->Orders->deleteAll([]);
+        }else {
+            $deleteCount = $this->Orders->deleteAll(['Orders.id IN' => $selectedIds], false);
+        }
+        $data = [
+            "result" => !empty($deleteCount),
+            "count" => intval($deleteCount),
+        ];
         $this->response = $this->response->withType('application/json')
             ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
         return $this->response;

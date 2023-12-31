@@ -22,6 +22,7 @@ class ProductsController extends AppController
         unset($columns[8]);
         unset($columns[3]);
         unset($columns[2]);
+        unset($columns[7]);
         $columns = array_values($columns);
         $associatedDatas = [
             'brand_id' => $this->Products->ProductBrands->find('list'),

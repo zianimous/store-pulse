@@ -183,7 +183,15 @@
                 quantity: productData.quantity,
                 price: productData.price
             }));
-            $.ajax({
+            Swal.fire({
+                icon: 'success',
+                showCloseButton: true,
+                showCancelButton: true,
+                showConfirmButton: true,
+                confirmButtonText: 'confirm',
+                title: '<?= __("Confirm") ?>',
+            }).then(() => {
+                $.ajax({
                 type: "POST",
                 url: "<?php echo $this->Url->build(['controller' => 'Pos', 'action' => 'processSaleAjax']); ?>",
                 data: {
@@ -214,6 +222,8 @@
                     console.error(error);
                 }
             });
+            });
+
 
             // Now you have an array of selected products with id, quantity, and price
             // You can use this array for further processing.
