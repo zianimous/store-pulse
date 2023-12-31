@@ -32,7 +32,7 @@ class OrdersController extends AppController
      */
     public function view($id = null)
     {
-        $order = $this->Orders->get($id, contain: ['Customers', 'Suppliers', 'Products']);
+        $order = $this->Orders->get($id, contain: ['ProductsOrders', 'ProductsOrders.Products']);
         $this->set(compact('order'));
     }
 
