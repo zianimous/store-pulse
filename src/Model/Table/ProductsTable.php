@@ -172,4 +172,10 @@ class ProductsTable extends Table
         return $productsList;
     }
 
+    function getProductPmp($productId) {
+        $product = $this->get($productId);
+        return !empty($product->pmp) ? $product->pmp : $product->last_buy_price;
+
+    }
+
 }

@@ -3,7 +3,7 @@
         'name' => 'cakephp/app',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'b35b7568d6a36cf90a36ec6159c04ba5379ab691',
+        'reference' => '222965d45c69124a012f03095d9c930f0c34ad34',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'cakephp/app' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'b35b7568d6a36cf90a36ec6159c04ba5379ab691',
+            'reference' => '222965d45c69124a012f03095d9c930f0c34ad34',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -141,6 +141,15 @@
             'replaced' => array(
                 0 => '5.0.2',
             ),
+        ),
+        'cakephp/localized' => array(
+            'pretty_version' => '5.0.1',
+            'version' => '5.0.1.0',
+            'reference' => '1cca24bc91c4b8a040576603b319d8d21e8c6143',
+            'type' => 'cakephp-plugin',
+            'install_path' => __DIR__ . '/../cakephp/localized',
+            'aliases' => array(),
+            'dev_requirement' => false,
         ),
         'cakephp/log' => array(
             'dev_requirement' => false,

@@ -124,6 +124,8 @@ mb_internal_encoding(Configure::read('App.encoding'));
  */
 ini_set('intl.default_locale', Configure::read('App.defaultLocale'));
 
+// Configure::write('App.defaultLocale', 'fr_FR')
+
 /*
  * Register application error and exception handlers.
  */

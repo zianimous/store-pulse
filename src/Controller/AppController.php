@@ -17,6 +17,8 @@ declare(strict_types=1);
 namespace App\Controller;
 
 use Cake\Controller\Controller;
+use Cake\Core\Configure;
+use Cake\I18n\I18n;
 
 /**
  * Application Controller
@@ -28,6 +30,7 @@ use Cake\Controller\Controller;
  */
 class AppController extends Controller
 {
+    public $ChosenLanguage;
     /**
      * Initialization hook method.
      *
@@ -45,6 +48,17 @@ class AppController extends Controller
         $this->loadComponent('DataTableUtility');
         $this->viewBuilder()->setHelpers(['DataTableView', 'Math']);
         $this->loadComponent('Authentication.Authentication');
+        $chosenLanguage = $this->getRequest()->getQuery('lan');
+            if (empty($chosenLanguage)){
+                $chosenLanguage = $this->getRequest()->getSession()->read('chosen-language');
+            } else {
+                $this->getRequest()->getSession()->write('chosen-language', $chosenLanguage);
+            }
+            $this->ChosenLanguage = $chosenLanguage;
+            if (!empty($chosenLanguage)) {
+                I18n::setLocale($chosenLanguage);
+            }
+            $this->set('chosenLanguage', $chosenLanguage);
         // $this->loadComponent('RequestHandler');
         // $this->loadComponent('Csrf');
 
@@ -63,5 +77,27 @@ class AppController extends Controller
     $this->Authentication->addUnauthenticatedActions([]);
 }
 
+    public function beforeRender(\Cake\Event\EventInterface $event)
+{
+    parent::beforeRender($event);
+    // for all controllers in our application, make index and view
+    // actions public, skipping the authentication check
+    if ($this->getRequest()->getSession()->read('chosen-language')) :
+        Configure::write('App.defaultLocale', env('APP_DEFAULT_LOCALE', $this->getRequest()->getSession()->read('chosen-language')));
+    endif;
+}
+
+
+public function switchLanguageAjax($chosenLanguage)
+{
+    $this->autoRender = false;
+    $response['success'] = 0;
+    if (!empty($chosenLanguage)) {
+        $this->getRequest()->getSession()->write('chosen-language', $chosenLanguage);
+        $response['success'] = 1;
+    }
+    echo json_encode($response);
+    exit();
+}
 
 }

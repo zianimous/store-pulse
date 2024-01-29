@@ -68,9 +68,21 @@ class OrdersController extends AppController
      */
     public function edit($id = null)
     {
-        $order = $this->Orders->get($id, contain: ['Products']);
+        $order = $this->Orders->get($id, contain: ['Products', 'ProductsOrders']);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $order = $this->Orders->patchEntity($order, $this->request->getData());
+            if ($this->request->getData('productsOrders')) {
+                $productsOrders = $this->request->getData('productsOrders');
+                foreach ($productsOrders as $oldId => $productsOrder) {
+                    $oldProductOrder = $this->Orders->ProductsOrders->get($oldId);
+                    $oldProductOrder->product_id = $productsOrder['name'];
+                    $oldProductOrder->quantity = $productsOrder['quantity'];
+                    $oldProductOrder->ht = $productsOrder['quantity'] * $productsOrder['price'];
+                    $oldProductOrder->ttc = $productsOrder['quantity'] * $productsOrder['price'];
+                    $oldProductOrder->pmp = $this->Orders->Products->getProductPmp($productsOrder['name']);
+                    $this->Orders->ProductsOrders->save($oldProductOrder);
+                }
+            }
             if ($this->Orders->save($order)) {
                 $this->Flash->success(__('The order has been saved.'));
 
@@ -80,8 +92,9 @@ class OrdersController extends AppController
         }
         $customers = $this->Orders->Customers->find('list', limit: 200)->all();
         $suppliers = $this->Orders->Suppliers->find('list', limit: 200)->all();
-        $products = $this->Orders->Products->find('list', limit: 200)->all();
-        $this->set(compact('order', 'customers', 'suppliers', 'products'));
+        $products = $this->Orders->Products->find('list')->all();
+        $productsOrders = $this->Orders->ProductsOrders->find('all')->where(['order_id' => $id])->contain(['Products'])->toArray();
+        $this->set(compact('order', 'customers', 'suppliers', 'products', 'productsOrders'));
     }
 
     /**

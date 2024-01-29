@@ -15,7 +15,11 @@
  * @var \App\View\AppView $this
  */
 
+use Cake\Core\Configure;
+use Cake\Routing\Router;
+
 $cakeDescription = 'CakePHP: the rapid development php framework';
+// dd(Configure::read('App'));
 ?>
 <!DOCTYPE html>
 <html>
@@ -50,7 +54,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 </head>
 
 <body id="page-top">
-<?php $authenticatedUser = $this->getRequest()->getAttribute('authentication')->getIdentity()?>
+    <?php $authenticatedUser = $this->getRequest()->getAttribute('authentication')->getIdentity() ?>
     <!-- Page Wrapper -->
     <div id="wrapper">
 
@@ -276,26 +280,22 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             </div>
                         </div>
                     </form>
-                    <div id="language-switcher">
-                        <?php
-                            echo $this->Html->link(
-                                'English',
-                                ['controller' => $this->request->getParam('controller'), 'action' => $this->request->getParam('action'), '_locale' => 'en'],
-                                ['class' => ($this->request->getParam('_locale') === 'en') ? 'selected' : '']
-                            );
 
-                            echo ' | ';
-
-                            echo $this->Html->link(
-                                'Français',
-                                ['controller' => $this->request->getParam('controller'), 'action' => $this->request->getParam('action'), '_locale' => 'fr'],
-                                ['class' => ($this->request->getParam('_locale') === 'fr') ? 'selected' : '']
-                            );
-                        ?>
-                    </div>
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
-
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
+                                <i class="far fa-flag"></i>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-right p-0" style="left: inherit; right: 0px;">
+                                <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('fr_FR');">
+                                    <?= 'Français' ?>
+                                </a>
+                                <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('ar_AR');">
+                                    <?= 'عربي' ?>
+                                </a>
+                            </div>
+                        </li>
                         <!-- Nav Item - Search Dropdown (Visible Only XS) -->
                         <li class="nav-item dropdown no-arrow d-sm-none">
                             <a class="nav-link dropdown-toggle" href="#" id="searchDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
@@ -316,8 +316,8 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             </div>
                         </li>
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index'])?>" >
-                            <i class="fas fa-cash-register"></i>
+                            <a class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index']) ?>">
+                                <i class="fas fa-cash-register"></i>
                                 <!-- Counter - Alerts -->
                             </a>
                         </li>
@@ -432,7 +432,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
                 <div class="modal-footer">
                     <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
-                    <a class="btn btn-primary" href="<?= $this->Url->build(['controller' => 'Users', 'action' => 'logout'])?>">Logout</a>
+                    <a class="btn btn-primary" href="<?= $this->Url->build(['controller' => 'Users', 'action' => 'logout']) ?>">Logout</a>
                 </div>
             </div>
         </div>
@@ -456,6 +456,25 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <?= $this->element('select-2-script'); ?>
+    <script>
+        function swicthLanguageAjax(chosenLanguage) {
+            let url = '<?= Router::url(['controller' => 'App', 'action' => 'switchLanguageAjax']) ?>/' + chosenLanguage;
+            jQuery.ajax({
+                type: 'GET',
+                url: url,
+                headers: {
+                    'X-CSRF-Token': '<?= h($this->getRequest()->getParam('_csrfToken')); ?>'
+                },
+                async: !1,
+                dataType: 'json',
+                success: function(data) {
+                    if (data['success']) {
+                        location.reload();
+                    }
+                }
+            });
+        }
+    </script>
 </body>
 
 </html>

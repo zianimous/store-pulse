@@ -1,6 +1,18 @@
+<?php 
+function translateColumns($columns) {
+    $translateColumns = [];
+    foreach ($columns as $column) {
+        $translation = str_replace('_id', '', $column);
+        $translateColumns[$column] = __(ucfirst($translation));
+    }
+    return json_encode($translateColumns);
+}
+?>
 <script>
 $(document).ready(function () {
     var columns = <?= json_encode($columns) ?>;
+    var translations = <?= (translateColumns($columns)) ?>;
+    
 
     var dataTable = new DataTable('#<?= strtolower($enitityName) ?>-data-table', {
         async:true,
@@ -14,9 +26,9 @@ $(document).ready(function () {
                         return '<input type="checkbox" class="select-checkbox" value="' + data.id + '">';
                     } };
             } else if (column !== "actions") {
-                return { data: column };
+                return {data: column, title: translations[column]};
             }else {
-                return { data: null };
+                return {data: null, title: translations[column]};
             }
         }),
         createdRow: function(row, data, dataIndex) {
@@ -123,6 +135,7 @@ $(document).ready(function () {
     });
 });
 </script>
+
 
 
 

@@ -5,41 +5,87 @@
  * @var string[]|\Cake\Collection\CollectionInterface $customers
  * @var string[]|\Cake\Collection\CollectionInterface $suppliers
  * @var string[]|\Cake\Collection\CollectionInterface $products
+ * @var string[]|\Cake\Collection\CollectionInterface $productsOrders
  */
 ?>
 <div class="row">
-    <aside class="column">
-        <div class="side-nav">
-            <h4 class="heading"><?= __('Actions') ?></h4>
-            <?= $this->Form->postLink(
-                __('Delete'),
-                ['action' => 'delete', $order->id],
-                ['confirm' => __('Are you sure you want to delete # {0}?', $order->id), 'class' => 'side-nav-item']
-            ) ?>
-            <?= $this->Html->link(__('List Orders'), ['action' => 'index'], ['class' => 'side-nav-item']) ?>
-        </div>
-    </aside>
-    <div class="column column-80">
-        <div class="orders form content">
-            <?= $this->Form->create($order) ?>
-            <fieldset>
-                <legend><?= __('Edit Order') ?></legend>
-                <?php
-                    echo $this->Form->control('customer_id', ['options' => $customers, 'empty' => true]);
-                    echo $this->Form->control('supplier_id', ['options' => $suppliers, 'empty' => true]);
-                    echo $this->Form->control('order_date');
-                    echo $this->Form->control('total_quantity');
-                    echo $this->Form->control('total_ht');
-                    echo $this->Form->control('total_tva');
-                    echo $this->Form->control('total_ttc');
-                    echo $this->Form->control('total_discount');
-                    echo $this->Form->control('created_at');
-                    echo $this->Form->control('modified_at');
-                    echo $this->Form->control('products._ids', ['options' => $products]);
-                ?>
-            </fieldset>
-            <?= $this->Form->button(__('Submit')) ?>
-            <?= $this->Form->end() ?>
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-body">
+                <?= $this->Form->create($order) ?>
+                <fieldset>
+                    <legend><?= __('Edit Order') ?></legend>
+                    <?php
+                        echo $this->Form->control('order_date', ['class' => 'form-control']);
+                        echo $this->Form->control('total_quantity', ['class' => 'form-control', 'disabled' => true]);
+                        echo $this->Form->control('total_ht', ['class' => 'form-control', 'disabled' => true]);
+                        echo $this->Form->control('total_tva', ['class' => 'form-control', 'disabled' => true]);
+                        echo $this->Form->control('total_ttc', ['class' => 'form-control', 'disabled' => true]);
+                        echo $this->Form->control('total_discount', ['class' => 'form-control', 'disabled' => true]);
+                    ?>
+                </fieldset>
+
+                <!-- Products Table -->
+                <fieldset>
+                    <legend><?= __('Edit Products') ?></legend>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th><?= __('Product') ?></th>
+                                <th><?= __('Quantity Sold') ?></th>
+                                <th><?= __('Unit Price') ?></th>
+                                <!-- Add more columns as needed -->
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php foreach ($productsOrders as $productsOrder): 
+                                ?>
+                                <tr>
+                                    <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.name', ['options' => $products, 'class' => 'form-control bg-light border-0 small select-2 product-select', 'value' => $productsOrder->product->id]) ?></td>
+                                    <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.quantity', ['class' => 'form-control', 'value' => $productsOrder->quantity, 'type' => 'number']) ?></td>
+                                    <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.price', ['class' => 'form-control', 'value' => $productsOrder->ht / $productsOrder->quantity, 'type' => 'number']) ?></td>
+                                </tr>
+                            <?php endforeach; ?>
+                        </tbody>
+                    </table>
+                </fieldset>
+
+                <?= $this->Form->button(__('Submit'), ['class' => 'btn btn-primary']) ?>
+                <?= $this->Form->end() ?>
+            </div>
         </div>
     </div>
 </div>
+
+<script>
+    $(document).ready(function() {
+        // Update price when product selection changes
+        $('.product-select').change(function() {
+            var productId = $(this).val();
+            var rowId = $(this).closest('tr').find('input[name*=\'productsOrders\']').attr('name').match(/\d+/)[0];
+
+            // Make an AJAX request to get the price of the selected product
+            $.ajax({
+                type: "post",
+                url: "<?php echo $this->Url->build(['controller' => 'Products', 'action' => 'getFilteredProductsAjax']); ?>",
+                data: {
+                    productId: productId
+                },
+                headers: {
+                    'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
+                },
+                dataType: "json",
+                success: function(data) {
+                    if (data.data.passed) {
+                        let productSelected = data.data.products[0];
+                        $('input[name="productsOrders[' + rowId + '][price]"]').val(productSelected.price);
+                    }
+                    // Update the price field in the current row
+                },
+                error: function() {
+                    console.error('Error fetching product price.');
+                }
+            });
+        });
+    });
+</script>
