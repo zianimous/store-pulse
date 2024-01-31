@@ -80,6 +80,13 @@ class OrdersController extends AppController
                     $oldProductOrder->ht = $productsOrder['quantity'] * $productsOrder['price'];
                     $oldProductOrder->ttc = $productsOrder['quantity'] * $productsOrder['price'];
                     $oldProductOrder->pmp = $this->Orders->Products->getProductPmp($productsOrder['name']);
+                    if ($productsOrder['oldProductId'] != $productsOrder['name']) {
+                        $this->Orders->Products->updateProductQuantity($productsOrder['oldProductId'], $productsOrder['oldProductQuantity']);
+                        $this->Orders->Products->updateProductQuantity($productsOrder['name'], null, $productsOrder['quantity']);
+                    }elseif ($productsOrder['oldProductQuantity'] != $productsOrder['quantity']) {
+                        $this->Orders->Products->updateProductQuantity($productsOrder['oldProductId'], $productsOrder['oldProductQuantity']);
+                        $this->Orders->Products->updateProductQuantity($productsOrder['oldProductId'], null, $productsOrder['quantity']);
+                    }
                     $this->Orders->ProductsOrders->save($oldProductOrder);
                 }
             }

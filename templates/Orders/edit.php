@@ -44,6 +44,8 @@
                                     <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.name', ['options' => $products, 'class' => 'form-control bg-light border-0 small select-2 product-select', 'value' => $productsOrder->product->id]) ?></td>
                                     <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.quantity', ['class' => 'form-control', 'value' => $productsOrder->quantity, 'type' => 'number']) ?></td>
                                     <td><?= $this->Form->control('productsOrders.' . $productsOrder->id . '.price', ['class' => 'form-control', 'value' => $productsOrder->ht / $productsOrder->quantity, 'type' => 'number']) ?></td>
+                                    <input type="hidden" name="productsOrders[<?= $productsOrder->id ?>][oldProductId]" value="<?=$productsOrder->product_id?>">
+                                    <input type="hidden" name="productsOrders[<?= $productsOrder->id ?>][oldProductQuantity]" value="<?=$productsOrder->quantity?>">
                                 </tr>
                             <?php endforeach; ?>
                         </tbody>

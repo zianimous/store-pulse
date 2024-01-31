@@ -178,4 +178,17 @@ class ProductsTable extends Table
 
     }
 
+    function updateProductQuantity($productId, $addQuantity = null, $subQuantity = null) {
+        if (!empty($productId) && is_numeric($productId)) {
+            $product = $this->get($productId);
+            if (!empty($addQuantity)) {
+                $product->quantity += $addQuantity;
+            }elseif (!empty($subQuantity)) {
+                $product->quantity -= $subQuantity;
+            }
+            return ($this->save($product));
+        }
+        
+    }
+
 }
