@@ -62,6 +62,36 @@
 <script>
     $(document).ready(function() {
         // Update price when product selection changes
+        function updateOrderTotals() {
+            var totalQuantity = 0;
+            var totalHt = 0;
+            var totalTva = 0;
+            var totalTtc = 0;
+            var totalDiscount = 0;
+
+            // Iterate through each row in the products table
+            $('table tbody tr').each(function(index, row) {
+                var quantity = parseInt($(row).find('input[name*="quantity"]').val());
+                var price = parseFloat($(row).find('input[name*="price"]').val());
+
+                // Calculate subtotal for the current row
+                var subtotal = quantity * price;
+
+                // Update order totals
+                totalQuantity += quantity;
+                totalHt += subtotal; // Assuming 20% VAT, adjust accordingly
+                totalTtc += subtotal; // Total with VAT
+                // Add more calculations as needed for other totals
+
+                // Optionally, you can update the displayed totals in the form
+                // Replace these lines with the actual fields in your form
+                $('input[name="total_quantity"]').val(totalQuantity);
+                $('input[name="total_ht"]').val(totalHt);
+                $('input[name="total_tva"]').val(totalTva);
+                $('input[name="total_ttc"]').val(totalTtc);
+                $('input[name="total_discount"]').val(totalDiscount);
+            });
+        }
         $('.product-select').change(function() {
             var productId = $(this).val();
             var rowId = $(this).closest('tr').find('input[name*=\'productsOrders\']').attr('name').match(/\d+/)[0];
@@ -81,6 +111,7 @@
                     if (data.data.passed) {
                         let productSelected = data.data.products[0];
                         $('input[name="productsOrders[' + rowId + '][price]"]').val(productSelected.price);
+                        updateOrderTotals();
                     }
                     // Update the price field in the current row
                 },
@@ -88,6 +119,10 @@
                     console.error('Error fetching product price.');
                 }
             });
+        });
+        updateOrderTotals();
+        $('form').submit(function() {
+            $('input[disabled]').prop('disabled', false);
         });
     });
 </script>
