@@ -1,0 +1,13 @@
+{
+    "companyName": "Sahnoune phone",
+    "name_in_header": "Sahnoune phone",
+    "company_logo": "",
+    "maintenance_mode": false,
+    "default_timezone": "UTC",
+    "contact_email": "support@myapp.com",
+    "print_customer_name": true,
+    "currency": "DA",
+    "print_order_date": true,
+    "print_product_details": true,
+    "print_totals": true
+}

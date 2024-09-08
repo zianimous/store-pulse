@@ -31,14 +31,9 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
         <?= $this->fetch('title') ?>
     </title>
     <?= $this->Html->meta('icon') ?>
-
+    <?= $this->Html->css(['sb-admin-2.min.css', '../fontawesome-free/css/all.min.css', 'normalize.min', 'cake', 'jquery.dataTables.min.css', 'scroller.dataTables.min.css', 'select2.min.css', 'select2-bootstrap.min.css']) ?>
     <?= $this->Html->css(['sb-admin-2.min.css', '../fontawesome-free/css/all.min.css', 'normalize.min', 'cake']) ?>
-    <?= $this->Html->script('https://code.jquery.com/jquery-3.7.0.js') ?>
-    <?= $this->Html->script('https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js') ?>
-    <?= $this->Html->css('https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css') ?>
-    <?= $this->Html->css('https://cdn.datatables.net/scroller/2.0.4/css/scroller.dataTables.min.css') ?>
-    <?= $this->Html->script('https://cdn.datatables.net/scroller/2.0.4/js/dataTables.scroller.min.js') ?>
-    <?= $this->Html->script('https://cdn.datatables.net/fixedheader/3.1.9/js/dataTables.fixedHeader.min.js') ?>
+    <?= $this->Html->script('jquery-3.7.0.min.js') ?>
     <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -284,12 +279,15 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
                         <li class="nav-item dropdown">
-                            <a class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
+                            <a title="<?= __('Language')?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
                                 <i class="far fa-flag"></i>
                             </a>
                             <div class="dropdown-menu dropdown-menu-right p-0" style="left: inherit; right: 0px;">
                                 <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('fr_FR');">
                                     <?= 'Français' ?>
+                                </a>
+                                <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('en_EN');">
+                                    <?= 'English' ?>
                                 </a>
                                 <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('ar_AR');">
                                     <?= 'عربي' ?>
@@ -316,14 +314,14 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             </div>
                         </li>
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index']) ?>">
+                            <a title="<?= __('Point Of Sales')?>" class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index']) ?>">
                                 <i class="fas fa-cash-register"></i>
                                 <!-- Counter - Alerts -->
                             </a>
                         </li>
                         <!-- Nav Item - Alerts -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Notifications')?>" class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-bell fa-fw"></i>
                                 <!-- Counter - Alerts -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -339,7 +337,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 
                         <!-- Nav Item - Messages -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Messages')?>" class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-envelope fa-fw"></i>
                                 <!-- Counter - Messages -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -367,7 +365,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                                     <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
                                     Profile
                                 </a>
-                                <a class="dropdown-item" href="#">
+                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Settings', 'action' => 'index'])?>">
                                     <i class="fas fa-cogs fa-sm fa-fw mr-2 text-gray-400"></i>
                                     Settings
                                 </a>
@@ -402,7 +400,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; Your Website 2021</span>
+                        <span>Copyright &copy; ZianiMous 2024</span>
                     </div>
                 </div>
             </footer>
@@ -447,14 +445,13 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
     <?php echo $this->Html->script('sb-admin-2.min.js'); ?>
     <?php echo $this->Html->script('demo/chart-area-demo.js'); ?>
     <?php echo $this->Html->script('demo/chart-pie-demo.js'); ?>
-    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
-    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-theme/0.1.0-beta.10/select2-bootstrap.min.css" rel="stylesheet" />
+    <?= $this->Html->script('jquery-3.7.0.min.js') ?>
+    <?= $this->Html->script('jquery.dataTables.min.js') ?>
+    <?= $this->Html->script('dataTables.scroller.min.js') ?>
+    <?= $this->Html->script('dataTables.fixedHeader.min.js') ?>
+    <?= $this->Html->script('select2.min.js') ?>
+    <?= $this->Html->script('sweetalert2.js') ?>
 
-
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <?= $this->element('select-2-script'); ?>
     <script>
         function swicthLanguageAjax(chosenLanguage) {

@@ -53,6 +53,7 @@ class Application extends BaseApplication implements AuthenticationServiceProvid
     {
         // Call parent to load bootstrap from files.
         parent::bootstrap();
+        $this->loadSettings();
 
         if (PHP_SAPI !== 'cli') {
             FactoryLocator::add(
@@ -142,5 +143,19 @@ class Application extends BaseApplication implements AuthenticationServiceProvid
      */
     public function services(ContainerInterface $container): void
     {
+    }
+
+    private function loadSettings(): void
+    {
+        // Load settings from JSON file
+        $settingsFile = CONFIG . 'settings.json'; // Assuming your settings file is in the config directory
+        if (file_exists($settingsFile)) {
+            $settings = json_decode(file_get_contents($settingsFile), true);
+
+            if ($settings) {
+                // Store settings in global Configure class
+                Configure::write('AppSettings', $settings);
+            }
+        }
     }
 }

@@ -80,7 +80,18 @@
                     <!-- Display information about processing sales here -->
                     <p><strong>Total Quantity:</strong> <span id="processing-total-quantity">0</span></p>
                     <p><strong>Total Price:</strong> <span id="processing-total-price">0.00</span></p>
-                    <button class="btn btn-success" id="complete-sale-btn"><?php echo __('Complete Sale'); ?></button>
+                    <div class="row">
+                        <div class="col-sm-8">
+                            <button class="btn btn-success" id="complete-sale-btn"><?php echo __('Complete Sale'); ?></button>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" id="print-receipt-checkbox">
+                                <label class="form-check-label" for="print-receipt-checkbox"><?= __('Print Receipt') ?></label>
+                            </div>
+                        </div>
+                    
+                    </div>
                 </div>
             </div>
         </div>
@@ -178,35 +189,49 @@
             $('#processing-total-price').text(totalPrice.toFixed(2));
         }
         $('#complete-sale-btn').on('click', function() {
-            const selectedProductsArray = Array.from(selectedProducts.entries()).map(([productId, productData]) => ({
-                productId: productId,
-                quantity: productData.quantity,
-                price: productData.price
-            }));
-            Swal.fire({
-                icon: 'success',
-                showCloseButton: true,
-                showCancelButton: true,
-                showConfirmButton: true,
-                confirmButtonText: 'confirm',
-                title: '<?= __("Confirm") ?>',
-            }).then(() => {
-                $.ajax({
+    let printReceipt = $('#print-receipt-checkbox').is(':checked');
+    if (selectedProducts.size == 0) {
+        Swal.fire({
+            icon: 'warning',
+            title: '<?= __("No Products Selected") ?>',
+            text: '<?= __("You must choose at least one product") ?>',
+            confirmButtonText: 'OK'
+        });
+        return;
+    } else {
+        const selectedProductsArray = Array.from(selectedProducts.entries()).map(([productId, productData]) => ({
+            productId: productId,
+            quantity: productData.quantity,
+            price: productData.price
+        }));
+
+        Swal.fire({
+            icon: 'success',
+            showCloseButton: true,
+            showCancelButton: true,
+            showConfirmButton: true,
+            confirmButtonText: 'confirm',
+            title: '<?= __("Confirm") ?>',
+        }).then(() => {
+            $.ajax({
                 type: "POST",
                 url: "<?php echo $this->Url->build(['controller' => 'Pos', 'action' => 'processSaleAjax']); ?>",
                 data: {
-                    selectedProducts: selectedProductsArray
+                    selectedProducts: selectedProductsArray,
                 },
                 headers: {
                     'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
                 },
-                dataType: "json", // Assuming the response will be in JSON format
+                dataType: "json",
                 success: function(response) {
                     if (response.data.passed) {
+                        if (printReceipt) {
+                            window.open(response.data.receiptUrl, '_blank');
+                        }
                         Swal.fire({
                             icon: 'success',
-                            title: '<?= __("Succeded") ?>',
-                            text: '<?= __("Sale Number : ") ?>' + response.data.orderId + ' <?= __("Succeded") ?>',
+                            title: '<?= __("Succeeded") ?>',
+                            text: '<?= __("Sale Number : ") ?>' + response.data.orderId + ' <?= __("Succeeded") ?>',
                         }).then(() => {
                             location.reload();
                         });
@@ -214,7 +239,7 @@
                         Swal.fire({
                             icon: 'error',
                             title: '<?= __("Failed") ?>',
-                            text: '<?= __("Failed to proccess sales") ?>',
+                            text: '<?= __("Failed to process sales") ?>',
                         });
                     }
                 },
@@ -222,12 +247,10 @@
                     console.error(error);
                 }
             });
-            });
-
-
-            // Now you have an array of selected products with id, quantity, and price
-            // You can use this array for further processing.
         });
+    }
+});
+
         $('#category-id').on('change', function() {
             const categoryId = $(this).val();
             updateProductList(categoryId, $('#brand-id').val());

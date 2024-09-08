@@ -1,31 +1,44 @@
 <?php
+
 /**
  * @var \App\View\AppView $this
  * @var \App\Model\Entity\Contact $contact
  */
+// dd($this->request->getParam('_locale'));
 ?>
-<div class="row">
-    <aside class="column">
-        <div class="side-nav">
-            <h4 class="heading"><?= __('Actions') ?></h4>
-            <?= $this->Html->link(__('List Contacts'), ['action' => 'index'], ['class' => 'side-nav-item']) ?>
+
+<div class="card shadow mb-4 col-md-12">
+    <div class="card-header py-3">
+        <h6 class="m-0 font-weight-bold text-primary"><?= __('Add Contact') ?></h6>
+    </div>
+    <div class="card-body">
+        <?= $this->Form->create($contact) ?>
+        <div class="row">
+            <div class="col"><?= $this->Form->control('name', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col"><?= $this->Form->control('contact_id', ['class' => 'form-control bg-light border-0 small']); ?></div>
         </div>
-    </aside>
-    <div class="column column-80">
-        <div class="contacts form content">
-            <?= $this->Form->create($contact) ?>
-            <fieldset>
-                <legend><?= __('Add Contact') ?></legend>
-                <?php
-                    echo $this->Form->control('name');
-                    echo $this->Form->control('phone');
-                    echo $this->Form->control('email');
-                    echo $this->Form->control('created_at');
-                    echo $this->Form->control('modified_at');
-                ?>
-            </fieldset>
-            <?= $this->Form->button(__('Submit')) ?>
-            <?= $this->Form->end() ?>
+        <div class="row">
+            <div class="col"><?= $this->Form->control('phone', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col"><?= $this->Form->control('email', ['class' => 'form-control bg-light border-0 small']); ?></div>
+        </div><br>
+        <div class="row">
+            <div class="col-sm-12">
+                <button id="submit-info" type="submit" href="" class="btn btn-success btn-icon-split">
+                    <span class="icon text-white-50">
+                        <i class="fas fa-check"></i>
+                    </span>
+                    <span class="text"><?= __('Submit') ?></span>
+                </button>
+                <a id="cancel-info" type="link" href="<?= $this->Url->build(['action' => 'index']) ?>" class="btn btn-danger btn-icon-split">
+                    <span class="icon text-white-50">
+                    <i class="fas fa-times"></i>
+                    </span>
+                    <span class="text"><?= __('Cancel') ?></span>
+                </a>
+            </div>
         </div>
+        <?= $this->Form->end() ?>
     </div>
 </div>
+<!-- Include jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>

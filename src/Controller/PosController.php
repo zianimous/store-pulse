@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace App\Controller;
@@ -8,6 +9,11 @@ use App\Model\Table\ProductBrandsTable;
 use App\Model\Table\ProductCategoriesTable;
 use App\Model\Table\ProductsOrdersTable;
 use App\Model\Table\ProductsTable;
+use Cake\Core\Configure;
+use Cake\Routing\Router;
+use Cake\View\View;
+use Mpdf\Mpdf;
+use Mpdf\MpdfException;
 
 /**
  * Pos Controller
@@ -152,19 +158,151 @@ class PosController extends AppController
                 if ($this->ProductsOrders->save($newOrderProduct)) {
                     $product->quantity -= floatval($sale['quantity']);
                     $this->Products->save($product);
-                    $saved ++;
+                    $saved++;
                 }
             }
             if ($saved == count($sales['selectedProducts'])) {
                 $savingResult = [
                     'passed' => true,
                     'orderId' => $result->id,
+                    'receiptUrl' => Router::url(['controller' => 'Pos', 'action' => 'printReceipt', $result->id], true)
                 ];
             }
         }
         $this->response = $this->response->withType('application/json')
-            ->withStringBody(json_encode(['data' => $savingResult])); // Return data as JSON
+            ->withStringBody(json_encode(['data' => $savingResult]));
         return $this->response;
     }
 
+
+    public function printReceipt($orderId)
+    {
+        $this->viewBuilder()->disableAutoLayout();
+        $this->autoRender = false;
+        $this->Orders = $this->fetchTable('Orders');
+
+        $order = $this->Orders->get($orderId, [
+            'contain' => ['ProductsOrders', 'ProductsOrders.Products', 'Customers']
+        ]);
+
+        $html = $this->createReceiptHtml($order);
+
+        $mpdf = new Mpdf();
+
+        $mpdf->WriteHTML($html);
+
+        return $this->response
+            ->withType('application/pdf')
+            ->withHeader('Content-Disposition', 'inline; filename="receipt_' . $orderId . '.pdf"')
+            ->withStringBody($mpdf->Output('', 'S'));
+    }
+
+
+    private function createReceiptHtml($order)
+    {
+        $companyName = Configure::read('AppSettings.companyName');
+        $currency = Configure::read('AppSettings.currency');
+        $html = '
+        <html>
+        <head>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    margin: 20px;
+                    padding: 0;
+                    color: #333;
+                }
+                .container {
+                    width: 100%;
+                    max-width: 800px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    border: 1px solid #ddd;
+                    border-radius: 8px;
+                    background-color: #f9f9f9;
+                }
+                h1 {
+                    font-size: 24px;
+                    margin-bottom: 20px;
+                    color: #444;
+                    text-align: center;
+                }
+                .order-details {
+                    margin-bottom: 20px;
+                }
+                .order-details p {
+                    margin: 5px 0;
+                }
+                .items table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                .items th, .items td {
+                    padding: 12px 8px;
+                    border-bottom: 1px solid #ddd;
+                    text-align: left;
+                }
+                .items th {
+                    background-color: #f2f2f2;
+                    font-weight: bold;
+                    color: #444;
+                }
+                .items td {
+                    color: #333;
+                }
+                .items td:last-child {
+                    text-align: right;
+                }
+                .total {
+                    font-size: 18px;
+                    font-weight: bold;
+                    text-align: right;
+                    margin-top: 20px;
+                    padding-top: 10px;
+                    border-top: 2px solid #ddd;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>' . htmlspecialchars($companyName) . '</h1>
+                <h1>Receipt</h1>
+                <div class="order-details">
+                    <p>Order ID: ' . htmlspecialchars("$order->id") . '</p>
+                    <p>Date: ' . htmlspecialchars(date('Y-m-d')) . '</p>
+                </div>
+                <div class="items">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>' . __("Product Name") . '</th>
+                                <th>' . __("Quantity") . '</th>
+                                <th>' . __("Total Price (TTC)") . '</th>
+                            </tr>
+                        </thead>
+                        <tbody>';
+        
+        foreach ($order->products_orders as $item) {
+            $html .= '
+                            <tr>
+                                <td>' . htmlspecialchars($item->product->name) . '</td>
+                                <td>' . htmlspecialchars("$item->quantity") . '</td>
+                                <td>' . number_format($item->ttc, 2) . '</td>
+                            </tr>';
+        }
+    
+        $html .= '
+                        </tbody>
+                    </table>
+                </div>
+                <div class="total">
+                    <p>Total: ' . number_format(intval($order->total_ttc), 2) . " " . $currency . '</p>
+                </div>
+            </div>
+        </body>
+        </html>';
+    
+        return $html;
+    }
+    
 }
