@@ -76,7 +76,7 @@
                                 'value' => $settings['company_logo']
                             ]) ?>
                         </div>
-                        
+
                         <div class="form-group">
                             <?= $this->Form->control('settings.currency', [
                                 'label' => 'Currency',
@@ -85,7 +85,7 @@
                                 'value' => $settings['currency']
                             ]) ?>
                         </div>
-                        
+
                         <div class="form-group">
                             <?= $this->Form->control('settings.print_order_date', [
                                 'label' => 'Include Order Date',
@@ -119,10 +119,22 @@
         </div>
 
         <!-- Save Button -->
-        <div class="text-center">
-            <?= $this->Form->button(__('Save Settings'), ['class' => 'btn btn-primary btn-user btn-block']) ?>
+        <div class="col-sm-12">
+            <button id="submit-info" type="submit" href="" class="btn btn-primary btn-icon-split">
+                <span class="icon text-white-50">
+                    <i class="fas fa-save"></i>
+                </span>
+                <span class="text"><?= __('Save Settings') ?></span>
+            </button>
+            <a id="submit-info" type="link" href="<?= $this->Url->build(['action' => 'advanced']) ?>" class="btn btn-secondary btn-icon-split">
+                <span class="icon text-white-50">
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+                <span class="text"><?= __('Advanced') ?></span>
+            </a>
             <?= $this->Form->end() ?>
-        </div>
+        </div><br>
+
 
     </div>
 </div>

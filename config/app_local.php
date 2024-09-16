@@ -47,7 +47,8 @@ return [
             'username' => 'root',
             'password' => '',
 
-            'database' => 'pos',
+            // 'database' => 'pos',
+            'database' => 'pos_b',
             /*
              * If not using the default 'public' schema with the PostgreSQL driver
              * set it here.
