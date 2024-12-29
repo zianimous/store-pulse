@@ -12,8 +12,7 @@ function translateColumns($columns) {
 $(document).ready(function () {
     var columns = <?= json_encode($columns) ?>;
     var translations = <?= (translateColumns($columns)) ?>;
-    
-
+    var entityName = '<?= strtolower($enitityName) ?>';
     var dataTable = new DataTable('#<?= strtolower($enitityName) ?>-data-table', {
         async:true,
         ajax: '<?= $this->Url->build(['action' => 'ajaxData']) ?>',
@@ -77,6 +76,16 @@ $(document).ready(function () {
         }
     });
 
+    // Toggle visibility of buttons based on selected rows
+    $('#' + entityName + '-data-table').on('change', '.select-checkbox', function() {
+        var selectedCheckboxes = $('.select-checkbox:checked');
+        $('#delete-info').toggle(selectedCheckboxes.length > 0);
+
+        if (entityName === 'product') {
+            $('#print-ticket').toggle(selectedCheckboxes.length > 0);
+        }
+    });
+
     $('#<?= strtolower($enitityName) ?>-data-table').on('change', '#select-all', function() {
         $('.select-checkbox').prop('checked', $(this).prop('checked'));
     });
@@ -133,8 +142,74 @@ $(document).ready(function () {
             }
         });
     });
+
+    // Print Ticket functionality for product table
+ // Print Ticket functionality for product table
+ $('#print-ticket').on('click', function() {
+    if (entityName !== 'product') return;
+
+    var selectedProducts = $('.select-checkbox:checked').map(function() {
+        var rowData = dataTable.row($(this).closest('tr')).data();
+        return {
+            name: rowData.name, // Replace with actual column name for product name
+            price: rowData.price // Replace with actual column name for unit price
+        };
+    }).get();
+
+    if (selectedProducts.length === 0) {
+        Swal.fire({
+            icon: 'info',
+            title: 'No Product Selected',
+            text: 'Please select at least one product to print.',
+        });
+        return;
+    }
+
+    // Generate HTML for tickets with proper dimensions
+    var ticketHtml = '<div style="width: 80mm; font-family: Arial, sans-serif; line-height: 1.5; margin: 0 auto;">';
+    selectedProducts.forEach(function(product) {
+        ticketHtml += `
+        <div style="padding: 10px; margin-bottom: 10px; border-bottom: 1px dashed #000;">
+            <p style="text-align: center; font-size: 16px; font-weight: bold;">${product.name}</p>
+            <p style="text-align: center; font-size: 14px; font-weight: bold;">${product.price} DA</p>
+        </div>`;
+    });
+    ticketHtml += '</div>';
+
+    // Open a new window for printing
+    var ticketWindow = window.open('', '_blank', 'width=320,height=600');
+    ticketWindow.document.write(`
+    <html>
+        <head>
+            <title>Ticket</title>
+            <style>
+                @media print {
+                    body {
+                        margin: 0;
+                        padding: 0;
+                        width: 80mm;
+                    }
+                    div {
+                        width: 80mm;
+                        margin: 0 auto;
+                        page-break-after: always;
+                        page-break-inside: avoid;
+                    }
+                }
+            </style>
+        </head>
+        <body>${ticketHtml}</body>
+    </html>
+    `);
+    ticketWindow.document.close();
+    ticketWindow.focus();
+    ticketWindow.print();
+    ticketWindow.close();
+});
+
 });
 </script>
+
 
 
 
