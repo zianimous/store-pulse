@@ -152,7 +152,7 @@ $(document).ready(function () {
         var rowData = dataTable.row($(this).closest('tr')).data();
         return {
             name: rowData.name, // Replace with actual column name for product name
-            price: rowData.price // Replace with actual column name for unit price
+            price: rowData.price // Replace with actual column name for price
         };
     }).get();
 
@@ -165,46 +165,32 @@ $(document).ready(function () {
         return;
     }
 
-    // Generate HTML for tickets with proper dimensions
-    var ticketHtml = '<div style="width: 80mm; font-family: Arial, sans-serif; line-height: 1.5; margin: 0 auto;">';
-    selectedProducts.forEach(function(product) {
-        ticketHtml += `
-        <div style="padding: 10px; margin-bottom: 10px; border-bottom: 1px dashed #000;">
-            <p style="text-align: center; font-size: 16px; font-weight: bold;">${product.name}</p>
-            <p style="text-align: center; font-size: 14px; font-weight: bold;">${product.price} DA</p>
-        </div>`;
+    // Send the selected products to the server
+    $.ajax({
+        type: 'POST',
+        url: '<?= $this->Url->build(['action' => 'generateTicket']) ?>',
+        data: { selectedProducts: selectedProducts },
+        headers: {
+            'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
+        },
+        success: function() {
+            Swal.fire({
+                icon: 'success',
+                title: 'PDF Generated',
+                text: 'The PDF has been successfully generated and will open shortly.',
+            }).then(() => {
+                location.reload();
+            });
+        },
+        error: function(xhr, textStatus, errorThrown) {
+            console.error(errorThrown);
+            Swal.fire({
+                title: 'Error',
+                text: 'An error occurred while generating the PDF.',
+                icon: 'error',
+            });
+        }
     });
-    ticketHtml += '</div>';
-
-    // Open a new window for printing
-    var ticketWindow = window.open('', '_blank', 'width=320,height=600');
-    ticketWindow.document.write(`
-    <html>
-        <head>
-            <title>Ticket</title>
-            <style>
-                @media print {
-                    body {
-                        margin: 0;
-                        padding: 0;
-                        width: 80mm;
-                    }
-                    div {
-                        width: 80mm;
-                        margin: 0 auto;
-                        page-break-after: always;
-                        page-break-inside: avoid;
-                    }
-                }
-            </style>
-        </head>
-        <body>${ticketHtml}</body>
-    </html>
-    `);
-    ticketWindow.document.close();
-    ticketWindow.focus();
-    ticketWindow.print();
-    ticketWindow.close();
 });
 
 });

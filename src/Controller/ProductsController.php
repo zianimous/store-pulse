@@ -187,5 +187,45 @@ class ProductsController extends AppController
         
     }
 
+    public function generateTicket()
+    {
+        // Load mPDF library
+        require_once ROOT . DS . 'vendor' . DS . 'autoload.php';
+        $mpdf = new \Mpdf\Mpdf([
+            'mode' => 'utf-8',
+            'format' => [40, 20], // 40mm x 20mm (4cm x 2cm)
+            'margin_left' => 0,
+            'margin_right' => 0,
+            'margin_top' => 0,
+            'margin_bottom' => 0,
+        ]);
+    
+        // Fetch selected data from request
+        $selectedProducts = $this->request->getData('selectedProducts');
+        if (empty($selectedProducts)) {
+            $this->Flash->error(__('No products selected.'));
+            return $this->redirect($this->referer());
+        }
+    
+        // Prepare HTML for tickets
+        $html = '';
+        foreach ($selectedProducts as $product) {
+            $html .= '
+                <div style="width: 38mm; height: 18mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.2;">
+                    <strong>' . htmlspecialchars($product['name']) . '</strong><br>
+                    <span>' . htmlspecialchars($product['price']) . ' DA</span>
+                </div>';
+        }
+    
+        // Generate PDF
+        $mpdf->WriteHTML($html);
+        $filename = 'tickets.pdf';
+    
+        // Stream PDF to browser
+        $mpdf->Output($filename, 'I'); // 'I' for inline display
+    }
+    
+
+
     
 }
