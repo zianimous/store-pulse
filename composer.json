@@ -12,7 +12,7 @@
         "cakephp/localized": "^5.0",
         "cakephp/migrations": "^4.0.0",
         "cakephp/plugin-installer": "^2.0",
-        "mobiledetect/mobiledetectlib": "^3.74",
+        "mobiledetect/mobiledetectlib": "^4.8",
         "mpdf/mpdf": "^8.2"
     },
     "require-dev": {
