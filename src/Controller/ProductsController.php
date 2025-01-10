@@ -21,10 +21,13 @@ class ProductsController extends AppController
     {
         $columns = $this->DataTableUtility->getTableColumns('Products');
         $columns = array_slice($columns, 0, -2);
-        unset($columns[8]);
-        unset($columns[3]);
         unset($columns[2]);
-        unset($columns[7]);
+        unset($columns[3]);
+        unset($columns[4]);
+        unset($columns[5]);
+        unset($columns[9]);
+        unset($columns[10]);
+        unset($columns[11]);
         $columns = array_values($columns);
         $associatedDatas = [
             'brand_id' => $this->Products->ProductBrands->find('list'),
@@ -221,11 +224,36 @@ class ProductsController extends AppController
         // Prepare HTML for tickets
         $html = '';
         foreach ($selectedProducts as $product) {
-            $html .= '
+            if ($settings['include_barcode'] || $settings['include_qr_code']) {
+                $html .= '<div style="width: 42mm; height: 32mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">';
+                    
+                if ($settings['include_product_name']) {
+                    $html .= '<strong>' . htmlspecialchars($product['name']) . '</strong><br>';
+                } 
+                if ($settings['include_barcode'] && isset($product['ean_13'])) {
+                    // Generate barcode HTML from ean_13
+                    $html .= '<span class=".libre-barcode-ean13-text-regular">' . $product['ean_13'] . '</span><br>';
+                }
+                if ($settings['include_price']) {
+                    $html .= '<strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>';
+                } 
+                $html .= '</div>';
+                dd($html);
+            } else {
+                $html .= '
                 <div style="width: 42mm; height: 22mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">
-                    <strong>' . htmlspecialchars($product['name']) . '</strong><br>
-                    <strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>
-                </div>';
+                    ' ;
+                if ($settings['include_product_name']) {
+                    $html .= '<strong>' . htmlspecialchars($product['name']) . '</strong><br>';
+                } 
+                if ($settings['include_price']) {
+                    $html .= '<strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>';
+                } 
+                    
+                   
+                $html .= '</div>';
+            }
+            
         }
     
         // Generate PDF
@@ -235,6 +263,22 @@ class ProductsController extends AppController
         // Stream PDF to browser
         $mpdf->Output($filename, 'I'); // 'I' for inline display
     }
+
+    public function addBarcodes()
+    {
+        // Add barcodes to all products and get the number of updated products
+        $updatedCount = $this->CodeUtilities->addBarcodesToAllProducts();
+    
+        // Return a JSON response with the updated count
+        $this->set([
+            'success' => true,
+            'message' => __("{0} products have been updated with new barcodes.", $updatedCount),
+            'updated_count' => $updatedCount,
+            '_serialize' => ['success', 'message', 'updated_count'] // Tells CakePHP to serialize the response fields
+        ]);
+    }
+    
+
     
 
 

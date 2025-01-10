@@ -151,6 +151,8 @@ $(document).ready(function () {
     var selectedProducts = $('.select-checkbox:checked').map(function() {
         var rowData = dataTable.row($(this).closest('tr')).data();
         return {
+            id: rowData.id,
+            ean_13: rowData.ean_13,
             name: rowData.name, // Replace with actual column name for product name
             price: rowData.price // Replace with actual column name for price
         };

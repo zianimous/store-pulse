@@ -30,4 +30,19 @@ class DataTableUtilityComponent extends Component
         $connection = TableRegistry::getTableLocator()->get('Products')->getConnection();
         return $connection->getSchemaCollection()->describe($tableName)->columns();
     }
+
+    public function generateBarcode(string $barcode): string
+    {
+        // Use a barcode generation library or external service here.
+        return 'https://barcode.tec-it.com/barcode.ashx?data=' . urlencode($barcode) . '&code=Code128&dpi=96';
+    }
+
+    /**
+     * Generate a QR code image URL (Placeholder function).
+     */
+    public function generateQRCode(string $data): string
+    {
+        // Use a QR code generation library or external service here.
+        return 'https://api.qrserver.com/v1/create-qr-code/?data=' . urlencode($data) . '&size=50x50';
+    }
 }

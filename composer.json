@@ -13,7 +13,9 @@
         "cakephp/migrations": "^4.0.0",
         "cakephp/plugin-installer": "^2.0",
         "mobiledetect/mobiledetectlib": "^3.74",
-        "mpdf/mpdf": "^8.2"
+        "mpdf/mpdf": "^8.2",
+        "picqer/php-barcode-generator": "^3.2",
+        "zendframework/zend-barcode": "^2.5"
     },
     "require-dev": {
         "cakephp/bake": "^3.0.0",

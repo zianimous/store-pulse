@@ -57,6 +57,7 @@
             <!-- Card Content - Collapse -->
             <div class="collapse" id="collapsePrintSettings">
                 <div class="card-body">
+                <div style="width: 42mm; height: 32mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;"><strong>33 wat</strong><br><span class="libre-barcode-ean13-text-regular">0000159605750</span><br><strong><span>2000.00 DA</span></strong></div>
                     <fieldset>
                         <div class="form-group">
                             <?= $this->Form->control('settings.name_in_header', [

@@ -46,6 +46,7 @@ class AppController extends Controller
 
         $this->loadComponent('Flash');
         $this->loadComponent('DataTableUtility');
+        $this->loadComponent('CodeUtilities');
         $this->viewBuilder()->setHelpers(['DataTableView', 'Math']);
         $this->loadComponent('Authentication.Authentication');
         $chosenLanguage = $this->getRequest()->getQuery('lan');
