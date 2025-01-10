@@ -11,5 +11,9 @@
     "auto_passage": false,
     "auto_passage_date": "2025-01-01",
     "exercise_database_name": "new db name",
-    "print_totals": false
+    "print_totals": false,
+    "include_barcode":false,
+    "include_qr_code": false,
+    "include_product_name": true,
+    "include_price":true
 }

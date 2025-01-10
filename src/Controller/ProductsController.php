@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace App\Controller;
 
+use Cake\Http\Exception\NotFoundException;
+
 /**
  * Products Controller
  *
@@ -199,6 +201,15 @@ class ProductsController extends AppController
             'margin_top' => 0,
             'margin_bottom' => 0,
         ]);
+
+        $settingsFile = CONFIG . 'settings.json';
+
+        if (!file_exists($settingsFile)) {
+            throw new NotFoundException(__('Settings file not found.'));
+        }
+
+        $settings = json_decode(file_get_contents($settingsFile), true);
+        
     
         // Fetch selected data from request
         $selectedProducts = $this->request->getData('selectedProducts');
@@ -211,9 +222,9 @@ class ProductsController extends AppController
         $html = '';
         foreach ($selectedProducts as $product) {
             $html .= '
-                <div style="width: 38mm; height: 18mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 11pt; line-height: 1.2;">
+                <div style="width: 42mm; height: 22mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">
                     <strong>' . htmlspecialchars($product['name']) . '</strong><br>
-                    <span>' . htmlspecialchars($product['price']) . ' DA</span>
+                    <strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>
                 </div>';
         }
     

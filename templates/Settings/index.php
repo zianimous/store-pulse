@@ -58,7 +58,6 @@
             <div class="collapse" id="collapsePrintSettings">
                 <div class="card-body">
                     <fieldset>
-
                         <div class="form-group">
                             <?= $this->Form->control('settings.name_in_header', [
                                 'label' => 'Name displayed in the header',
@@ -67,7 +66,6 @@
                                 'value' => $settings['name_in_header']
                             ]) ?>
                         </div>
-
                         <div class="form-group">
                             <?= $this->Form->control('settings.company_logo', [
                                 'label' => 'Logo',
@@ -76,7 +74,6 @@
                                 'value' => $settings['company_logo']
                             ]) ?>
                         </div>
-
                         <div class="form-group">
                             <?= $this->Form->control('settings.currency', [
                                 'label' => 'Currency',
@@ -85,7 +82,6 @@
                                 'value' => $settings['currency']
                             ]) ?>
                         </div>
-
                         <div class="form-group">
                             <?= $this->Form->control('settings.print_order_date', [
                                 'label' => 'Include Order Date',
@@ -118,23 +114,71 @@
             </div>
         </div>
 
+        <!-- Ticket Print Settings Card -->
+        <div class="card shadow mb-4">
+            <!-- Card Header - Accordion -->
+            <a href="#collapseTicketPrintSettings" class="d-block card-header py-3 collapsed" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="collapseTicketPrintSettings">
+                <h6 class="m-0 font-weight-bold text-primary"><?= __('Ticket Print Settings') ?></h6>
+            </a>
+            <!-- Card Content - Collapse -->
+            <div class="collapse" id="collapseTicketPrintSettings">
+                <div class="card-body">
+                    <fieldset>
+                        <div class="form-group">
+                            <?= $this->Form->control('settings.include_barcode', [
+                                'label' => 'Include Barcode',
+                                'type' => 'checkbox',
+                                'class' => 'form-check-input',
+                                'checked' => $settings['include_barcode']
+                            ]) ?>
+                            
+                        </div>
+                        <div class="form-group">
+                            <?= $this->Form->control('settings.include_qr_code', [
+                                'label' => 'Include QR Code',
+                                'type' => 'checkbox',
+                                'class' => 'form-check-input',
+                                'checked' => $settings['include_qr_code']
+                            ]) ?>
+                            
+                        </div>
+                        <div class="form-group">
+                            <?= $this->Form->control('settings.include_product_name', [
+                                'label' => 'Include Product Name',
+                                'type' => 'checkbox',
+                                'class' => 'form-check-input',
+                                'checked' => $settings['include_product_name']
+                            ]) ?>
+                        </div>
+                        <div class="form-group">
+                            <?= $this->Form->control('settings.include_price', [
+                                'label' => 'Include Price',
+                                'type' => 'checkbox',
+                                'class' => 'form-check-input',
+                                'checked' => $settings['include_price']
+                            ]) ?>
+                            
+                        </div>
+                    </fieldset>
+                </div>
+            </div>
+        </div>
+
         <!-- Save Button -->
         <div class="col-sm-12">
-            <button id="submit-info" type="submit" href="" class="btn btn-primary btn-icon-split">
+            <button id="submit-info" type="submit" class="btn btn-primary btn-icon-split">
                 <span class="icon text-white-50">
                     <i class="fas fa-save"></i>
                 </span>
                 <span class="text"><?= __('Save Settings') ?></span>
             </button>
-            <a id="submit-info" type="link" href="<?= $this->Url->build(['action' => 'advanced']) ?>" class="btn btn-secondary btn-icon-split">
+            <a id="submit-info" href="<?= $this->Url->build(['action' => 'advanced']) ?>" class="btn btn-secondary btn-icon-split">
                 <span class="icon text-white-50">
                     <i class="fas fa-arrow-right"></i>
                 </span>
                 <span class="text"><?= __('Advanced') ?></span>
             </a>
             <?= $this->Form->end() ?>
-        </div><br>
-
-
+        </div>
     </div>
 </div>

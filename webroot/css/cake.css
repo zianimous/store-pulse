@@ -185,7 +185,6 @@ th {
     margin-bottom: 2.0rem;
 }
 .input.radio input,
-.input.checkbox input,
 .input.multicheckbox input {
     margin: 0;
 }
@@ -297,3 +296,4 @@ input[type='color'] {
         content: " \2190";
     }
 }
+
