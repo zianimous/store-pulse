@@ -277,6 +277,43 @@ class ProductsController extends AppController
             '_serialize' => ['success', 'message', 'updated_count'] // Tells CakePHP to serialize the response fields
         ]);
     }
+
+    public function getProductPrice() {
+        $this->request->allowMethod(['post', 'ajax']); // Allow only POST and AJAX requests
+        $this->autoRender = false;
+    
+        $response = [];
+        
+        // Validate the request data
+        $data = $this->request->getData();
+        if (empty($data['productId'])) {
+            $response = [
+                'status' => 'error',
+                'message' => __('Invalid product ID')
+            ];
+        } else {
+            try {
+                // Fetch the product by ID and get its price
+                $product = $this->Products->get($data['productId'], ['fields' => ['price']]);
+                $response = [
+                    'status' => 'success',
+                    'price' => $product->price
+                ];
+            } catch (\Exception $e) {
+                // Handle the case where the product is not found
+                $response = [
+                    'status' => 'error',
+                    'message' => __('Product not found')
+                ];
+            }
+        }
+
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode(['response' => $response])); // Return data as JSON
+        return $this->response;
+    }
+    
+    
     
 
     
