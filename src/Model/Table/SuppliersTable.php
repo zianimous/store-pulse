@@ -43,6 +43,8 @@ class SuppliersTable extends Table
         $this->setTable('suppliers');
         $this->setDisplayField('name');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
 
         $this->hasMany('Orders', [
             'foreignKey' => 'supplier_id',

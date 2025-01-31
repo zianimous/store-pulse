@@ -40,6 +40,7 @@ class ProductBrandsTable extends Table
         $this->setTable('product_brands');
         $this->setDisplayField('brand_name');
         $this->setPrimaryKey('id');
+        $this->addBehavior('TrackUser');
     }
 
     /**

@@ -169,4 +169,440 @@ msgstr "Prix"
 msgid "Category"
 msgstr "Categorie"
 
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Generate Report"
+msgstr "Générer un rapport"
+
+msgid "Total Sales"
+msgstr "Total des ventes"
+
+msgid "Total Inventory Value"
+msgstr "Valeur totale du stock"
+
+msgid "Total Products in Stock"
+msgstr "Produits en stock"
+
+msgid "Profit Margins"
+msgstr "Marge bénéficiaire"
+
+msgid "Sales"
+msgstr "Ventes"
+
+msgid "Profit"
+msgstr "Bénéfice"
+
+msgid "Earnings Overview"
+msgstr "Aperçu des gains"
+
+msgid "Revenue Sources"
+msgstr "Sources de revenus"
+
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Fév"
+
+msgid "Mar"
+msgstr "Mar"
+
+msgid "Apr"
+msgstr "Avr"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "Jun"
+msgstr "Juin"
+
+msgid "Jul"
+msgstr "Jui"
+
+msgid "Aug"
+msgstr "Aoû"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Oct"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Déc"
+
+msgid "Order Reference"  
+msgstr "Référence de commande" 
+
+msgid "Total"  
+msgstr "Total"  
+
+msgid "Date"  
+msgstr "Date"  
+
+msgid "Order"  
+msgstr "commande" 
+
+msgid "Recent Orders"  
+msgstr "Commandes récentes" 
+
+msgid "Stock management"  
+msgstr "Gestion des stocks"  
+msgid "Products"  
+msgstr "Produits"  
+msgid "Products list"  
+msgstr "Liste des produits"  
+msgid "Add product"  
+msgstr "Ajouter un produit"  
+msgid "Add Product"  
+msgstr "Ajouter un produit"  
+msgid "Orders"  
+msgstr "Commandes"  
+msgid "Orders list"  
+msgstr "Liste des commandes"  
+msgid "Order list"  
+msgstr "Liste des commandes"  
+msgid "Add order"  
+msgstr "Ajouter une commande"  
+msgid "Others"  
+msgstr "Autres"  
+msgid "Brands"  
+msgstr "Marques"  
+msgid "Models"  
+msgstr "Modèles"  
+msgid "Categories"  
+msgstr "Catégories"  
+msgid "Engagement management"  
+msgstr "Gestion des engagements"  
+msgid "Suppliers"  
+msgstr "Fournisseurs"  
+msgid "Suppliers list"  
+msgstr "Liste des fournisseurs"  
+msgid "Add supplier"  
+msgstr "Ajouter un fournisseur"  
+msgid "Customers"  
+msgstr "Clients"  
+msgid "Customers list"  
+msgstr "Liste des clients"  
+msgid "Add customer"  
+msgstr "Ajouter un client"  
+msgid "Contacts"  
+msgstr "Contacts"  
+msgid "Addons"  
+msgstr "Modules complémentaires"  
+msgid "Toggle Sidebar"  
+msgstr "Basculer la barre latérale" 
+msgid "Best Selling Items"  
+msgstr "Meilleurs Produits Vendu" 
+msgid "Sold"  
+msgstr "Vendu" 
+msgid "Categories & Brands"
+msgstr "Catégories et Marques"
+
+msgid "Processing Sales"
+msgstr "Traitement des ventes"
+
+msgid "Quantity"
+msgstr "Quantité"
+
+msgid "Products"
+msgstr "Produits"
+
+msgid "Subtotal"
+msgstr "Sous-total"
+
+msgid "Action"
+msgstr "Action"
+
+msgid "Complete Sale"
+msgstr "Vente terminée"
+
+msgid "Print Receipt"
+msgstr "Imprimer le reçu"
+
+msgid "Confirm"
+msgstr "Confirmer"
+
+msgid "Succeeded"
+msgstr "Réussi"
+
+msgid "Failed"
+msgstr "Échoué"
+
+msgid "No Products Selected"
+msgstr "Aucun produit sélectionné"
+
+msgid "You must choose at least one product"
+msgstr "Vous devez choisir au moins un produit"
+
+msgid "Sale Number"
+msgstr "Numéro de vente"
+
+msgid "Total Quantity"
+msgstr "Quantité totale"
+
+msgid "Total Price"
+msgstr "Prix total"
+
+msgid "Search by product"
+msgstr "Rechercher par produit"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Point Of Sales"
+msgstr "Point De Vente"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Alerts Center"
+msgstr "Centre D'Alerte"
+
+msgid "Show All Alerts"
+msgstr "Afficher Toutes Les Alertes"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Message Center"
+msgstr "Centre De Messages"
+
+msgid "Read More Messages"
+msgstr "Lire Plus De Messages"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Activity Log"
+msgstr "Journal D'Activité"
+
+msgid "Logout"
+msgstr "Se Déconnecter"
+
+msgid "Search for..."
+msgstr "Rechercher..."
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Point Of Sales"
+msgstr "Point De Vente"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Alerts Center"
+msgstr "Centre D'Alerte"
+
+msgid "Show All Alerts"
+msgstr "Afficher Toutes Les Alertes"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Message Center"
+msgstr "Centre De Messages"
+
+msgid "Read More Messages"
+msgstr "Lire Plus De Messages"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Activity Log"
+msgstr "Journal D'Activité"
+
+msgid "Logout"
+msgstr "Se Déconnecter"
+
+msgid "Search for..."
+msgstr "Rechercher..."
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Print Ticket"
+msgstr "Imprimer le ticket"
+
+msgid "Product list"
+msgstr "Liste de produits"
+
+msgid "RH Management"
+msgstr "Gestion des ressources humaines"
+
+msgid "Employees"
+msgstr "Employés"
+
+msgid "Employees list"
+msgstr "Liste des employés"
+
+msgid "Add Employee"
+msgstr "Ajouter un employé"
+
+msgid "Roles & Permissions"
+msgstr "Rôles et permissions"
+
+msgid "Roles list"
+msgstr "Liste des rôles"
+
+msgid "Add Role"
+msgstr "Ajouter un rôle"
+
+msgid "Departments"
+msgstr "Départements"
+
+msgid "Departments list"
+msgstr "Liste des départements"
+
+msgid "Add Department"
+msgstr "Ajouter un département"
+
+msgid "Addons"
+msgstr "Modules complémentaires"
+
+msgid "Customer"
+msgstr "Client"
+
+msgid "Order_date"
+msgstr "Date de commande"
+
+msgid "Total_quantity"
+msgstr "Quantité totale"
+
+msgid "Total_ht"
+msgstr "Total HT"
+
+msgid "Total_tva"
+msgstr "Total TVA"
+
+msgid "Total_ttc"
+msgstr "Total TTC"
+
+msgid "Total_discount"
+msgstr "Remise totale"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Sales Journal"
+msgstr "Journal des Ventes"
+
+msgid "Submit"
+msgstr "Soumettre"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Select a customer"
+msgstr "Sélectionner un client"
+
+msgid "Select a supplier"
+msgstr "Sélectionner un fournisseur"
+
+msgid "Select a product"
+msgstr "Sélectionner un produit"
+
+msgid "Add Order"
+msgstr "Ajouter une commande"
+
+msgid "Edit Order"
+msgstr "Modifier une commande"
+
+msgid "Total HT"
+msgstr "Total HT"
+
+msgid "Total TVA"
+msgstr "Total TVA"
+
+msgid "Total TTC"
+msgstr "Total TTC"
+
+msgid "Brand_name"
+msgstr "Nom de la marque"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Created_at"
+msgstr "Créé à"
+
+msgid "Modified_at"
+msgstr "Modifié à"
+
+msgid "Brand list"
+msgstr "Liste des marques"
+
+msgid "Brand Name"
+msgstr "Nom de la marque"
+
+msgid "Add brand"
+msgstr "Ajouter une marque"
+
+msgid "Edit brand"
+msgstr "Modifier La marque"
+
+msgid "Model List"
+msgstr "Liste des modèles"
+
+msgid "Model list"
+msgstr "Liste des modèles"
+
+msgid "Model_name"
+msgstr "Nom du modèle"
+
+msgid "Model Name"
+msgstr "Nom du modèle"
+
+msgid "Edit Model"
+msgstr "Modifier le modèle"
+
+msgid "Add Model"
+msgstr "Ajouter un modèle"
+
+msgid "Edit model"
+msgstr "Modifier le modèle"
+
+msgid "Add model"
+msgstr "Ajouter un modèle"
+
+msgid "Category_name"
+msgstr "Nom de la catégorie"
+
+msgid "Category Name"
+msgstr "Nom de la catégorie"
+
+msgid "Category list"
+msgstr "Liste des catégories"
+
+
+msgid "Edit category"
+msgstr "Modifier la catégorie"
+
+msgid "Add category"
+msgstr "Ajouter une catégorie"
+
+
+
+
+
+
+
+
 

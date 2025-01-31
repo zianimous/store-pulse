@@ -20,6 +20,7 @@ class UsersController extends AppController
         $columns = $this->DataTableUtility->getTableColumns('users');
         unset($columns[2]);
         $columns = array_values($columns);
+        $columns = array_slice($columns, 0, count($columns) - 2);
 
         $associatedDatas = [
             'role_id' => $this->Users->UserRoles->find('list'),
@@ -50,7 +51,7 @@ class UsersController extends AppController
         $user = $this->Users->newEmptyEntity();
         if ($this->request->is('post')) {
             $user = $this->Users->patchEntity($user, $this->request->getData());
-            if ($this->Users->save($user)) {
+            if ($this->Users->save($user, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The user has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -73,7 +74,7 @@ class UsersController extends AppController
         $user = $this->Users->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $user = $this->Users->patchEntity($user, $this->request->getData());
-            if ($this->Users->save($user)) {
+            if ($this->Users->save($user, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The user has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

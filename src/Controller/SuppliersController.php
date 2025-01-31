@@ -18,6 +18,7 @@ class SuppliersController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('suppliers');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +47,7 @@ class SuppliersController extends AppController
         $supplier = $this->Suppliers->newEmptyEntity();
         if ($this->request->is('post')) {
             $supplier = $this->Suppliers->patchEntity($supplier, $this->request->getData());
-            if ($this->Suppliers->save($supplier)) {
+            if ($this->Suppliers->save($supplier, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The supplier has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -68,7 +69,7 @@ class SuppliersController extends AppController
         $supplier = $this->Suppliers->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $supplier = $this->Suppliers->patchEntity($supplier, $this->request->getData());
-            if ($this->Suppliers->save($supplier)) {
+            if ($this->Suppliers->save($supplier, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The supplier has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

@@ -27,3 +27,28 @@ msgstr ""
 msgid "An Internal Error Has Occurred."
 msgstr ""
 
+msgid "Customer"
+msgstr "Customer"
+
+msgid "Order_date"
+msgstr "Order Date"
+
+msgid "Total_quantity"
+msgstr "Total Quantity"
+
+msgid "Total_ht"
+msgstr "Total (Excl. Tax)"
+
+msgid "Total_tva"
+msgstr "Total VAT"
+
+msgid "Total_ttc"
+msgstr "Total (Incl. Tax)"
+
+msgid "Total_discount"
+msgstr "Total Discount"
+
+msgid "Actions"
+msgstr "Actions"
+
+

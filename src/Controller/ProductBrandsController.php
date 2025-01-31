@@ -18,6 +18,7 @@ class ProductBrandsController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('product_brands');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +47,7 @@ class ProductBrandsController extends AppController
         $productBrand = $this->ProductBrands->newEmptyEntity();
         if ($this->request->is('post')) {
             $productBrand = $this->ProductBrands->patchEntity($productBrand, $this->request->getData());
-            if ($this->ProductBrands->save($productBrand)) {
+            if ($this->ProductBrands->save($productBrand, ['userId' => $this->AuthenticatedUserid])) {
                 if ($this->request->is('ajax')) {
                     exit;
                 }
@@ -71,7 +72,7 @@ class ProductBrandsController extends AppController
         $productBrand = $this->ProductBrands->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $productBrand = $this->ProductBrands->patchEntity($productBrand, $this->request->getData());
-            if ($this->ProductBrands->save($productBrand)) {
+            if ($this->ProductBrands->save($productBrand, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product brand has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

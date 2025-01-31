@@ -45,6 +45,7 @@ class OrdersTable extends Table
         $this->setTable('orders');
         $this->setDisplayField('id');
         $this->setPrimaryKey('id');
+        $this->addBehavior('TrackUser');
 
         $this->belongsTo('Customers', [
             'foreignKey' => 'customer_id',
@@ -132,6 +133,10 @@ class OrdersTable extends Table
         $rules->add($rules->existsIn('supplier_id', 'Suppliers'), ['errorField' => 'supplier_id']);
 
         return $rules;
+    }
+
+    function getLastOrders($count) {
+        return $this->find('all')->limit($count)->orderBy(['order_date' => 'DESC'])->toArray();
     }
 
     

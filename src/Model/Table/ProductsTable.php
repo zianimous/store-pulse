@@ -46,6 +46,8 @@ class ProductsTable extends Table
         $this->setTable('products');
         $this->setDisplayField('name');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
 
         $this->belongsTo('Suppliers', [
             'foreignKey' => 'supplier_id',

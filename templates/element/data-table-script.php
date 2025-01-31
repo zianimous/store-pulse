@@ -56,6 +56,7 @@ $(document).ready(function () {
             $('td:eq(' + actionsColumnIndex + ')', row).html(actionsColumnHtml);
             var entityName = '<?= strtolower($enitityName) ?>';
             var quantityColumnIndex = columns.indexOf('quantity');
+            var categoryColumnIndex = columns.indexOf('category');
 
             if (entityName === 'product' && quantityColumnIndex !== -1) {
                 var quantityValue = data['quantity'];
@@ -72,6 +73,9 @@ $(document).ready(function () {
                         'font-weight': 'bold'
                     });
                 }
+            }
+            if (entityName === 'product' && categoryColumnIndex !== -1) {
+                
             }
         }
     });

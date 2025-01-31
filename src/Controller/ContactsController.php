@@ -18,6 +18,7 @@ class ContactsController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('Contacts');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +47,7 @@ class ContactsController extends AppController
         $contact = $this->Contacts->newEmptyEntity();
         if ($this->request->is('post')) {
             $contact = $this->Contacts->patchEntity($contact, $this->request->getData());
-            if ($this->Contacts->save($contact)) {
+            if ($this->Contacts->save($contact, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The contact has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -68,7 +69,7 @@ class ContactsController extends AppController
         $contact = $this->Contacts->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $contact = $this->Contacts->patchEntity($contact, $this->request->getData());
-            if ($this->Contacts->save($contact)) {
+            if ($this->Contacts->save($contact, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The contact has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

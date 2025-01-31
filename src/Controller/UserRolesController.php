@@ -18,6 +18,7 @@ class UserRolesController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('user_roles');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +47,7 @@ class UserRolesController extends AppController
         $userRole = $this->UserRoles->newEmptyEntity();
         if ($this->request->is('post')) {
             $userRole = $this->UserRoles->patchEntity($userRole, $this->request->getData());
-            if ($this->UserRoles->save($userRole)) {
+            if ($this->UserRoles->save($userRole, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The user role has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -68,7 +69,7 @@ class UserRolesController extends AppController
         $userRole = $this->UserRoles->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $userRole = $this->UserRoles->patchEntity($userRole, $this->request->getData());
-            if ($this->UserRoles->save($userRole)) {
+            if ($this->UserRoles->save($userRole, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The user role has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

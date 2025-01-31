@@ -15,9 +15,16 @@ class OrdersController extends AppController
      *
      * @return \Cake\Http\Response|null|void Renders view
      */
-    public function index()
+    public function index($id = null)
     {
         $columns = $this->DataTableUtility->getTableColumns('Orders');
+        if ($id == 1) {
+            unset($columns[1]);
+        }elseif ($id == 2) {
+            unset($columns[2]);
+        }
+        $columns = array_values($columns);
+        $columns = array_slice($columns, 0, count($columns) - 4);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +53,7 @@ class OrdersController extends AppController
         $order = $this->Orders->newEmptyEntity();
         if ($this->request->is('post')) {
             $order = $this->Orders->patchEntity($order, $this->request->getData());
-            if ($this->Orders->save($order)) {
+            if ($this->Orders->save($order, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The order has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -90,7 +97,7 @@ class OrdersController extends AppController
                     $this->Orders->ProductsOrders->save($oldProductOrder);
                 }
             }
-            if ($this->Orders->save($order)) {
+            if ($this->Orders->save($order, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The order has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

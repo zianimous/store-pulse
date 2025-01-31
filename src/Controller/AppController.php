@@ -31,6 +31,7 @@ use Cake\I18n\I18n;
 class AppController extends Controller
 {
     public $ChosenLanguage;
+    public $AuthenticatedUserid;
     /**
      * Initialization hook method.
      *
@@ -47,8 +48,10 @@ class AppController extends Controller
         $this->loadComponent('Flash');
         $this->loadComponent('DataTableUtility');
         $this->loadComponent('CodeUtilities');
+        $this->loadComponent('Stats');
         $this->viewBuilder()->setHelpers(['DataTableView', 'Math']);
         $this->loadComponent('Authentication.Authentication');
+        $this->AuthenticatedUserid = $this->request->getAttribute('identity')->id ?? null;
         $chosenLanguage = $this->getRequest()->getQuery('lan');
             if (empty($chosenLanguage)){
                 $chosenLanguage = $this->getRequest()->getSession()->read('chosen-language');
@@ -76,6 +79,8 @@ class AppController extends Controller
     // for all controllers in our application, make index and view
     // actions public, skipping the authentication check
     $this->Authentication->addUnauthenticatedActions([]);
+    $authenticatedUserid = $this->request->getAttribute('identity')->id ?? null;
+        $this->set(compact('authenticatedUserid'));
 }
 
     public function beforeRender(\Cake\Event\EventInterface $event)

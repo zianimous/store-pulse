@@ -53,11 +53,11 @@
                     <table class="table">
                         <thead>
                             <tr>
-                                <th>Name</th>
-                                <th>Quantity</th>
-                                <th>Price</th>
-                                <th>Subtotal</th>
-                                <th>Action</th>
+                                <th><?= __('Name') ?></th>
+                                <th><?= __('Quantity') ?></th>
+                                <th><?= __('Price') ?></th>
+                                <th><?= __('Subtotal') ?></th>
+                                <th><?= __('Action') ?></th>
                             </tr>
                         </thead>
                         <tbody class="products-selected">
@@ -78,8 +78,8 @@
                 </div>
                 <div class="card-body">
                     <!-- Display information about processing sales here -->
-                    <p><strong>Total Quantity:</strong> <span id="processing-total-quantity">0</span></p>
-                    <p><strong>Total Price:</strong> <span id="processing-total-price">0.00</span></p>
+                    <p><strong><?= __('Total Quantity') ?>:</strong> <span id="processing-total-quantity">0</span></p>
+                    <p><strong><?= __('Total Price') ?>:</strong> <span id="processing-total-price">0.00</span></p>
                     <div class="row">
                         <div class="col-sm-8">
                             <button class="btn btn-success" id="complete-sale-btn"><?php echo __('Complete Sale'); ?></button>

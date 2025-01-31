@@ -43,6 +43,8 @@ class ProductModelsTable extends Table
         $this->setTable('product_models');
         $this->setDisplayField('model_name');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
 
         $this->belongsTo('ProductBrands', [
             'foreignKey' => 'brand_id',

@@ -214,7 +214,7 @@
                 totalHT += ht;
             });
 
-            totalTVA = totalHT * 0.2; // Assuming 20% VAT
+            totalTVA = 0; // Assuming 20% VAT
             totalTTC = totalHT + totalTVA;
 
             $('#total-quantity').text(totalQuantity);

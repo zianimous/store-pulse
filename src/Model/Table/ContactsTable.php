@@ -43,6 +43,7 @@ class ContactsTable extends Table
         $this->setTable('contacts');
         $this->setDisplayField('name');
         $this->setPrimaryKey('id');
+        $this->addBehavior('TrackUser');
 
         $this->hasMany('Customers', [
             'foreignKey' => 'contact_id',

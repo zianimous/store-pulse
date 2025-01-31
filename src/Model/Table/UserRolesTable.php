@@ -40,6 +40,7 @@ class UserRolesTable extends Table
         $this->setTable('user_roles');
         $this->setDisplayField('role_name');
         $this->setPrimaryKey('id');
+        $this->addBehavior('TrackUser');
     }
 
     /**

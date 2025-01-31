@@ -42,6 +42,7 @@ class CustomersTable extends Table
         $this->setTable('customers');
         $this->setDisplayField('name');
         $this->setPrimaryKey('id');
+        $this->addBehavior('TrackUser');
 
         $this->hasMany('Orders', [
             'foreignKey' => 'customer_id',

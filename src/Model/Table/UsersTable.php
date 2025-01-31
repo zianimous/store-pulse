@@ -42,6 +42,8 @@ class UsersTable extends Table
         $this->setTable('users');
         $this->setDisplayField('username');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
 
         $this->belongsTo('UserRoles', [
             'foreignKey' => 'role_id',

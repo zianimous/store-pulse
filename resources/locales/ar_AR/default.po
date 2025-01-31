@@ -169,3 +169,405 @@ msgstr "السعر"
 
 msgid "Category"
 msgstr "الفئة"
+
+msgid "Dashboard"
+msgstr "لوحة القيادة"
+
+msgid "Generate Report"
+msgstr "توليد تقرير"
+
+msgid "Total Sales"
+msgstr "إجمالي المبيعات"
+
+msgid "Total Inventory Value"
+msgstr "القيمة الإجمالية للمخزون"
+
+msgid "Total Products in Stock"
+msgstr "إجمالي المنتجات في المخزون"
+
+msgid "Profit Margins"
+msgstr "هوامش الربح"
+
+msgid "Sales"
+msgstr "المبيعات"
+
+msgid "Profit"
+msgstr "الأرباح"
+
+msgid "Earnings Overview"
+msgstr "نظرة عامة على الأرباح"
+
+msgid "Revenue Sources"
+msgstr "مصادر الإيرادات"
+
+msgid "Jan"
+msgstr "يناير"
+
+msgid "Feb"
+msgstr "فبراير"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "Apr"
+msgstr "أبريل"
+
+msgid "May"
+msgstr "مايو"
+
+msgid "Jun"
+msgstr "يونيو"
+
+msgid "Jul"
+msgstr "يوليو"
+
+msgid "Aug"
+msgstr "أغسطس"
+
+msgid "Sep"
+msgstr "سبتمبر"
+
+msgid "Oct"
+msgstr "أكتوبر"
+
+msgid "Nov"
+msgstr "نوفمبر"
+
+msgid "Dec"
+msgstr "ديسمبر"
+
+msgid "Order Reference"  
+msgstr "مرجع الطلب"  
+
+msgid "Total"  
+msgstr "المجموع"  
+
+msgid "Date"  
+msgstr "التاريخ" 
+
+msgid "Order"  
+msgstr "الطلب" 
+
+msgid "Recent Orders"  
+msgstr "الطلبات الأخيرة" 
+ 
+msgid "Stock management"  
+msgstr "إدارة المخزون"  
+msgid "Products"  
+msgstr "المنتجات"  
+msgid "Products list"  
+msgstr "قائمة المنتجات"  
+msgid "Add product"  
+msgstr "إضافة منتج"  
+msgid "Add Product"  
+msgstr "إضافة منتج"  
+msgid "Orders"  
+msgstr "الطلبات"  
+msgid "Orders list"  
+msgstr "قائمة الطلبات"  
+msgid "Order list"  
+msgstr "قائمة الطلبات"  
+msgid "Add order"  
+msgstr "إضافة طلب"  
+msgid "Others"  
+msgstr "أخرى"  
+msgid "Brands"  
+msgstr "العلامات التجارية"  
+msgid "Models"  
+msgstr "النماذج"  
+msgid "Categories"  
+msgstr "الفئات"  
+msgid "Engagement management"  
+msgstr "إدارة العلاقات"  
+msgid "Suppliers"  
+msgstr "الموردون"  
+msgid "Suppliers list"  
+msgstr "قائمة الموردين"  
+msgid "Add supplier"  
+msgstr "إضافة مورد"  
+msgid "Customers"  
+msgstr "العملاء"  
+msgid "Customers list"  
+msgstr "قائمة العملاء"  
+msgid "Add customer"  
+msgstr "إضافة عميل"  
+msgid "Contacts"  
+msgstr "جهات الاتصال"  
+msgid "Addons"  
+msgstr "الإضافات"  
+msgid "Toggle Sidebar"  
+msgstr "تبديل الشريط الجانبي"
+
+msgid "Best Selling Items"  
+msgstr "أفضل المنتجات مبيعًا" 
+
+msgid "Sold"  
+msgstr "مبيعة" 
+
+msgid "Categories & Brands"  
+msgstr "الفئات والعلامات التجارية" 
+
+msgid "Quantity"  
+msgstr "الكمية" 
+
+msgid "Categories & Brands"
+msgstr "الفئات والعلامات التجارية"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Products"
+msgstr "المنتجات"
+
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+msgid "Action"
+msgstr "الإجراء"
+
+msgid "Complete Sale"
+msgstr "إتمام البيع"
+
+msgid "Print Receipt"
+msgstr "طباعة الإيصال"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Succeeded"
+msgstr "تم بنجاح"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "No Products Selected"
+msgstr "لم يتم اختيار منتجات"
+
+msgid "You must choose at least one product"
+msgstr "يجب عليك اختيار منتج واحد على الأقل"
+
+msgid "Sale Number"
+msgstr "رقم البيع"
+
+msgid "Processing Sales"
+msgstr "معالجة المبيعات"
+
+msgid "Total Quantity"
+msgstr "الكمية الاجمالية"
+
+msgid "Total Price"
+msgstr "السعر الاجمالي"
+
+msgid "Search by product"
+msgstr "البحث عن منتج"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Point Of Sales"
+msgstr "نقاط البيع"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "Alerts Center"
+msgstr "مركز التنبيهات"
+
+msgid "Show All Alerts"
+msgstr "عرض جميع التنبيهات"
+
+msgid "Messages"
+msgstr "الرسائل"
+
+msgid "Message Center"
+msgstr "مركز الرسائل"
+
+msgid "Read More Messages"
+msgstr "قراءة المزيد من الرسائل"
+
+msgid "Profile"
+msgstr "الملف الشخصي"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Activity Log"
+msgstr "سجل النشاط"
+
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+msgid "Search for..."
+msgstr "ابحث عن..."
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Add"
+msgstr "اضافة"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Print Ticket"
+msgstr "طباعة الملصق"
+
+msgid "Product list"
+msgstr "قائمة المنتجات"
+
+msgid "RH Management"
+msgstr "إدارة الموارد البشرية"
+
+msgid "Employees"
+msgstr "الموظفون"
+
+msgid "Employees list"
+msgstr "قائمة الموظفين"
+
+msgid "Add Employee"
+msgstr "إضافة موظف"
+
+msgid "Roles & Permissions"
+msgstr "الأدوار والصلاحيات"
+
+msgid "Roles list"
+msgstr "قائمة الأدوار"
+
+msgid "Add Role"
+msgstr "إضافة دور"
+
+msgid "Departments"
+msgstr "الأقسام"
+
+msgid "Departments list"
+msgstr "قائمة الأقسام"
+
+msgid "Add Department"
+msgstr "إضافة قسم"
+
+msgid "Addons"
+msgstr "الإضافات"
+
+msgid "Customer"
+msgstr "العميل"
+
+msgid "Order_date"
+msgstr "تاريخ الطلب"
+
+msgid "Total_quantity"
+msgstr "إجمالي الكمية"
+
+msgid "Total_ht"
+msgstr "الإجمالي (بدون ضريبة)"
+
+msgid "Total_tva"
+msgstr "إجمالي الضريبة"
+
+msgid "Total_ttc"
+msgstr "الإجمالي (مع الضريبة)"
+
+msgid "Total_discount"
+msgstr "إجمالي الخصم"
+
+msgid "Actions"
+msgstr "الإجراءات"
+
+msgid "Sales Journal"
+msgstr "دفتر المبيعات"
+
+msgid "Submit"
+msgstr "إرسال"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Select a customer"
+msgstr "اختر عميلًا"
+
+msgid "Select a supplier"
+msgstr "اختر موردًا"
+
+msgid "Select a product"
+msgstr "اختر منتجًا"
+
+msgid "Add Order"
+msgstr "إضافة طلب"
+
+msgid "Edit Order"
+msgstr "تعديل طلب"
+
+msgid "Total HT"
+msgstr "المجموع بدون الضريبة"
+
+msgid "Total TVA"
+msgstr "إجمالي الضريبة المضافة"
+
+msgid "Total TTC"
+msgstr "المجموع مع الضريبة"
+
+msgid "Brand_name"
+msgstr "اسم العلامة التجارية"
+
+msgid "Logo"
+msgstr "الشعار"
+
+msgid "Created_at"
+msgstr "تاريخ الإنشاء"
+
+msgid "Modified_at"
+msgstr "تاريخ التعديل"
+
+msgid "Brand list"
+msgstr "قائمة العلامات التجارية"
+
+msgid "Brand Name"
+msgstr "اسم العلامة التجارية"
+
+msgid "Edit brand"
+msgstr "تعديل العلامة تجارية"
+
+msgid "Add brand"
+msgstr "إضافة علامة تجارية"
+
+msgid "Model List"
+msgstr "قائمة النماذج"
+
+msgid "Model list"
+msgstr "قائمة النماذج"
+
+msgid "Model_name"
+msgstr "اسم النموذج"
+
+msgid "Model Name"
+msgstr "اسم النموذج"
+
+msgid "Edit Model"
+msgstr "تعديل النموذج"
+
+msgid "Add Model"
+msgstr "إضافة نموذج"
+
+msgid "Edit model"
+msgstr "تعديل النموذج"
+
+msgid "Add model"
+msgstr "إضافة نموذج"
+
+msgid "Category_name"
+msgstr "اسم الفئة"
+
+msgid "Category Name"
+msgstr "اسم الفئة"
+
+msgid "Category list"
+msgstr "قائمة الفئات"
+
+msgid "Edit category"
+msgstr "تعديل الفئة"
+
+msgid "Add category"
+msgstr "إضافة فئة"
+
+
+
+

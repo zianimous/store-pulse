@@ -101,13 +101,13 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div id="product" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-gray-300 py-2 collapse-inner rounded">
                         <h6 class="collapse-header"><?= __('Products') ?></h6>
-                        <?= $this->Html->link(__('Products') . " " . __('list'), [
+                        <?= $this->Html->link(__('Products list'), [
                             'controller' => 'Products',
                             'action' => 'index',
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
-                        <?= $this->Html->link(__('Add') . " " . __('product'), [
+                        <?= $this->Html->link(__('Add product'), [
                             'controller' => 'Products',
                             'action' => 'add',
                         ], [
@@ -124,13 +124,13 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div id="order" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-gray-300 py-2 collapse-inner rounded">
                         <h6 class="collapse-header"><?= __('Orders') ?></h6>
-                        <?= $this->Html->link(__('Orders') . " " . __('list'), [
+                        <?= $this->Html->link(__('Orders list'), [
                             'controller' => 'Orders',
                             'action' => 'index',
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
-                        <?= $this->Html->link(__('Add') . " " . __('order'), [
+                        <?= $this->Html->link(__('Add order'), [
                             'controller' => 'Orders',
                             'action' => 'add',
                         ], [
@@ -183,13 +183,13 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div id="supplier" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-gray-300 py-2 collapse-inner rounded">
                         <h6 class="collapse-header"><?= __('Suppliers') ?></h6>
-                        <?= $this->Html->link(__('Suppliers') . " " . __('list'), [
+                        <?= $this->Html->link(__('Suppliers list'), [
                             'controller' => 'Suppliers',
                             'action' => 'index',
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
-                        <?= $this->Html->link(__('Add') . " " . __('supplier'), [
+                        <?= $this->Html->link(__('Add supplier'), [
                             'controller' => 'Suppliers',
                             'action' => 'add',
                         ], [
@@ -207,13 +207,13 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div id="customer" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-gray-300 py-2 collapse-inner rounded">
                         <h6 class="collapse-header"><?= __('Customers') ?></h6>
-                        <?= $this->Html->link(__('Customers') . " " . __('list'), [
+                        <?= $this->Html->link(__('Customers list'), [
                             'controller' => 'Customers',
                             'action' => 'index',
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
-                        <?= $this->Html->link(__('Add') . " " . __('customer'), [
+                        <?= $this->Html->link(__('Add customer'), [
                             'controller' => 'Customers',
                             'action' => 'add',
                         ], [
@@ -239,11 +239,87 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                     </div>
                 </div>
             </li>
+            <!-- Heading -->
+            <div class="sidebar-heading">
+                <?= __('RH Management') ?>
+            </div>
+
+            <!-- Nav Item - Employees -->
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#employees" aria-expanded="true" aria-controls="employees">
+                    <i class="fas fa-users"></i>
+                    <span><?= __('Employees') ?></span>
+                </a>
+                <div id="employees" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
+                    <div class="bg-gray-300 py-2 collapse-inner rounded">
+                        <h6 class="collapse-header"><?= __('Employees') ?></h6>
+                        <?= $this->Html->link(__('Employees list'), [
+                            'controller' => 'Users',
+                            'action' => 'index',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                        <?= $this->Html->link(__('Add Employee'), [
+                            'controller' => 'Users',
+                            'action' => 'add',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                    </div>
+                </div>
+            </li>
+
+            <!-- Nav Item - Roles -->
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#roles" aria-expanded="true" aria-controls="roles">
+                    <i class="fas fa-user-tag"></i>
+                    <span><?= __('Roles & Permissions') ?></span>
+                </a>
+                <div id="roles" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
+                    <div class="bg-gray-300 py-2 collapse-inner rounded">
+                        <h6 class="collapse-header"><?= __('Roles & Permissions') ?></h6>
+                        <?= $this->Html->link(__('Roles list'), [
+                            'controller' => 'UserRoles',
+                            'action' => 'index',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                        <?= $this->Html->link(__('Add Role'), [
+                            'controller' => 'UserRoles',
+                            'action' => 'add',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                    </div>
+                </div>
+            </li>
+
+            <!-- Nav Item - Departments -->
+            <li class="nav-item">
+                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#departments" aria-expanded="true" aria-controls="departments">
+                    <i class="fas fa-ellipsis-h"></i>
+                    <span><?= __('Others') ?></span>
+                </a>
+                <div id="departments" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
+                    <div class="bg-gray-300 py-2 collapse-inner rounded">
+                        <h6 class="collapse-header"><?= __('Departments') ?></h6>
+                        <?= $this->Html->link(__('Departments'), [
+                            'controller' => 'Departments',
+                            'action' => 'index',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                    </div>
+                </div>
+            </li>
+
 
             <!-- Heading -->
             <div class="sidebar-heading">
                 Addons
             </div>
+
+
 
             <!-- Divider -->
             <hr class="sidebar-divider d-none d-md-block">
@@ -252,6 +328,8 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <div class="text-center d-none d-md-inline">
                 <button class="rounded-circle border-0" id="sidebarToggle"></button>
             </div>
+
+
 
         </ul>
         <!-- End of Sidebar -->
@@ -285,7 +363,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
                         <li class="nav-item dropdown">
-                            <a title="<?= __('Language')?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
+                            <a title="<?= __('Language') ?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
                                 <i class="far fa-flag"></i>
                             </a>
                             <div class="dropdown-menu dropdown-menu-right p-0" style="left: inherit; right: 0px;">
@@ -320,14 +398,14 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             </div>
                         </li>
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a title="<?= __('Point Of Sales')?>" class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index']) ?>">
+                            <a title="<?= __('Point Of Sales') ?>" class="nav-link dropdown-toggle" href="<?= $this->Url->build(['controller' => 'Pos', 'action' => 'index']) ?>">
                                 <i class="fas fa-cash-register"></i>
                                 <!-- Counter - Alerts -->
                             </a>
                         </li>
                         <!-- Nav Item - Alerts -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a title="<?= __('Notifications')?>" class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Notifications') ?>" class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-bell fa-fw"></i>
                                 <!-- Counter - Alerts -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -335,15 +413,15 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             <!-- Dropdown - Alerts -->
                             <div class="dropdown-list dropdown-menu dropdown-menu-right shadow animated--grow-in" aria-labelledby="alertsDropdown">
                                 <h6 class="dropdown-header">
-                                    Alerts Center
+                                    <?= __('Alerts Center') ?>
                                 </h6>
-                                <a class="dropdown-item text-center small text-gray-500" href="#">Show All Alerts</a>
+                                <a class="dropdown-item text-center small text-gray-500" href="#"><?= __('Show All Alerts') ?></a>
                             </div>
                         </li>
 
                         <!-- Nav Item - Messages -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a title="<?= __('Messages')?>" class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Messages') ?>" class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-envelope fa-fw"></i>
                                 <!-- Counter - Messages -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -351,9 +429,9 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             <!-- Dropdown - Messages -->
                             <div class="dropdown-list dropdown-menu dropdown-menu-right shadow animated--grow-in" aria-labelledby="messagesDropdown">
                                 <h6 class="dropdown-header">
-                                    Message Center
+                                    <?= __('Message Center') ?>
                                 </h6>
-                                <a class="dropdown-item text-center small text-gray-500" href="#">Read More Messages</a>
+                                <a class="dropdown-item text-center small text-gray-500" href="#"><?= __('Read More Messages') ?></a>
                             </div>
                         </li>
 
@@ -369,20 +447,20 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in" aria-labelledby="userDropdown">
                                 <a class="dropdown-item" href="#">
                                     <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
-                                    Profile
+                                    <?= __('Profile') ?>
                                 </a>
-                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Settings', 'action' => 'index'])?>">
+                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Settings', 'action' => 'index']) ?>">
                                     <i class="fas fa-cogs fa-sm fa-fw mr-2 text-gray-400"></i>
-                                    Settings
+                                    <?= __('Settings') ?>
                                 </a>
                                 <a class="dropdown-item" href="#">
                                     <i class="fas fa-list fa-sm fa-fw mr-2 text-gray-400"></i>
-                                    Activity Log
+                                    <?= __('Activity Log') ?>
                                 </a>
                                 <div class="dropdown-divider"></div>
                                 <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
                                     <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
-                                    Logout
+                                    <?= __('Logout') ?>
                                 </a>
                             </div>
                         </li>

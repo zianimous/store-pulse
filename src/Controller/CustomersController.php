@@ -18,6 +18,7 @@ class CustomersController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('Customers');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));
@@ -46,7 +47,7 @@ class CustomersController extends AppController
         $customer = $this->Customers->newEmptyEntity();
         if ($this->request->is('post')) {
             $customer = $this->Customers->patchEntity($customer, $this->request->getData());
-            if ($this->Customers->save($customer)) {
+            if ($this->Customers->save($customer, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The customer has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -68,7 +69,7 @@ class CustomersController extends AppController
         $customer = $this->Customers->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $customer = $this->Customers->patchEntity($customer, $this->request->getData());
-            if ($this->Customers->save($customer)) {
+            if ($this->Customers->save($customer, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The customer has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

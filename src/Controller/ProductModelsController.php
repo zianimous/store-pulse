@@ -18,6 +18,7 @@ class ProductModelsController extends AppController
     public function index()
     {
         $columns = $this->DataTableUtility->getTableColumns('product_models');
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
             'brand_id' => $this->ProductModels->ProductBrands->find('list'),
         ];
@@ -49,7 +50,7 @@ class ProductModelsController extends AppController
         $categories = $this->ProductModels->ProductCategories->find('list');
         if ($this->request->is('post')) {
             $productModel = $this->ProductModels->patchEntity($productModel, $this->request->getData());
-            if ($this->ProductModels->save($productModel)) {
+            if ($this->ProductModels->save($productModel, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product model has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -73,7 +74,7 @@ class ProductModelsController extends AppController
         $categories = $this->ProductModels->ProductCategories->find('list');
         if ($this->request->is(['patch', 'post', 'put'])) {
             $productModel = $this->ProductModels->patchEntity($productModel, $this->request->getData());
-            if ($this->ProductModels->save($productModel)) {
+            if ($this->ProductModels->save($productModel, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product model has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

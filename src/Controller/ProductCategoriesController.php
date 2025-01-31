@@ -20,6 +20,7 @@ class ProductCategoriesController extends AppController
         $columns = $this->DataTableUtility->getTableColumns('product_categories');
         unset($columns[2]);
         $columns = array_values($columns);
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [];
         $this->set(compact('columns', 'associatedDatas'));;
     }
@@ -47,7 +48,7 @@ class ProductCategoriesController extends AppController
         $productCategory = $this->ProductCategories->newEmptyEntity();
         if ($this->request->is('post')) {
             $productCategory = $this->ProductCategories->patchEntity($productCategory, $this->request->getData());
-            if ($this->ProductCategories->save($productCategory)) {
+            if ($this->ProductCategories->save($productCategory, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product category has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -69,7 +70,7 @@ class ProductCategoriesController extends AppController
         $productCategory = $this->ProductCategories->get($id, contain: []);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $productCategory = $this->ProductCategories->patchEntity($productCategory, $this->request->getData());
-            if ($this->ProductCategories->save($productCategory)) {
+            if ($this->ProductCategories->save($productCategory, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product category has been saved.'));
 
                 return $this->redirect(['action' => 'index']);

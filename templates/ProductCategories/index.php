@@ -5,6 +5,6 @@
 ?>
 <?php
     echo $this->element('index-table', [
-        'entityName' => 'category'
+        'entityName' => 'Category'
     ]);
 ?>

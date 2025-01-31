@@ -8,7 +8,7 @@ $columns[] = "actions";
 
 <div class="card shadow mb-4 col-md-12">
     <div class="card-header py-3">
-        <h6 class="m-0 font-weight-bold text-primary"><?= __("$entityName") . " " . __('list') ?></h6>
+        <h6 class="m-0 font-weight-bold text-primary"><?= __("$entityName list") ?></h6>
     </div>
     <div class="card-body">
         <div class="table-responsive">

@@ -43,6 +43,8 @@ class ProductsOrdersTable extends Table
         $this->setTable('products_orders');
         $this->setDisplayField('id');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
 
         $this->belongsTo('Orders', [
             'foreignKey' => 'order_id',
@@ -121,18 +123,27 @@ class ProductsOrdersTable extends Table
         return $rules;
     }
 
-    public function getTotalSalesAndTurnover() 
+    public function getTotalSalesAndTurnover($month = null) 
     {
-        $ordersproducts = $this->find('all')->toArray();
+        $ordersproducts = [];
+        if ($month) {
+            $monthNumber = date('m', strtotime($month));
+            $ordersproducts = $this->find('all')->where(['MONTH(ProductsOrders.created_at)' => $monthNumber])->toArray();
+        }else {
+            $ordersproducts = $this->find('all')->toArray();
+        }
         $totalSales = 0;
         $totalTurnOver = 0;
-        foreach ($ordersproducts as $ordersproduct ) {
-            $totalPmp = $ordersproduct->pmp * $ordersproduct->quantity;
-            $opTurnOver = $ordersproduct->ttc - $totalPmp;
-            $totalSales += $ordersproduct->ttc;
-            $totalTurnOver += $opTurnOver;
-
+        if ($ordersproducts) {
+            foreach ($ordersproducts as $ordersproduct ) {
+                $totalPmp = $ordersproduct->pmp * $ordersproduct->quantity;
+                $opTurnOver = $ordersproduct->ttc - $totalPmp;
+                $totalSales += $ordersproduct->ttc;
+                $totalTurnOver += $opTurnOver;
+    
+            }
         }
+        
         return [
             'totalSales' => $totalSales,
             'totalTurnOver' => $totalTurnOver,

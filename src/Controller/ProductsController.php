@@ -4,6 +4,7 @@ declare(strict_types=1);
 namespace App\Controller;
 
 use Cake\Http\Exception\NotFoundException;
+use Mpdf\Mpdf;
 
 /**
  * Products Controller
@@ -29,6 +30,7 @@ class ProductsController extends AppController
         unset($columns[10]);
         unset($columns[11]);
         $columns = array_values($columns);
+        $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
             'brand_id' => $this->Products->ProductBrands->find('list'),
             'category_id' => $this->Products->ProductCategories->find('list'),
@@ -60,7 +62,7 @@ class ProductsController extends AppController
         $product = $this->Products->newEmptyEntity();
         if ($this->request->is('post')) {
             $product = $this->Products->patchEntity($product, $this->request->getData());
-            if ($this->Products->save($product)) {
+            if ($this->Products->save($product, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -97,7 +99,7 @@ class ProductsController extends AppController
                 $newQuantity = floatval($this->request->getData('new_quantity'));
                 $product->quantity += $newQuantity;
             }
-            if ($this->Products->save($product)) {
+            if ($this->Products->save($product, ['userId' => $this->AuthenticatedUserid])) {
                 $this->Flash->success(__('The product has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -194,25 +196,18 @@ class ProductsController extends AppController
 
     public function generateTicket()
     {
-        // Load mPDF library
+        $this->viewBuilder()->disableAutoLayout();
+        $this->autoRender = false;
+
         require_once ROOT . DS . 'vendor' . DS . 'autoload.php';
-        $mpdf = new \Mpdf\Mpdf([
-            'mode' => 'utf-8',
-            'format' => [40, 20], // 40mm x 20mm (4cm x 2cm)
-            'margin_left' => 0,
-            'margin_right' => 0,
-            'margin_top' => 0,
-            'margin_bottom' => 0,
-        ]);
-
         $settingsFile = CONFIG . 'settings.json';
-
+        ob_end_clean();
+    
         if (!file_exists($settingsFile)) {
             throw new NotFoundException(__('Settings file not found.'));
         }
-
+    
         $settings = json_decode(file_get_contents($settingsFile), true);
-        
     
         // Fetch selected data from request
         $selectedProducts = $this->request->getData('selectedProducts');
@@ -222,47 +217,50 @@ class ProductsController extends AppController
         }
     
         // Prepare HTML for tickets
-        $html = '';
+        $html = '<html>
+        <head>';
         foreach ($selectedProducts as $product) {
-            if ($settings['include_barcode'] || $settings['include_qr_code']) {
-                $html .= '<div style="width: 42mm; height: 32mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">';
-                    
-                if ($settings['include_product_name']) {
-                    $html .= '<strong>' . htmlspecialchars($product['name']) . '</strong><br>';
-                } 
-                if ($settings['include_barcode'] && isset($product['ean_13'])) {
-                    // Generate barcode HTML from ean_13
-                    $html .= '<span class=".libre-barcode-ean13-text-regular">' . $product['ean_13'] . '</span><br>';
-                }
-                if ($settings['include_price']) {
-                    $html .= '<strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>';
-                } 
-                $html .= '</div>';
-                dd($html);
-            } else {
-                $html .= '
-                <div style="width: 42mm; height: 22mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">
-                    ' ;
-                if ($settings['include_product_name']) {
-                    $html .= '<strong>' . htmlspecialchars($product['name']) . '</strong><br>';
-                } 
-                if ($settings['include_price']) {
-                    $html .= '<strong><span>' . htmlspecialchars($product['price']) . ' DA</span></strong>';
-                } 
-                    
-                   
-                $html .= '</div>';
+            $html .= '<div style="width: 42mm; height: 32mm; margin: 1mm auto; padding-top:0.2em; border: 0px dashed #000; text-align: center; font-family: Arial, sans-serif; font-size: 12pt; line-height: 1.2;">';
+    
+            if ($settings['include_product_name']) {
+                $html .= '<strong>' . htmlspecialchars($product['name'], ENT_QUOTES, 'UTF-8') . '</strong><br>';
             }
-            
+    
+            if ($settings['include_barcode'] && !empty($product['ean_13'])) {
+                // Example barcode rendering (assuming mPDF barcode library)
+                $barcodeHtml = '<barcode code="' . htmlspecialchars($product['ean_13']) . '" type="EAN13" size="0.8" height="1.0" />';
+                $html .= $barcodeHtml . '<br>';
+            }
+    
+            if ($settings['include_price']) {
+                $html .= '<strong><span>' . number_format(floatval($product['price']), 2) . ' DA</span></strong>';
+            }
+    
+            $html .= '</div></body></html>';
         }
     
         // Generate PDF
+        $mpdf = new Mpdf([
+            'mode' => 'utf-8',
+            'format' => [40, 20], // 40mm x 20mm (4cm x 2cm)
+            'margin_left' => 0,
+            'margin_right' => 0,
+            'margin_top' => 0,
+            'margin_bottom' => 0,
+        ]);
+
         $mpdf->WriteHTML($html);
-        $filename = 'tickets.pdf';
-    
-        // Stream PDF to browser
-        $mpdf->Output($filename, 'I'); // 'I' for inline display
+        $time = time();
+        // return $this->response
+        //     ->withType('application/pdf')
+        //     ->withHeader('Content-Disposition', 'inline; filename="Tickets_' . time() . '.pdf"')
+        //     ->withStringBody($mpdf->Output('', 'S'));
+        
+        $pdfContent = $mpdf->Output('', 'S');
+        file_put_contents(WWW_ROOT . 'pdf' . DS . 'tickets_' .$time. '.pdf', $pdfContent);
+        return $this->response->withFile(WWW_ROOT . 'pdf' . DS . 'tickets_'.$time .'.pdf');
     }
+    
 
     public function addBarcodes()
     {

@@ -42,6 +42,8 @@ class ProductCategoriesTable extends Table
         $this->setAlias('ProductCategories');
         $this->setDisplayField('category_name');
         $this->setPrimaryKey('id');
+        
+        $this->addBehavior('TrackUser');
     }
 
     /**
