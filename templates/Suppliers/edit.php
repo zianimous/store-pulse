@@ -8,7 +8,7 @@
 
 <div class="card shadow mb-4 col-md-12">
     <div class="card-header py-3">
-        <h6 class="m-0 font-weight-bold text-primary"><?= __('Add Supplier') ?></h6>
+        <h6 class="m-0 font-weight-bold text-primary"><?= __('Edit Supplier') ?></h6>
     </div>
     <div class="card-body">
         <?= $this->Form->create($supplier) ?>

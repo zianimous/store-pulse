@@ -48,6 +48,19 @@ class ProductsTable extends Table
         $this->setPrimaryKey('id');
         
         $this->addBehavior('TrackUser');
+        $this->addBehavior('Josegonzalez/Upload.Upload', [
+            'picture' => [ 
+                'path' => 'img{DS}products{DS}', 
+                'fields' => [
+                    'dir' => 'picture_dir', 
+                    'size' => 'picture_size', 
+                    'type' => 'picture_type' 
+                ],
+                'filesystem' => [
+                    'root' => WWW_ROOT 
+                ]
+            ]
+        ]);
 
         $this->belongsTo('Suppliers', [
             'foreignKey' => 'supplier_id',
@@ -88,9 +101,7 @@ class ProductsTable extends Table
             ->notEmptyString('name');
 
         $validator
-            ->scalar('picture')
-            ->maxLength('picture', 255)
-            ->allowEmptyString('picture');
+        ->allowEmptyFile('photo');
 
         $validator
             ->scalar('description')
@@ -168,9 +179,10 @@ class ProductsTable extends Table
         foreach ($products as $product) {
             $productsList[$product->id] = !empty($product->product_category) ? $product->product_category->category_name . " " : "";
             $productsList[$product->id] .= !empty($product->product_brand) ? $product->product_brand->brand_name . " ": "";
-            $productsList[$product->id] .= $product->name;
+            $productsList[$product->id] .= $product->name . " ";
+            $productsList[$product->id] .= $product->ean_13;
         }
-
+        
         return $productsList;
     }
 

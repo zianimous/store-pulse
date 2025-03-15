@@ -51,4 +51,7 @@ msgstr "Total Discount"
 msgid "Actions"
 msgstr "Actions"
 
+msgid "DA"
+msgstr "DZD"
+
 

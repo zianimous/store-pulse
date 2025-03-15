@@ -13,6 +13,7 @@ use Cake\Validation\Validator;
  *
  * @property \App\Model\Table\CustomersTable&\Cake\ORM\Association\BelongsTo $Customers
  * @property \App\Model\Table\SuppliersTable&\Cake\ORM\Association\BelongsTo $Suppliers
+ * @property \App\Model\Table\TaxesTable&\Cake\ORM\Association\BelongsTo $Taxes
  * @property \App\Model\Table\ProductsOrdersTable&\Cake\ORM\Association\HasMany $ProductsOrders
  * @property \App\Model\Table\ProductsTable&\Cake\ORM\Association\BelongsToMany $Products
  *
@@ -52,6 +53,9 @@ class OrdersTable extends Table
         ]);
         $this->belongsTo('Suppliers', [
             'foreignKey' => 'supplier_id',
+        ]);
+        $this->belongsTo('Taxes', [
+            'foreignKey' => 'tax_id',
         ]);
         $this->belongsToMany('Products', [
             'foreignKey' => 'order_id',
@@ -108,6 +112,10 @@ class OrdersTable extends Table
             ->decimal('total_discount')
             ->requirePresence('total_discount', 'create')
             ->notEmptyString('total_discount');
+        $validator
+            ->decimal('remaining')
+            ->requirePresence('remaining', 'create')
+            ->notEmptyString('remaining');
 
         $validator
             ->dateTime('created_at')

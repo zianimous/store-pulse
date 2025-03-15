@@ -167,6 +167,9 @@ msgstr "النموذج"
 msgid "Price"
 msgstr "السعر"
 
+msgid "Picture"
+msgstr "الصورة"
+
 msgid "Category"
 msgstr "الفئة"
 
@@ -283,12 +286,20 @@ msgid "Suppliers"
 msgstr "الموردون"  
 msgid "Suppliers list"  
 msgstr "قائمة الموردين"  
+msgid "Add Supplier"  
+msgstr "إضافة مورد"  
 msgid "Add supplier"  
 msgstr "إضافة مورد"  
+msgid "Edit Customer"  
+msgstr "تعديل عميل"  
+msgid "Edit Supplier"  
+msgstr "تعديل مورد"  
 msgid "Customers"  
 msgstr "العملاء"  
 msgid "Customers list"  
 msgstr "قائمة العملاء"  
+msgid "Add Customer"  
+msgstr "إضافة عميل"  
 msgid "Add customer"  
 msgstr "إضافة عميل"  
 msgid "Contacts"  
@@ -330,6 +341,9 @@ msgstr "إتمام البيع"
 
 msgid "Print Receipt"
 msgstr "طباعة الإيصال"
+
+msgid "Receipt"
+msgstr "الإيصال"
 
 msgid "Confirm"
 msgstr "تأكيد"
@@ -568,6 +582,152 @@ msgstr "تعديل الفئة"
 msgid "Add category"
 msgstr "إضافة فئة"
 
+msgid "Customer Details"
+msgstr "تفاصيل العميل"
 
+msgid "Supplier Details"
+msgstr "تفاصيل المورد"
 
+msgid "Related Orders"
+msgstr "الطلبات المرتبطة"
 
+msgid "Billing Summary"
+msgstr "ملخص الفواتير"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Phone"
+msgstr "الهاتف"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Id"
+msgstr "الرقم التعريفي"
+
+msgid "Contact Id"
+msgstr "رقم الاتصال"
+
+msgid "Created At"
+msgstr "تم الإنشاء في"
+
+msgid "Modified At"
+msgstr "تم التعديل في"
+
+msgid "Total Purchased"
+msgstr "إجمالي المشتريات"
+
+msgid "Credit Due"
+msgstr "الائتمان المستحق"
+
+msgid "No related orders found."
+msgstr "لم يتم العثور على أي طلبات مرتبطة."
+
+msgid "View"
+msgstr "عرض"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Are you sure you want to delete # {0}?"
+msgstr "هل أنت متأكد أنك تريد حذف # {0}؟"
+
+msgid "Total Discount"
+msgstr "إجمالي الخصم"
+
+msgid "DA"
+msgstr "دج"
+
+msgid "Amount Paid"
+msgstr "المبلغ المدفوع"
+
+msgid "Remaining Balance"
+msgstr "الرصيد المتبقي"
+
+msgid "Cash Back"
+msgstr "المبلغ المسترد"
+
+msgid "Enter amount paid"
+msgstr "أدخل المبلغ المدفوع"
+
+msgid "Remaining balance"
+msgstr "الرصيد المتبقي"
+
+msgid "Remaining"
+msgstr "المتبقى"
+
+msgid "Cash back amount"
+msgstr "مبلغ الاسترداد النقدي"
+
+msgid "Discount"
+msgstr "الخصم"
+
+msgid "Role_name"
+msgstr "الاسم"
+
+msgid "Total Price After Discount"
+msgstr "المجموع بعد الخصم"
+
+msgid "UserRole list"
+msgstr "قائمة الأدوار"
+
+msgid "Customer Orders"
+msgstr "طلبات العملاء"
+
+msgid "Supplier Orders"
+msgstr "طلبات الموردين"
+
+msgid "Taxes"
+msgstr "الضرائب"
+
+msgid "Tax"
+msgstr "ضريبة"
+
+msgid "Add Tax"
+msgstr "إضافة ضريبة"
+
+msgid "Edit Tax"
+msgstr "تعديل الضريبة"
+
+msgid "Rate"
+msgstr "المعدل"
+
+msgid "Tax list"
+msgstr "قائمة الضرائب"
+
+msgid "Contact list"
+msgstr "قائمة جهات الاتصال"
+
+msgid "Contact"
+msgstr "جهة اتصال"
+
+msgid "Supplier list"
+msgstr "قائمة الموردين"
+
+msgid "Customer list"
+msgstr "قائمة العملاء"
+
+msgid "Add Contact"
+msgstr "اضافة جهة الاتصال"
+
+msgid "Edit Contact"
+msgstr "تعديل جهة الاتصال"
+
+msgid "Addons"
+msgstr "الإضافات"
+
+msgid "Copyright"
+msgstr "حقوق النشر"
+
+msgid "Contact Us"
+msgstr "اتصل بنا"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Phone"
+msgstr "الهاتف"

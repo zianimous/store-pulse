@@ -15,5 +15,6 @@
     "include_barcode": "0",
     "include_qr_code": "0",
     "include_product_name": "1",
+    "discount_calculation_method": "1",
     "include_price": "1"
 }

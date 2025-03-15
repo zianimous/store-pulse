@@ -18,7 +18,7 @@
 use Cake\Core\Configure;
 use Cake\Routing\Router;
 
-$cakeDescription = 'CakePHP: the rapid development php framework';
+$cakeDescription = 'Store Pulse';
 // dd(Configure::read('App'));
 ?>
 <!DOCTYPE html>
@@ -124,15 +124,17 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <div id="order" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-gray-300 py-2 collapse-inner rounded">
                         <h6 class="collapse-header"><?= __('Orders') ?></h6>
-                        <?= $this->Html->link(__('Orders list'), [
+                        <?= $this->Html->link(__('Customer Orders'), [
                             'controller' => 'Orders',
                             'action' => 'index',
+                            2
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
-                        <?= $this->Html->link(__('Add order'), [
+                        <?= $this->Html->link(__('Supplier Orders'), [
                             'controller' => 'Orders',
-                            'action' => 'add',
+                            'action' => 'index',
+                            1
                         ], [
                             'class' => 'collapse-item',
                         ]) ?>
@@ -316,7 +318,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 
             <!-- Heading -->
             <div class="sidebar-heading">
-                Addons
+                <?= __('Addons') ?>
             </div>
 
 
@@ -483,11 +485,23 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <!-- Footer -->
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
-                    <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; ZianiMous 2024</span>
+                    <div class="row text-center my-auto">
+                        <div class="col-md-6">
+                            <div class="copyright">
+                                <span><?= __('Copyright') ?> &copy; ZianiMous 2024</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="copyright">
+                                <p><strong><?= __('Contact Us') ?>:</strong></p>
+                                <p><?= __('Email') ?>: <a href="mailto:zianimpro@gmail.com">zianimpro@gmail.com</a></p>
+                                <p><?= __('Phone') ?>: <a href="tel:+213673001563">06 73 00 15 63</a>, <a href="tel:+213673001563">+0 987 654 321</a></p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </footer>
+
             <!-- End of Footer -->
 
         </div>

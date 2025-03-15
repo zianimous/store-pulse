@@ -9,6 +9,7 @@ use App\Model\Table\ProductBrandsTable;
 use App\Model\Table\ProductCategoriesTable;
 use App\Model\Table\ProductsOrdersTable;
 use App\Model\Table\ProductsTable;
+use App\Model\Table\CustomersTable;
 use Cake\Core\Configure;
 use Cake\Routing\Router;
 use Cake\View\View;
@@ -22,6 +23,7 @@ use Mpdf\MpdfException;
  * @property ProductsTable $Products
  * @property OrdersTable $Orders
  * @property ProductsOrdersTable $ProductsOrders
+ * @property CustomersTable $Customers
  *
  */
 class PosController extends AppController
@@ -37,12 +39,14 @@ class PosController extends AppController
         $this->ProductCategories = $this->fetchTable('ProductCategories');
         $this->ProductBrands = $this->fetchTable('ProductBrands');
         $this->Products = $this->fetchTable('Products');
+        $this->Customers = $this->fetchTable('Customers');
         $this->viewBuilder()->setLayout('pos');
         $categories = $this->ProductCategories->find('list', limit: 200)->all();
         $brands = $this->ProductBrands->find('list', limit: 200)->all();
         $products = $this->Products->find('all', limit: 20)->toArray();
+        $customers = $this->Customers->find('list', limit: 200)->toArray();
         $productsList = $this->Products->getProductsListWithBrandsAndModelAndCatgories();
-        $this->set(compact('brands', 'categories', 'products', 'productsList'));
+        $this->set(compact('brands', 'categories', 'products', 'productsList', 'customers'));
     }
 
     /**
@@ -127,24 +131,30 @@ class PosController extends AppController
         $this->ProductsOrders = $this->fetchTable('ProductsOrders');
         $this->Products = $this->fetchTable('Products');
         $newOrder = $this->Orders->newEmptyEntity();
-        $sales = $this->getRequest()->getData();
+        $sales = $this->getRequest()->getData('selectedProducts');
+        $customerId = $this->getRequest()->getData('customerId');
+        $remaining = $this->getRequest()->getData('remaining');
+        $discount = $this->getRequest()->getData('discount');
         $totalQuantity = 0;
         $totalPrice = 0;
-        foreach ($sales['selectedProducts'] as $sale) {
+        foreach ($sales as $sale) {
             $totalQuantity += floatval($sale['quantity']);
             $totalPrice += floatval($sale['quantity']) * floatval($sale['price']);
         }
         $newOrder->order_date = date('Y-m-d');
+        $newOrder->customer_id = ($customerId) ?? null;
         $newOrder->total_quantity = $totalQuantity;
         $newOrder->total_tva = $newOrder->total_discount = 0;
+        $newOrder->total_discount = (floatval($discount)) ?? 0;
         $newOrder->total_ht = $newOrder->total_ttc = $totalPrice;
+        $newOrder->remaining = $remaining;
         $savingResult = [
             'passed' => false
         ];
         $result = $this->Orders->save($newOrder);
         if ($result) {
             $saved = 0;
-            foreach ($sales['selectedProducts'] as $sale) {
+            foreach ($sales as $sale) {
                 $newOrderProduct = $this->ProductsOrders->newEmptyEntity();
                 $product = $this->Products->get($sale['productId']);
                 $newOrderProduct->order_id = $result->id;
@@ -161,7 +171,7 @@ class PosController extends AppController
                     $saved++;
                 }
             }
-            if ($saved == count($sales['selectedProducts'])) {
+            if ($saved == count($sales)) {
                 $savingResult = [
                     'passed' => true,
                     'orderId' => $result->id,
@@ -202,6 +212,7 @@ class PosController extends AppController
     {
         $companyName = Configure::read('AppSettings.companyName');
         $currency = Configure::read('AppSettings.currency');
+        $customerName = !empty($order->customer) ?? '';
         $html = '
         <html>
         <head>
@@ -266,18 +277,20 @@ class PosController extends AppController
         <body>
             <div class="container">
                 <h1>' . htmlspecialchars($companyName) . '</h1>
-                <h1>Receipt</h1>
+                <h1>'. __("Receipt") .'</h1>
                 <div class="order-details">
-                    <p>Order ID: ' . htmlspecialchars("$order->id") . '</p>
-                    <p>Date: ' . htmlspecialchars(date('Y-m-d')) . '</p>
+                    <p>ID: ' . htmlspecialchars("$order->id") . '</p>';
+                    $html .= !empty($customerName) ? '<p>'. __("Client") .': ' . htmlspecialchars("$customerName") . '</p>' : '';
+                    $html .='
+                    <p>'. __("Date") .': ' . htmlspecialchars(date('Y-m-d')) . '</p>
                 </div>
                 <div class="items">
                     <table>
                         <thead>
                             <tr>
-                                <th>' . __("Product Name") . '</th>
+                                <th>' . __("Product") . '</th>
                                 <th>' . __("Quantity") . '</th>
-                                <th>' . __("Total Price (TTC)") . '</th>
+                                <th>' . __("Total Price") . '</th>
                             </tr>
                         </thead>
                         <tbody>';
@@ -296,8 +309,10 @@ class PosController extends AppController
                     </table>
                 </div>
                 <div class="total">
-                    <p>Total: ' . number_format(intval($order->total_ttc), 2) . " " . $currency . '</p>
-                </div>
+                    <p>'. __("Total TTC") . ': ' . number_format(intval($order->total_ttc), 2) . " " . $currency . '</p>';
+        $html .= !empty($order->total_discount) ? '<p>'. __("Total Discount") . ':' . htmlspecialchars("$order->total_discount") . '</p>' : '';
+        $html .= !empty($order->remaining) ? '<p>'. __("Remaining Balance") . ':' . htmlspecialchars("$order->remaining") . '</p>' : '';
+        $html .= '</div>
             </div>
         </body>
         </html>';

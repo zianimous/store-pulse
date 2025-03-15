@@ -15,10 +15,9 @@
         <?= $this->Form->create($contact) ?>
         <div class="row">
             <div class="col"><?= $this->Form->control('name', ['class' => 'form-control bg-light border-0 small']); ?></div>
-            <div class="col"><?= $this->Form->control('contact_id', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col"><?= $this->Form->control('phone', ['class' => 'form-control bg-light border-0 small']); ?></div>
         </div>
         <div class="row">
-            <div class="col"><?= $this->Form->control('phone', ['class' => 'form-control bg-light border-0 small']); ?></div>
             <div class="col"><?= $this->Form->control('email', ['class' => 'form-control bg-light border-0 small']); ?></div>
         </div><br>
         <div class="row">

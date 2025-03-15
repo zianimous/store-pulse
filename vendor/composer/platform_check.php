@@ -13,6 +13,7 @@ if (PHP_INT_SIZE !== 8) {
 }
 
 $missingExtensions = array();
+extension_loaded('fileinfo') || $missingExtensions[] = 'fileinfo';
 extension_loaded('gd') || $missingExtensions[] = 'gd';
 extension_loaded('intl') || $missingExtensions[] = 'intl';
 extension_loaded('json') || $missingExtensions[] = 'json';

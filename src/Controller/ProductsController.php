@@ -26,9 +26,13 @@ class ProductsController extends AppController
         unset($columns[3]);
         unset($columns[4]);
         unset($columns[5]);
-        unset($columns[9]);
-        unset($columns[10]);
+        unset($columns[6]);
+        unset($columns[7]);
+        unset($columns[8]);
         unset($columns[11]);
+        unset($columns[12]);
+        unset($columns[13]);
+        unset($columns[14]);
         $columns = array_values($columns);
         $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [

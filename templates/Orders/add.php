@@ -1,3 +1,10 @@
+<?php
+
+/**
+ * @var \App\View\AppView $this
+ */
+$actionId = $this->request->getParam('pass.0');
+?>
 <div class="card shadow mb-4 col-md-12">
     <div class="card-header py-3">
         <h6 class="m-0 font-weight-bold text-primary"><?= __('Add Order') ?></h6>
@@ -5,73 +12,79 @@
     <div class="card-body">
         <?= $this->Form->create($order) ?>
         <div class="row">
-            <div class="col-md-4">
-                <?= $this->Form->control('customer_id', [
-                    'label' => __('Customer'),
-                    'options' => $customers,
-                    'empty' => __('Select a customer'),
-                    'class' => 'form-control bg-light border-0 small select-2',
-                ]); ?>
-            </div>
-            <div class="col-md-4">
-                <?= $this->Form->control('supplier_id', [
-                    'label' => __('Supplier'),
-                    'options' => $suppliers,
-                    'empty' => __('Select a supplier'),
-                    'class' => 'form-control bg-light border-0 small select-2',
-                ]); ?>
-            </div>
+            <?php if ($actionId == "2") : ?>
+                <div class="col-md-4">
+                    <?= $this->Form->control('customer_id', [
+                        'label' => __('Customer'),
+                        'options' => $customers,
+                        'empty' => __('Select a customer'),
+                        'class' => 'form-control bg-light border-0 small select-2',
+                    ]); ?>
+                </div>
+            <?php endif ?>
+            <?php if ($actionId == '1') : ?>
+                <div class="col-md-4">
+                    <?= $this->Form->control('supplier_id', [
+                        'label' => __('Supplier'),
+                        'options' => $suppliers,
+                        'empty' => __('Select a supplier'),
+                        'class' => 'form-control bg-light border-0 small select-2',
+                    ]); ?>
+                </div>
+            <?php endif ?>
             <div class="col-md-4">
                 <?= $this->Form->control('order_date', [
-                    'label' => __('Order Date'),
+                    'label' => __('Date'),
                     'type' => 'date',
+                    'default' => date('m-d-y'),
+                    'class' => 'form-control bg-light border-0 small',
+                ]); ?>
+            </div>
+            <div class="col-md-4">
+                <?= $this->Form->control('tax_id', [
+                    'label' => __('Tax'),
                     'class' => 'form-control bg-light border-0 small',
                 ]); ?>
             </div>
         </div>
         <br>
         <div id="product-rows">
-            <div class="row product-row">
-                <div class="col-md-4">
-                    <?= $this->Form->control('products[0][id]', [
-                        'label' => __('Product'),
-                        'class' => 'form-control bg-light border-0 small select-2 product-select',
-                        'options' => $products,
-                        'empty' => __('Select a product'),
-                    ]); ?>
-                </div>
-                <div class="col-md-3">
-                    <?= $this->Form->control('products[0][quantity]', [
-                        'label' => __('Quantity'),
-                        'type' => 'number',
-                        'class' => 'form-control bg-light border-0 small quantity-input',
-                        'min' => 1,
-                    ]); ?>
-                </div>
-                <div class="col-md-3">
-                    <?= $this->Form->control('products[0][price]', [
-                        'label' => __('Price'),
-                        'type' => 'text',
-                        'class' => 'form-control bg-light border-0 small price-input',
-                        'readonly' => true,
-                    ]); ?>
-                </div>
-                <div class="col-md-2">
-                    <button type="button" class="btn btn-danger btn-icon-split remove-row">
-                        <span class="icon text-white-50">
-                            <i class="fas fa-minus"></i>
-                        </span>
-                    </button>
-                </div>
-            </div>
+
         </div>
         <br>
-        <button type="button" id="add-product-row" class="btn btn-primary btn-icon-split">
-            <span class="icon text-white-50">
-                <i class="fas fa-plus"></i>
-            </span>
-            <span class="text"><?= __('Add Product') ?></span>
-        </button>
+        <div class="row">
+            <div class="col-sm-4">
+                <button type="button" id="add-product-row" class="btn btn-primary btn-icon-split">
+                    <span class="icon text-white-50">
+                        <i class="fas fa-plus"></i>
+                    </span>
+                    <span class="text"><?= __('Add Product') ?></span>
+                </button>
+            </div>
+            <div class="col-sm-8">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <?= $this->Form->control('total_discount', [
+                            'label' => __('Discount'),
+                            'class' => 'form-control bg-light border-0 small',
+                        ]); ?>
+                    </div>
+                    <div class="col-sm-4">
+                        <?= $this->Form->control('amount_paid', [
+                            'class' => 'form-control bg-light border-0 small',
+                        ]); ?>
+                    </div>
+                    <div class="col-sm-4">
+                        <?= $this->Form->control('remaining', [
+                            'class' => 'form-control bg-light border-0 small',
+                            'disabled' => true
+                        ]); ?>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
         <br><br>
         <div id="totals-section">
             <table class="table table-bordered">
@@ -79,6 +92,7 @@
                     <tr>
                         <th><?= __('Total Quantity') ?></th>
                         <th><?= __('Total HT') ?></th>
+                        <th><?= __('Total Discount') ?></th> <!-- Added Discount Column -->
                         <th><?= __('Total TVA') ?></th>
                         <th><?= __('Total TTC') ?></th>
                     </tr>
@@ -87,11 +101,13 @@
                     <tr>
                         <td id="total-quantity">0</td>
                         <td id="total-ht">0.00</td>
+                        <td id="total-discount">0.00</td> <!-- Added Discount Value -->
                         <td id="total-tva">0.00</td>
                         <td id="total-ttc">0.00</td>
                     </tr>
                 </tbody>
             </table>
+
         </div>
         <br>
         <div class="row">
@@ -126,7 +142,7 @@
         // Add a new product row
         $('#add-product-row').on('click', function() {
             const newRow = `
-                <div class="row product-row">
+                <div class="row product-row mt-2">
                     <div class="col-md-4">
                         <select name="products[${rowCount}][id]" class="form-control bg-light border-0 small select-2 product-select">
                             <option value=""><?= __('Select a product') ?></option>
@@ -142,7 +158,7 @@
                         <input type="text" name="products[${rowCount}][price]" readonly class="form-control bg-light border-0 small price-input" />
                     </div>
                     <div class="col-md-2">
-                        <button type="button" class="btn btn-danger btn-icon-split remove-row">
+                        <button type="button" class="btn btn-danger btn-icon-split remove-row float-end">
                             <span class="icon text-white-50">
                                 <i class="fas fa-minus"></i>
                             </span>
@@ -196,14 +212,33 @@
             }
         });
 
+        $('#tax-id').on('change', function() {
+            calculateTotals();
+        });
+        $('#total-discount').on('focusout', function() {
+            calculateTotals();
+        });
+        $('#amount-paid').on('focusout', function() {
+            let amountPaid = parseFloat($('#amount-paid').val()) || 0;
+            let totalTTC = parseFloat($('#total-ttc').text()) || 0;
+
+            let remaining = totalTTC - amountPaid;
+            $('#remaining').val(remaining.toFixed(2));
+
+        });
+
 
 
         // Calculate totals
         const calculateTotals = () => {
             let totalQuantity = 0;
             let totalHT = 0;
-            let totalTVA = 0;
+            let totalTVA = 0; // Declare totalTVA here
             let totalTTC = 0;
+            let taxRateText = $('#tax-id option:selected').text() || 0;
+            let totalDiscount = parseFloat($('#total-discount').val()) || 0;
+            let discountCalculationMethod = parseInt(<?= $settings['discount_calculation_method'] ?>);
+            let taxRate = parseFloat(taxRateText) || 0;
 
             $('.product-row').each(function() {
                 const quantity = parseInt($(this).find('.quantity-input').val()) || 0;
@@ -213,15 +248,28 @@
                 totalQuantity += quantity;
                 totalHT += ht;
             });
+            console.log(totalHT);
 
-            totalTVA = 0; // Assuming 20% VAT
+            // Recalculate totalTVA (tax amount) based on the totalHT and taxRate
+            if (discountCalculationMethod == 1) {
+                totalDiscount = (totalDiscount * totalHT) / 100;
+                totalHT = totalHT - totalDiscount;
+            } else if (discountCalculationMethod == 2) {
+                // Method 2: Discount by fixed value
+                totalHT = totalHT - totalDiscount;
+            }
+            totalTVA = (totalHT * taxRate) / 100;
+            // Recalculate totalTTC (total including VAT)
             totalTTC = totalHT + totalTVA;
 
+            // Update the totals in the table
             $('#total-quantity').text(totalQuantity);
             $('#total-ht').text(totalHT.toFixed(2));
             $('#total-tva').text(totalTVA.toFixed(2));
             $('#total-ttc').text(totalTTC.toFixed(2));
+            $('#total-discount').text(totalDiscount.toFixed(2));
         };
+
 
         // Recalculate totals on quantity input change
         $(document).on('input', '.quantity-input', calculateTotals);

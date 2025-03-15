@@ -31,6 +31,7 @@ use Cake\I18n\I18n;
 class AppController extends Controller
 {
     public $ChosenLanguage;
+    public $Settings;
     public $AuthenticatedUserid;
     /**
      * Initialization hook method.
@@ -52,6 +53,13 @@ class AppController extends Controller
         $this->viewBuilder()->setHelpers(['DataTableView', 'Math']);
         $this->loadComponent('Authentication.Authentication');
         $this->AuthenticatedUserid = $this->request->getAttribute('identity')->id ?? null;
+        $settingsFile = CONFIG . 'settings.json';
+
+        if (!file_exists($settingsFile)) {
+            throw new NotFoundException(__('Settings file not found.'));
+        }
+        $settings = json_decode(file_get_contents($settingsFile), true);
+        $this->Settings = $settings;
         $chosenLanguage = $this->getRequest()->getQuery('lan');
             if (empty($chosenLanguage)){
                 $chosenLanguage = $this->getRequest()->getSession()->read('chosen-language');
@@ -63,6 +71,7 @@ class AppController extends Controller
                 I18n::setLocale($chosenLanguage);
             }
             $this->set('chosenLanguage', $chosenLanguage);
+            $this->set('settings', $settings);
         // $this->loadComponent('RequestHandler');
         // $this->loadComponent('Csrf');
 

@@ -11,12 +11,15 @@ use Cake\ORM\Entity;
  * @property int $id
  * @property int|null $customer_id
  * @property int|null $supplier_id
+ * @property int|null $tax_id
+ * @property int|null $order_type
  * @property \Cake\I18n\Date $order_date
  * @property string $total_quantity
  * @property string $total_ht
  * @property string $total_tva
  * @property string $total_ttc
  * @property string $total_discount
+ * @property string $remaining
  * @property \Cake\I18n\DateTime|null $created_at
  * @property \Cake\I18n\DateTime|null $modified_at
  *
@@ -38,12 +41,15 @@ class Order extends Entity
     protected array $_accessible = [
         'customer_id' => true,
         'supplier_id' => true,
+        'tax_id' => true,
+        'order_type' => true,
         'order_date' => true,
         'total_quantity' => true,
         'total_ht' => true,
         'total_tva' => true,
         'total_ttc' => true,
         'total_discount' => true,
+        'remaining' => true,
         'created_at' => true,
         'modified_at' => true,
         'customer' => true,

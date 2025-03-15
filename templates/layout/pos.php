@@ -14,6 +14,7 @@
  * @license       https://opensource.org/licenses/mit-license.php MIT License
  * @var \App\View\AppView $this
  */
+use Cake\Routing\Router;
 
 $cakeDescription = 'CakePHP: the rapid development php framework';
 ?>
@@ -63,11 +64,27 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                 <!-- Topbar -->
                 <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
 
+                    <!-- Sidebar Toggle (Topbar) -->
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <!-- Topbar Search -->
+                    <form class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
+                        <div class="input-group">
+                            <input type="text" class="form-control bg-light border-0 small" placeholder="Search for..." aria-label="Search" aria-describedby="basic-addon2">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="fas fa-search fa-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
 
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
                         <li class="nav-item dropdown">
-                            <a title="<?= __('Language')?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
+                            <a title="<?= __('Language') ?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
                                 <i class="far fa-flag"></i>
                             </a>
                             <div class="dropdown-menu dropdown-menu-right p-0" style="left: inherit; right: 0px;">
@@ -109,7 +126,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                         </li>
                         <!-- Nav Item - Alerts -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a title="<?= __('Notifications')?>" class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Notifications') ?>" class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-bell fa-fw"></i>
                                 <!-- Counter - Alerts -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -117,15 +134,15 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             <!-- Dropdown - Alerts -->
                             <div class="dropdown-list dropdown-menu dropdown-menu-right shadow animated--grow-in" aria-labelledby="alertsDropdown">
                                 <h6 class="dropdown-header">
-                                    Alerts Center
+                                    <?= __('Alerts Center') ?>
                                 </h6>
-                                <a class="dropdown-item text-center small text-gray-500" href="#">Show All Alerts</a>
+                                <a class="dropdown-item text-center small text-gray-500" href="#"><?= __('Show All Alerts') ?></a>
                             </div>
                         </li>
 
                         <!-- Nav Item - Messages -->
                         <li class="nav-item dropdown no-arrow mx-1">
-                            <a title="<?= __('Messages')?>" class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a title="<?= __('Messages') ?>" class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 <i class="fas fa-envelope fa-fw"></i>
                                 <!-- Counter - Messages -->
                                 <span class="badge badge-danger badge-counter"></span>
@@ -133,9 +150,9 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                             <!-- Dropdown - Messages -->
                             <div class="dropdown-list dropdown-menu dropdown-menu-right shadow animated--grow-in" aria-labelledby="messagesDropdown">
                                 <h6 class="dropdown-header">
-                                    Message Center
+                                    <?= __('Message Center') ?>
                                 </h6>
-                                <a class="dropdown-item text-center small text-gray-500" href="#">Read More Messages</a>
+                                <a class="dropdown-item text-center small text-gray-500" href="#"><?= __('Read More Messages') ?></a>
                             </div>
                         </li>
 
@@ -153,7 +170,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                                     <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
                                     <?= __('Profile') ?>
                                 </a>
-                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Settings', 'action' => 'index'])?>">
+                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Settings', 'action' => 'index']) ?>">
                                     <i class="fas fa-cogs fa-sm fa-fw mr-2 text-gray-400"></i>
                                     <?= __('Settings') ?>
                                 </a>
@@ -242,6 +259,25 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <?= $this->element('select-2-script'); ?>
+    <script>
+        function swicthLanguageAjax(chosenLanguage) {
+            let url = '<?= Router::url(['controller' => 'App', 'action' => 'switchLanguageAjax']) ?>/' + chosenLanguage;
+            jQuery.ajax({
+                type: 'GET',
+                url: url,
+                headers: {
+                    'X-CSRF-Token': '<?= h($this->getRequest()->getParam('_csrfToken')); ?>'
+                },
+                async: !1,
+                dataType: 'json',
+                success: function(data) {
+                    if (data['success']) {
+                        location.reload();
+                    }
+                }
+            });
+        }
+    </script>
 </body>
 
 </html>

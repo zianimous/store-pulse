@@ -49,7 +49,7 @@
         <h6 class="m-0 font-weight-bold text-primary"><?= __('Add Product') ?></h6>
     </div>
     <div class="card-body">
-        <?= $this->Form->create($product) ?>
+        <?= $this->Form->create($product, ['type' => 'file']) ?>
         <div class="row">
             <div class="col"><?= $this->Form->control('name', ['class' => 'form-control bg-light border-0 small']); ?></div>
             <div class="col"><?= $this->Form->control('quantity', ['class' => 'form-control bg-light border-0 small']); ?></div>
@@ -67,7 +67,8 @@
             <div class="col"><?= $this->Form->control('category_id', ['class' => 'form-control bg-light border-0 small select-2', 'options' => $categories, 'empty' => true]); ?></div>
         </div>
         <div class="row">
-            <div class="col-sm-12"><?= $this->Form->control('description', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col-sm-6"><?= $this->Form->control('description', ['class' => 'form-control bg-light border-0 small']); ?></div>
+            <div class="col-sm-6"><?= $this->Form->control('picture', ['type' => 'file', 'class' => 'bg-light border-0 small form-control form-control-lg']) ?></div>
         </div><br>
         <div class="row">
             <div class="col-sm-12">

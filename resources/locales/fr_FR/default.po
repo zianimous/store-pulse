@@ -282,14 +282,22 @@ msgid "Suppliers"
 msgstr "Fournisseurs"  
 msgid "Suppliers list"  
 msgstr "Liste des fournisseurs"  
+msgid "Add Supplier"  
+msgstr "Ajouter un fournisseur"  
 msgid "Add supplier"  
 msgstr "Ajouter un fournisseur"  
 msgid "Customers"  
 msgstr "Clients"  
 msgid "Customers list"  
 msgstr "Liste des clients"  
+msgid "Add Customer"  
+msgstr "Ajouter un client"  
 msgid "Add customer"  
 msgstr "Ajouter un client"  
+msgid "Edit Customer"  
+msgstr "Modifier un client"  
+msgid "Edit Supplier"  
+msgstr "Modifier un fournisseur"  
 msgid "Contacts"  
 msgstr "Contacts"  
 msgid "Addons"  
@@ -323,6 +331,12 @@ msgstr "Vente terminée"
 
 msgid "Print Receipt"
 msgstr "Imprimer le reçu"
+
+msgid "Receipt"
+msgstr "Reçu"
+
+msgid "Picture"
+msgstr "photo"
 
 msgid "Confirm"
 msgstr "Confirmer"
@@ -598,11 +612,152 @@ msgstr "Modifier la catégorie"
 msgid "Add category"
 msgstr "Ajouter une catégorie"
 
+msgid "Customer Details"
+msgstr "Détails du client"
 
+msgid "Supplier Details"
+msgstr "Détails du fournisseur"
 
+msgid "Related Orders"
+msgstr "Commandes associées"
 
+msgid "Billing Summary"
+msgstr "Résumé de facturation"
 
+msgid "Name"
+msgstr "Nom"
 
+msgid "Phone"
+msgstr "Téléphone"
 
+msgid "Email"
+msgstr "Email"
 
+msgid "Id"
+msgstr "Identifiant"
 
+msgid "Contact Id"
+msgstr "Identifiant du contact"
+
+msgid "Created At"
+msgstr "Créé le"
+
+msgid "Modified At"
+msgstr "Modifié le"
+
+msgid "Total Purchased"
+msgstr "Total des achats"
+
+msgid "Credit Due"
+msgstr "Crédit dû"
+
+msgid "No related orders found."
+msgstr "Aucune commande associée trouvée."
+
+msgid "View"
+msgstr "Voir"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Are you sure you want to delete # {0}?"
+msgstr "Êtes-vous sûr de vouloir supprimer # {0} ?"
+
+msgid "Total Discount"
+msgstr "Total des réductions"
+
+msgid "DA"
+msgstr "DA"
+
+msgid "Amount Paid"
+msgstr "Montant payé"
+
+msgid "Remaining Balance"
+msgstr "Solde restant"
+
+msgid "Remaining"
+msgstr "Restant"
+
+msgid "Cash Back"
+msgstr "Rendu de monnaie"
+
+msgid "Enter amount paid"
+msgstr "Entrez le montant payé"
+
+msgid "Remaining balance"
+msgstr "Solde restant"
+
+msgid "Cash back amount"
+msgstr "Montant du rendu"
+
+msgid "Discount"
+msgstr "Remise"
+
+msgid "Total Price After Discount"
+msgstr "Total avec Remise"
+
+msgid "Role_name"
+msgstr "Nom"
+
+msgid "UserRole list"
+msgstr "Liste des rôles"
+
+msgid "Customer Orders"
+msgstr "طلبات العملاء"
+
+msgid "Supplier Orders"
+msgstr "طلبات الموردين"
+
+msgid "Taxes"
+msgstr "Taxes"
+
+msgid "Tax"
+msgstr "Taxe"
+
+msgid "Add Tax"
+msgstr "Ajouter une taxe"
+
+msgid "Add Contact"
+msgstr "Ajouter un contact"
+
+msgid "Edit Contact"
+msgstr "Modifier le contact"
+
+msgid "Edit Tax"
+msgstr "Modifier la taxe"
+
+msgid "Rate"
+msgstr "Taux"
+
+msgid "Tax list"
+msgstr "Liste des taxes"
+
+msgid "Contact List"
+msgstr "Liste des contacts"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Supplier List"
+msgstr "Liste des fournisseurs"
+
+msgid "Customer List"
+msgstr "Liste des clients"
+
+msgid "Addons"
+msgstr "Extensions"
+
+msgid "Copyright"
+msgstr "Droits d’auteur"
+
+msgid "Contact Us"
+msgstr "Contactez-nous"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Phone"
+msgstr "Téléphone"

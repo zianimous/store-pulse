@@ -11,6 +11,9 @@ use Cake\ORM\Entity;
  * @property int $id
  * @property string $name
  * @property string|null $picture
+ * @property string|null $picture_dir
+ * @property int|null $picture_size
+ * @property string|null $picture_type
  * @property string|null $description
  * @property int $quantity
  * @property string $price
@@ -40,6 +43,9 @@ class Product extends Entity
     protected array $_accessible = [
         'name' => true,
         'picture' => true,
+        'picture_dir' => true,
+        'picture_size' => true,
+        'picture_type' => true,
         'description' => true,
         'quantity' => true,
         'price' => true,

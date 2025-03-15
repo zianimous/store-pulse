@@ -12,6 +12,7 @@
         "cakephp/localized": "^5.0",
         "cakephp/migrations": "^4.0.0",
         "cakephp/plugin-installer": "^2.0",
+        "josegonzalez/cakephp-upload": "^8.0",
         "mobiledetect/mobiledetectlib": "^3.74",
         "mpdf/mpdf": "^8.2",
         "picqer/php-barcode-generator": "^3.2",

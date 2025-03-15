@@ -4,6 +4,7 @@
  * @var \App\View\AppView $this
  */
 $columns[] = "actions";
+$actionId = $this->request->getParam('pass.0'); 
 ?>
 
 <div class="card shadow mb-4 col-md-12">
@@ -14,7 +15,7 @@ $columns[] = "actions";
         <div class="table-responsive">
             <div class="row">
                 <div class="col">
-                    <a id="add-info" type="link" href="<?= $this->Url->build(['action' => 'add']) ?>" class="btn btn-info btn-icon-split">
+                    <a id="add-info" type="link" href="<?= $this->Url->build(['action' => 'add', ($actionId) ?? '' ]) ?>" class="btn btn-info btn-icon-split">
                         <span class="icon text-white-50">
                             <i class="fas fa-plus"></i>
                         </span>

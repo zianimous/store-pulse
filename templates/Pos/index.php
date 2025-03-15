@@ -20,10 +20,13 @@
                             <div class="col-md-6 mb-3 product-card" data-product-name="<?= $product->name; ?>" data-product-id="<?= $product->id; ?>" data-product-price="<?= $product->price; ?>">
                                 <div class="bg-light border rounded p-3 h-100">
                                     <strong><?= h($product->name); ?></strong><br>
+                                    <?php if (!empty($product->picture)):?>
+                                        <img src="<?= $this->Url->build('/img/products/' . $product->picture) ?>" width="80">
+                                    <?php endif; ?>
                                     <p>
                                         <small><?= __('Quantity') ?> : </small>
-                                        <?php $textClass = ($product->quantity > 0) ? "success" : "danger"?>
-                                        <small class="text-<?=$textClass?>"><strong><?php echo h($product->quantity); ?></strong></small>
+                                        <?php $textClass = ($product->quantity > 0) ? "success" : "danger" ?>
+                                        <small class="text-<?= $textClass ?>"><strong><?php echo h($product->quantity); ?></strong></small>
                                     </p>
                                 </div>
                             </div>
@@ -40,12 +43,12 @@
                     <div class="row">
                         <div class="col-md-3"><?php echo __('Products'); ?></div>
                         <div class="col-md-9"><?= $this->Form->control('product_id', [
-                                'label' => false,
-                                'class' => 'form-control bg-light border-0 small select-2',
-                                'options' => $productsList,
-                                'empty' => __('Search by product'),
-                                'id' => 'product-id'
-                            ]); ?>
+                                                    'label' => false,
+                                                    'class' => 'form-control bg-light border-0 small select-2',
+                                                    'options' => $productsList,
+                                                    'empty' => __('Search by product'),
+                                                    'id' => 'product-id'
+                                                ]); ?>
                         </div>
                     </div>
                 </div>
@@ -78,9 +81,45 @@
                 </div>
                 <div class="card-body">
                     <!-- Display information about processing sales here -->
+                    <div class="col-md-12 d-flex justify-content-around">
+                        <?= $this->Form->control('customer_id', [
+                            'label' => false,
+                            'class' => 'form-control w-full bg-light border-0 small select-2',
+                            'options' => $customers,
+                            'empty' => __('Select a customer'),
+                            'id' => 'customer-id'
+                        ]); ?>
+                    </div><br>
+
                     <p><strong><?= __('Total Quantity') ?>:</strong> <span id="processing-total-quantity">0</span></p>
                     <p><strong><?= __('Total Price') ?>:</strong> <span id="processing-total-price">0.00</span></p>
+                    <p><strong><?= __('Total Price After Discount') ?>:</strong> <span id="processing-total-price-after-discount">0.00</span></p>
+
+                    <!-- Payment Section -->
                     <div class="row">
+                        <div class="form-group col-md-6">
+                            <label for="discount"><?= __('Discount') ?>:</label>
+                            <input type="number" id="discount" class="form-control" min="0" step="0.01">
+                        </div>  
+
+                        <div class="form-group col-md-6">
+                            <label for="amount-paid"><?= __('Amount Paid') ?>:</label>
+                            <input type="number" id="amount-paid" class="form-control" min="0" step="0.01">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="form-group col-md-6">
+                            <label for="remaining-balance"><?= __('Remaining Balance') ?>:</label>
+                            <input type="text" name="remaining" id="remaining-balance" class="form-control" readonly>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label for="cash-back"><?= __('Cash Back') ?>:</label>
+                            <input type="text" id="cash-back" class="form-control" readonly>
+                        </div>
+                    </div>
+
+                    <div class="row mt-3">
                         <div class="col-sm-8">
                             <button class="btn btn-success" id="complete-sale-btn"><?php echo __('Complete Sale'); ?></button>
                         </div>
@@ -90,17 +129,69 @@
                                 <label class="form-check-label" for="print-receipt-checkbox"><?= __('Print Receipt') ?></label>
                             </div>
                         </div>
-                    
                     </div>
                 </div>
             </div>
         </div>
+
+        <script>
+            document.getElementById('amount-paid').addEventListener('input', function() {
+                let totalPrice = parseFloat(document.getElementById('processing-total-price-after-discount').textContent) || parseFloat(document.getElementById('processing-total-price').textContent) || 0;
+                
+                let amountPaid = parseFloat(this.value) || 0;
+
+                let remainingBalance = totalPrice - amountPaid;
+                let cashBack = amountPaid > totalPrice ? amountPaid - totalPrice : 0;
+
+                document.getElementById('remaining-balance').value = remainingBalance > 0 ? remainingBalance.toFixed(2) : "0.00";
+                document.getElementById('cash-back').value = cashBack > 0 ? cashBack.toFixed(2) : "0.00";
+            });
+        </script>
+
     </div>
 </div>
 
 <script>
     $(document).ready(function() {
         const selectedProducts = new Map();
+        let customerId = null;
+        let remaining = 0;
+        let discount = 0;
+        let discountCalculationMethod = parseInt(<?= $settings['discount_calculation_method']?>);
+        let totalWithDiscount = 0;
+        
+        
+        $('#customer-id').on('select2:select', function(e) {
+            customerId = $(this).val();
+        });
+        $('#amount-paid').on('focusout', function(e) {
+            $('discount').triggerHandler('focusout');
+            remaining = parseFloat($("#remaining-balance").val());
+            if (isNaN(remaining)) {
+                remaining = 0;
+            }
+        });
+        $('#discount').on('focusout', function(e) {
+            let totalWithoutDiscount = $('#processing-total-price').text();
+            discount = parseFloat($(this).val()) || 0; // Ensure discount is a valid number
+            let totalWithDiscount = totalWithoutDiscount;
+
+            if (discountCalculationMethod == 1) { 
+                discount = (discount * totalWithoutDiscount) / 100;
+                totalWithDiscount = totalWithoutDiscount - discount;
+            } else if (discountCalculationMethod == 2) { 
+                // Method 2: Discount by fixed value
+                totalWithDiscount = totalWithoutDiscount - discount;
+            }
+
+            // Ensure totalWithDiscount is not negative
+            totalWithDiscount = Math.max(0, totalWithDiscount);
+
+            $('#processing-total-price-after-discount').text(totalWithDiscount.toFixed(2)); // Format to 2 decimal places
+            $('#amount-paid').triggerHandler('input');
+        });
+
+
 
         window.updateQuantity = function(productId, amount) {
             if (selectedProducts.has(productId)) {
@@ -189,67 +280,70 @@
             $('#processing-total-price').text(totalPrice.toFixed(2));
         }
         $('#complete-sale-btn').on('click', function() {
-    let printReceipt = $('#print-receipt-checkbox').is(':checked');
-    if (selectedProducts.size == 0) {
-        Swal.fire({
-            icon: 'warning',
-            title: '<?= __("No Products Selected") ?>',
-            text: '<?= __("You must choose at least one product") ?>',
-            confirmButtonText: 'OK'
-        });
-        return;
-    } else {
-        const selectedProductsArray = Array.from(selectedProducts.entries()).map(([productId, productData]) => ({
-            productId: productId,
-            quantity: productData.quantity,
-            price: productData.price
-        }));
+            let printReceipt = $('#print-receipt-checkbox').is(':checked');
+            if (selectedProducts.size == 0) {
+                Swal.fire({
+                    icon: 'warning',
+                    title: '<?= __("No Products Selected") ?>',
+                    text: '<?= __("You must choose at least one product") ?>',
+                    confirmButtonText: 'OK'
+                });
+                return;
+            } else {
+                const selectedProductsArray = Array.from(selectedProducts.entries()).map(([productId, productData]) => ({
+                    productId: productId,
+                    quantity: productData.quantity,
+                    price: productData.price
+                }));
 
-        Swal.fire({
-            icon: 'success',
-            showCloseButton: true,
-            showCancelButton: true,
-            showConfirmButton: true,
-            confirmButtonText: 'confirm',
-            title: '<?= __("Confirm") ?>',
-        }).then(() => {
-            $.ajax({
-                type: "POST",
-                url: "<?php echo $this->Url->build(['controller' => 'Pos', 'action' => 'processSaleAjax']); ?>",
-                data: {
-                    selectedProducts: selectedProductsArray,
-                },
-                headers: {
-                    'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
-                },
-                dataType: "json",
-                success: function(response) {
-                    if (response.data.passed) {
-                        if (printReceipt) {
-                            window.open(response.data.receiptUrl, '_blank');
+                Swal.fire({
+                    icon: 'success',
+                    showCloseButton: true,
+                    showCancelButton: true,
+                    showConfirmButton: true,
+                    confirmButtonText: 'confirm',
+                    title: '<?= __("Confirm") ?>',
+                }).then(() => {
+                    $.ajax({
+                        type: "POST",
+                        url: "<?php echo $this->Url->build(['controller' => 'Pos', 'action' => 'processSaleAjax']); ?>",
+                        data: {
+                            selectedProducts: selectedProductsArray,
+                            customerId: customerId,
+                            remaining: remaining,
+                            discount: discount
+                        },
+                        headers: {
+                            'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
+                        },
+                        dataType: "json",
+                        success: function(response) {
+                            if (response.data.passed) {
+                                if (printReceipt) {
+                                    window.open(response.data.receiptUrl, '_blank');
+                                }
+                                Swal.fire({
+                                    icon: 'success',
+                                    title: '<?= __("Succeeded") ?>',
+                                    text: '<?= __("Sale Number : ") ?>' + response.data.orderId + ' <?= __("Succeeded") ?>',
+                                }).then(() => {
+                                    location.reload();
+                                });
+                            } else {
+                                Swal.fire({
+                                    icon: 'error',
+                                    title: '<?= __("Failed") ?>',
+                                    text: '<?= __("Failed to process sales") ?>',
+                                });
+                            }
+                        },
+                        error: function(error) {
+                            console.error(error);
                         }
-                        Swal.fire({
-                            icon: 'success',
-                            title: '<?= __("Succeeded") ?>',
-                            text: '<?= __("Sale Number : ") ?>' + response.data.orderId + ' <?= __("Succeeded") ?>',
-                        }).then(() => {
-                            location.reload();
-                        });
-                    } else {
-                        Swal.fire({
-                            icon: 'error',
-                            title: '<?= __("Failed") ?>',
-                            text: '<?= __("Failed to process sales") ?>',
-                        });
-                    }
-                },
-                error: function(error) {
-                    console.error(error);
-                }
-            });
+                    });
+                });
+            }
         });
-    }
-});
 
         $('#category-id').on('change', function() {
             const categoryId = $(this).val();
@@ -302,18 +396,20 @@
 
             // Add new product cards based on the filtered products
             products.forEach(function(product) {
-                let textClass = product.quantity > 0 ? "success" : "danger" ;
-                const productCard = `<div class="col-md-6 mb-3 product-card" data-product-name="${product.name}" data-product-id="${product.id}" data-product-price="${product.price}">
-                                    <div class="bg-light border rounded p-3 h-100">
-                                        <strong>${product.name}</strong><br>
-                                        <p>
-                                            <small><?= __('Quantity') ?> : </small>
-
-                                            <small class="text-`+ textClass + `"><strong>` + product.quantity + `</strong></small>
-                                        </p>
-                                    </div>
-                                </div>`;
+                let textClass = product.quantity > 0 ? "success" : "danger";
+                const productCard = `
+                    <div class="col-md-6 mb-3 product-card" data-product-name="${product.name}" data-product-id="${product.id}" data-product-price="${product.price}">
+                        <div class="bg-light border rounded p-3 h-100">
+                            <strong>${product.name}</strong><br>
+                            ${product.picture ? `<img src="/store-pulse/img/products/${product.picture}" width="80" class="img-fluid mb-2" alt="${product.name}">` : ''}
+                            <p>
+                                <small>Quantity: </small>
+                                <small class="text-${product.quantity > 0 ? 'success' : 'danger'}"><strong>${product.quantity}</strong></small>
+                            </p>
+                        </div>
+                    </div>`;
                 $('.flex-grow-1').append(productCard);
+
             });
         }
     });

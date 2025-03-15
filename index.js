@@ -1,4 +1,5 @@
 const { app, BrowserWindow } = require('electron');
+const path = require('path');
 
 let mainWindow;
 
@@ -6,12 +7,13 @@ function createWindow() {
   mainWindow = new BrowserWindow({
     width: 800,
     height: 600,
+    icon: path.join(__dirname, 'webroot','sp-logo.ico'),
     webPreferences: {
       nodeIntegration: true,
     },
   });
 
-  mainWindow.loadURL('http://localhost/pos/products');
+  mainWindow.loadURL('http://localhost/store-pulse');
 
   mainWindow.on('closed', function () {
     mainWindow = null;
