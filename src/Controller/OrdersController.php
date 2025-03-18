@@ -27,6 +27,8 @@ class OrdersController extends AppController
         $columns = array_values($columns);
         $columns = array_slice($columns, 0, count($columns) - 4);
         $associatedDatas = [
+            'customer_id' => $this->Orders->Customers->find('list'),
+            'supplier_id' => $this->Orders->Suppliers->find('list')
         ];
         $this->set(compact('columns', 'associatedDatas'));
     }
@@ -61,6 +63,7 @@ class OrdersController extends AppController
             $taxRate = $this->Orders->Taxes->get($newOrder->tax_id)->rate;
             $discount = !empty($this->getRequest()->getData('total_discount')) ? floatval($this->getRequest()->getData('total_discount')) : 0;
             $amountPaid = !empty($this->getRequest()->getData('amount_paid')) ? floatval($this->getRequest()->getData('amount_paid')) : 0;
+            $newOrder->order_type = $typeId;
             $newOrder->total_quantity = 0;
             $newOrder->total_ht = 0;
             foreach ($sales as $sale) {
@@ -177,13 +180,46 @@ class OrdersController extends AppController
     
     public function ajaxData()
     {
-        $this->autoRender = false; // Disable the view rendering
-        $data = $this->Orders->find('all')->toArray();
+        $this->autoRender = false; // Disable view rendering
+        
+        // Get query parameters
+        $filters = $this->request->getQuery();
+        
+        // Start the query
+        $query = $this->Orders->find('all')->contain(['Customers', 'Suppliers']);
+        
+        // Apply filters dynamically
+        if (isset($filters['customer']) && !empty($filters['customer'])) {
+            $query->where(['Customers.name LIKE' => '%' . $filters['customer'] . '%']);
+        }
+        if (isset($filters['supplier']) && !empty($filters['supplier'])) {
+            $query->where(['Suppliers.name LIKE' => '%' . $filters['supplier'] . '%']);
+        }
+        // if (!empty($filters['status'])) {
+        //     $query->where(['Orders.status' => $filters['status']]);
+        // }
+        if (isset($filters['date1']) && !empty($filters['date1'])) {
+            $query->where([
+                'Orders.order_date >=' => $filters['date1']
+            ]);
+        }
 
+        if (isset($filters['date2']) && !empty($filters['date2'])) {
+            $query->where([
+                'Orders.order_date <=' => $filters['date2']
+            ]);
+        }
+    
+        // Convert results to an array
+        $data = $query->toArray();
+    
+        // Return JSON response
         $this->response = $this->response->withType('application/json')
-            ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
+            ->withStringBody(json_encode(['data' => $data]));
+        
         return $this->response;
     }
+    
 
     public function ajaxDelete()
     {

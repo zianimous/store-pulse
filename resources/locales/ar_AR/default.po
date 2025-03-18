@@ -731,3 +731,61 @@ msgstr "البريد الإلكتروني"
 
 msgid "Phone"
 msgstr "الهاتف"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Model"
+msgstr "نموذج"
+
+msgid "Brand"
+msgstr "علامة تجارية"
+
+msgid "Minimum Price"
+msgstr "الحد الأدنى للسعر"
+
+msgid "Maximum Price"
+msgstr "الحد الأقصى للسعر"
+
+msgid "Minimum Quantity"
+msgstr "الحد الأدنى للكمية"
+
+msgid "Maximum Quantity"
+msgstr "الحد الأقصى للكمية"
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Sales Journal"
+msgstr "سجل المبيعات"
+
+msgid "Print Ticket"
+msgstr "طباعة التذكرة"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Filter Options"
+msgstr "خيارات الفلترة"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Apply Filter"
+msgstr "تطبيق الفلتر"
+
+msgid "No filters available."
+msgstr "لا توجد فلاتر متاحة."
+
+msgid "Date from"
+msgstr "التاريخ من"
+
+msgid "Date to"
+msgstr "التاريخ إلى"
+
+msgid "Please add at least one product."
+msgstr "يرجى إضافة منتج واحد على الأقل."
+

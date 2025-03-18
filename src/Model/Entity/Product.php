@@ -17,6 +17,7 @@ use Cake\ORM\Entity;
  * @property string|null $description
  * @property int $quantity
  * @property string $price
+ * @property string $pmp
  * @property string $color
  * @property string|null $last_buy_price
  * @property int|null $supplier_id
@@ -49,6 +50,7 @@ class Product extends Entity
         'description' => true,
         'quantity' => true,
         'price' => true,
+        'pmp' => true,
         'color' => true,
         'last_buy_price' => true,
         'supplier_id' => true,

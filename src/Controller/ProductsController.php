@@ -29,7 +29,6 @@ class ProductsController extends AppController
         unset($columns[6]);
         unset($columns[7]);
         unset($columns[8]);
-        unset($columns[11]);
         unset($columns[12]);
         unset($columns[13]);
         unset($columns[14]);
@@ -139,13 +138,49 @@ class ProductsController extends AppController
 
     public function ajaxData()
     {
-        $this->autoRender = false; // Disable the view rendering
-        $data = $this->Products->find('all')->toArray();
-
+        $this->autoRender = false; // Disable view rendering
+        
+        // Get query parameters
+        $filters = $this->request->getQuery();
+    
+        // Start the query
+        $query = $this->Products->find('all')->contain(['ProductModels', 'ProductCategories', 'ProductBrands']);
+    
+        // Apply filters dynamically
+        if (!empty($filters['category'])) {
+            $query->where(['LOWER(ProductCategories.category_name) LIKE' => '%' . strtolower($filters['category']) . '%']);
+        }
+        if (!empty($filters['model'])) {
+            $query->where(['LOWER(ProductModels.model_name) LIKE' => '%' . strtolower($filters['model']) . '%']);
+        }
+        if (!empty($filters['brand'])) {
+            $query->where(['LOWER(ProductBrands.brand_name) LIKE' => '%' . strtolower($filters['brand']) . '%']);
+        }
+        if (!empty($filters['price1']) && is_numeric($filters['price1'])) {
+            $query->where(['Products.price >=' => $filters['price1']]);
+        }
+        if (!empty($filters['price2']) && is_numeric($filters['price2'])) {
+            $query->where(['Products.price <=' => $filters['price2']]);
+        }
+        if (!empty($filters['quantity1']) && is_numeric($filters['quantity1'])) {
+            $query->where(['Products.quantity >=' => $filters['quantity1']]);
+        }
+        if (!empty($filters['quantity2']) && is_numeric($filters['quantity2'])) {
+            $query->where(['Products.quantity <=' => $filters['quantity2']]);
+        }
+        
+        
+    
+        // Convert results to an array
+        $data = $query->toArray();
+    
+        // Return JSON response
         $this->response = $this->response->withType('application/json')
-            ->withStringBody(json_encode(['data' => $data])); // Return data as JSON
+            ->withStringBody(json_encode(['data' => $data]));
+        
         return $this->response;
     }
+    
 
     public function ajaxDelete()
     {

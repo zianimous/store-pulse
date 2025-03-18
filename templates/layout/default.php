@@ -375,6 +375,9 @@ $cakeDescription = 'Store Pulse';
                                 <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('en_EN');">
                                     <?= 'English' ?>
                                 </a>
+                                <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('es_ES');">
+                                    <?= 'Español' ?>
+                                </a>
                                 <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('ar_AR');">
                                     <?= 'عربي' ?>
                                 </a>

@@ -761,3 +761,60 @@ msgstr "E-mail"
 
 msgid "Phone"
 msgstr "Téléphone"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "Model"
+msgstr "Modèle"
+
+msgid "Brand"
+msgstr "Marque"
+
+msgid "Minimum Price"
+msgstr "Prix minimum"
+
+msgid "Maximum Price"
+msgstr "Prix maximum"
+
+msgid "Minimum Quantity"
+msgstr "Quantité minimum"
+
+msgid "Maximum Quantity"
+msgstr "Quantité maximum"
+
+msgid "Filter"
+msgstr "Filtrer"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Sales Journal"
+msgstr "Journal des ventes"
+
+msgid "Print Ticket"
+msgstr "Imprimer le ticket"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Filter Options"
+msgstr "Options de filtrage"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Apply Filter"
+msgstr "Appliquer le filtre"
+
+msgid "No filters available."
+msgstr "Aucun filtre disponible."
+
+msgid "Date from"
+msgstr "Date de début"
+
+msgid "Date to"
+msgstr "Date de fin"
+
+msgid "Please add at least one product."
+msgstr "Veuillez ajouter au moins un produit."

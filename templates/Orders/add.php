@@ -66,6 +66,7 @@ $actionId = $this->request->getParam('pass.0');
                     <div class="col-sm-4">
                         <?= $this->Form->control('total_discount', [
                             'label' => __('Discount'),
+                            'required' => false,
                             'class' => 'form-control bg-light border-0 small',
                         ]); ?>
                     </div>
@@ -118,7 +119,7 @@ $actionId = $this->request->getParam('pass.0');
                     </span>
                     <span class="text"><?= __('Submit') ?></span>
                 </button>
-                <a id="cancel-order" href="<?= $this->Url->build(['action' => 'index']) ?>" class="btn btn-danger btn-icon-split">
+                <a id="cancel-order" href="<?= $this->Url->build(['action' => 'index', $actionId]) ?>" class="btn btn-danger btn-icon-split">
                     <span class="icon text-white-50">
                         <i class="fas fa-times"></i>
                     </span>
@@ -211,6 +212,20 @@ $actionId = $this->request->getParam('pass.0');
                 calculateTotals(); // Recalculate totals in case of removal
             }
         });
+
+        $('#submit-order').on('click', function(event) {
+            if ($('#product-rows').children().length === 0) {
+                // Use SweetAlert for a nicer alert box
+                Swal.fire({
+                    icon: 'warning', // Choose icon type (warning, error, info, success)
+                    title: 'Oops...',
+                    text: "<?= __('Please add at least one product.') ?>", // Translated message
+                    confirmButtonText: 'OK', // Text for the confirmation button
+                });
+                event.preventDefault(); // Prevent form submission
+            }
+        });
+
 
         $('#tax-id').on('change', function() {
             calculateTotals();

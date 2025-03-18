@@ -15,7 +15,14 @@ $(document).ready(function () {
     var entityName = '<?= strtolower($enitityName) ?>';
     var dataTable = new DataTable('#<?= strtolower($enitityName) ?>-data-table', {
         async:true,
-        ajax: '<?= $this->Url->build(['action' => 'ajaxData']) ?>',
+        ajax: {
+            "url": "<?= $this->Url->build(['action' => 'ajaxData']) ?>",
+            "data": function (d) {
+                $('#filter-form').serializeArray().forEach(function (field) {
+                    d[field.name] = field.value;
+                });
+            }
+        },
         columns: columns.map(function(column) {
             if (column == "id") {
                 return { data: null,
@@ -25,7 +32,7 @@ $(document).ready(function () {
                         return '<input type="checkbox" class="select-checkbox" value="' + data.id + '">';
                     } };
             } else if (column !== "actions") {
-                return {data: column, title: translations[column]};
+                return {data: column, title: translations[column], searchable: true};
             }else {
                 return {data: null, title: translations[column]};
             }
@@ -198,6 +205,12 @@ $(document).ready(function () {
         }
     });
 });
+    $('#apply-filter').on('click', function() {
+        dataTable.ajax.reload();
+
+        // Close the modal properly
+        $('#filterModal').modal('hide');
+    });
 
 });
 </script>

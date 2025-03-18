@@ -7,6 +7,7 @@
  * @var string[]|\Cake\Collection\CollectionInterface $products
  * @var string[]|\Cake\Collection\CollectionInterface $productsOrders
  */
+$actionId = $this->request->getParam('pass.0');
 ?>
 <div class="row">
     <div class="col-md-12">
@@ -53,6 +54,12 @@
                 </fieldset>
 
                 <?= $this->Form->button(__('Submit'), ['class' => 'btn btn-primary']) ?>
+                <a id="cancel-order" href="<?= $this->Url->build(['action' => 'index', ($order->order_type) ?? 2]) ?>" class="btn btn-danger btn-icon-split">
+                    <span class="icon text-white-50">
+                        <i class="fas fa-times"></i>
+                    </span>
+                    <span class="text"><?= __('Cancel') ?></span>
+                </a>
                 <?= $this->Form->end() ?>
             </div>
         </div>

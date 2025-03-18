@@ -4,12 +4,22 @@
  * @var \App\View\AppView $this
  */
 $columns[] = "actions";
-$actionId = $this->request->getParam('pass.0'); 
+$actionId = $this->request->getParam('pass.0');
 ?>
 
 <div class="card shadow mb-4 col-md-12">
     <div class="card-header py-3">
-        <h6 class="m-0 font-weight-bold text-primary"><?= __("$entityName list") ?></h6>
+        <div class="row">
+            <div class="col-sm-11">
+                <h6 class="m-0 font-weight-bold text-primary"><?= __("$entityName list") ?></h6>
+            </div>
+            <div class="col-sm-1">
+                <h6 class="m-0 font-weight-bold text-primary text-end">
+                    <i class="fas fa-sliders-h" title="<?= __('Filter') ?>" style="cursor: pointer; float: right;" data-toggle="modal" data-target="#filterModal"></i>
+                </h6>
+            </div>
+        </div>
+        
     </div>
     <div class="card-body">
         <div class="table-responsive">
@@ -67,6 +77,60 @@ $actionId = $this->request->getParam('pass.0');
         </div>
     </div>
 </div>
+<!-- Filter Modal -->
+<!-- Filter Modal -->
+<div class="modal fade" id="filterModal" tabindex="-1" role="dialog" aria-labelledby="filterModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><?= __('Filter Options') ?></h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="filter-form">
+                    <div class="row">
+                        <?php if (!empty($searchFieldsArray)) : ?>
+                            <?php $count = 0; ?>
+                            <?php foreach ($searchFieldsArray as $field) : ?>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="<?= h($field['name']) ?>"><?= __($field['label']) ?></label>
+                                        <?php if ($field['type'] === 'text') : ?>
+                                            <input type="text" class="form-control" id="<?= h($field['name']) ?>" name="<?= h($field['name']) ?>">
+                                        <?php elseif ($field['type'] === 'date') : ?>
+                                            <input type="date" class="form-control" id="<?= h($field['name']) ?>" name="<?= h($field['name']) ?>">
+                                        <?php elseif ($field['type'] === 'number') : ?>
+                                            <input type="number" class="form-control" id="<?= h($field['name']) ?>" name="<?= h($field['name']) ?>">
+                                        <?php elseif ($field['type'] === 'select') : ?>
+                                            <select class="form-control" id="<?= h($field['name']) ?>" name="<?= h($field['name']) ?>">
+                                                <?php foreach ($field['options'] as $value => $label) : ?>
+                                                    <option value="<?= h($value) ?>"><?= h($label) ?></option>
+                                                <?php endforeach; ?>
+                                            </select>
+                                        <?php endif; ?>
+                                    </div>
+                                </div>
+                                <?php $count++; ?>
+                                <?php if ($count % 2 === 0) : ?>
+                                    </div><div class="row">
+                                <?php endif; ?>
+                            <?php endforeach; ?>
+                        <?php else : ?>
+                            <div class="d-flex justify-content-evenly"><p class="m-4"><?= __('No filters available.') ?></p></div>
+                        <?php endif; ?>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal"><?= __('Close') ?></button>
+                <button type="button" class="btn btn-primary" id="apply-filter"><?= __('Apply Filter') ?></button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <?php
 echo $this->element('data-table-script', [
     'columns' => $columns,
