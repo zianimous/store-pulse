@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace App\Controller;
 
+use App\Service\OrderService;
+
 /**
  * Orders Controller
  *
@@ -55,63 +57,24 @@ class OrdersController extends AppController
     {
         $order = $this->Orders->newEmptyEntity();
         if ($this->request->is('post')) {
-            $newOrder = $this->Orders->newEmptyEntity();
-            $sales = $this->getRequest()->getData('products');
-            $customerId = $this->getRequest()->getData('customer_id');
-            $supplierId = $this->getRequest()->getData('supplier_id');
-            $newOrder->tax_id = $this->getRequest()->getData('tax_id');
-            $taxRate = $this->Orders->Taxes->get($newOrder->tax_id)->rate;
-            $discount = !empty($this->getRequest()->getData('total_discount')) ? floatval($this->getRequest()->getData('total_discount')) : 0;
-            $amountPaid = !empty($this->getRequest()->getData('amount_paid')) ? floatval($this->getRequest()->getData('amount_paid')) : 0;
-            $newOrder->order_type = $typeId;
-            $newOrder->total_quantity = 0;
-            $newOrder->total_ht = 0;
-            foreach ($sales as $sale) {
-                $newOrder->total_quantity += floatval($sale['quantity']);
-                $newOrder->total_ht += floatval($sale['quantity']) * floatval($sale['price']);
-            }
-            $newOrder->total_discount = ($this->Settings['discount_calculation_method'] == 1) ? ($discount * $newOrder->total_ht) / 100 : $discount;
-            $newOrder->order_date = date('Y-m-d');
-            $newOrder->customer_id = !empty($customerId) ? $customerId : null;
-            $newOrder->supplier_id = !empty($supplierId) ? $supplierId : null;
-            $newOrder->total_ht = $newOrder->total_ht - $newOrder->total_discount;
-            $newOrder->total_tva = $taxRate * $newOrder->total_ht / 100;
-            $newOrder->total_ttc = $newOrder->total_ht + $newOrder->total_tva;
-            $newOrder->remaining = $newOrder->total_ttc - $amountPaid;
-            $result = $this->Orders->save($newOrder);
+            $orderService = new OrderService($this->Settings);
+            $result = $orderService->createOrder($this->request->getData(), intval($typeId), $this->AuthenticatedUserid);
             if ($result) {
-                $saved = 0;
-                foreach ($sales as $sale) {
-
-                    $newOrderProduct = $this->Orders->ProductsOrders->newEmptyEntity();
-                    $product = $this->Orders->Products->get($sale['id']);
-                    $newOrderProduct->order_id = $result->id;
-                    $newOrderProduct->product_id = $sale['id'];
-                    $newOrderProduct->quantity = floatval($sale['quantity']);
-                    $newOrderProduct->pmp = floatval(!empty($product->pmp) ? $product->pmp : $product->last_buy_price);
-                    $newOrderProduct->unit_price = floatval($sale['price']);
-                    $newOrderProduct->tva = 0;
-                    $newOrderProduct->ht = floatval($sale['price']) * floatval($sale['quantity']);
-                    $newOrderProduct->ttc = floatval($sale['price']) * floatval($sale['quantity']);
-                    if ($this->Orders->ProductsOrders->save($newOrderProduct)) {
-                        $product->quantity -= floatval($sale['quantity']);
-                        $this->Orders->Products->save($product, ['userId' => $this->AuthenticatedUserid]);
-                        $saved++;
-                    }
-                }
-                if ($saved == count($sales)) {
-                    $this->Flash->success(__('The order has been saved.'));
-                    return $this->redirect(['action' => 'index']);
-                }
+                $this->Flash->success(__('The order has been saved.'));
+                return $this->redirect(['action' => 'index',intval($typeId)]);
+            } else {
                 $this->Flash->error(__('The order could not be saved. Please, try again.'));
             }
         }
+    
         $customers = $this->Orders->Customers->find('list', limit: 200)->all();
         $suppliers = $this->Orders->Suppliers->find('list', limit: 200)->all();
-        $products = $this->Orders->Products->find('list', limit: 200)->all();
+        $products = $this->Orders->Products->find('list')->all();
         $taxes = $this->Orders->Taxes->getTaxesList();
+        
         $this->set(compact('order', 'customers', 'suppliers', 'products', 'taxes'));
     }
+    
 
     /**
      * Edit method

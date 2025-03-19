@@ -64,9 +64,11 @@ $cakeDescription = 'Store Pulse';
 
             <!-- Sidebar - Brand -->
             <a class="sidebar-brand d-flex align-items-center justify-content-center" href="">
-                <div class="sidebar-brand-icon rotate-n-15">
-                    <i class="fas fa-laugh-wink"></i>
-                </div>
+            <div class="sidebar-brand-icon rotate-n-15">
+                <?= $this->Html->image('lg.svg', ['alt' => 'Logo', 'class' => 'side-top-logo', 'width' => '30px']) ?>
+            </div>
+
+
                 <div class="sidebar-brand-text mx-3">STORE <sup>Pulse</sup></div>
             </a>
 
@@ -75,7 +77,7 @@ $cakeDescription = 'Store Pulse';
 
             <!-- Nav Item - Dashboard -->
             <li class="nav-item active">
-                <?= $this->Html->link('<i class="fas fa-fw fa-tachometer-alt"></i>' . __('Dashboard'), [
+                <?= $this->Html->link('<i class="fas fa-fw fa-tachometer-alt"></i> &nbsp;' . __('Dashboard'), [
                     'controller' => 'Dashboard',
                     'action' => 'index',
                 ], [
@@ -163,6 +165,12 @@ $cakeDescription = 'Store Pulse';
                         ]) ?>
                         <?= $this->Html->link(__('Categories'), [
                             'controller' => 'ProductCategories',
+                            'action' => 'index',
+                        ], [
+                            'class' => 'collapse-item',
+                        ]) ?>
+                        <?= $this->Html->link(__('Taxes'), [
+                            'controller' => 'Taxes',
                             'action' => 'index',
                         ], [
                             'class' => 'collapse-item',

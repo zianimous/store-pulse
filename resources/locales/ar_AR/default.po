@@ -789,3 +789,50 @@ msgstr "التاريخ إلى"
 msgid "Please add at least one product."
 msgstr "يرجى إضافة منتج واحد على الأقل."
 
+msgid "Last Buy Price"
+msgstr "أحدث سعر شراء"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "New Buy Price"
+msgstr "سعر الشراء الجديد"
+
+msgid "New Quantity"
+msgstr "الكمية الجديدة"
+
+msgid "Pending"
+msgstr "معلق"
+
+msgid "Processing"
+msgstr "قيد المعالجة"
+
+msgid "Shipped"
+msgstr "تم الشحن"
+
+msgid "Delivered"
+msgstr "تم التسليم"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Cancelled"
+msgstr "ملغى"
+
+msgid "Refunded"
+msgstr "مسترد"
+
+msgid "Returned"
+msgstr "تم الإرجاع"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "On Hold"
+msgstr "معلق"
+
+msgid "Awaiting Payment"
+msgstr "في انتظار الدفع"
+
+msgid "Partially Shipped"
+msgstr "تم شحن جزئي"

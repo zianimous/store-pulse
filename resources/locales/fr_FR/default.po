@@ -818,3 +818,51 @@ msgstr "Date de fin"
 
 msgid "Please add at least one product."
 msgstr "Veuillez ajouter au moins un produit."
+
+msgid "Last Buy Price"
+msgstr "Dernier prix d'achat"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "New Buy Price"
+msgstr "Nouveau prix d'achat"
+
+msgid "New Quantity"
+msgstr "Nouvelle quantité"
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "Processing"
+msgstr "En cours de traitement"
+
+msgid "Shipped"
+msgstr "Expédié"
+
+msgid "Delivered"
+msgstr "Livré"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Refunded"
+msgstr "Remboursé"
+
+msgid "Returned"
+msgstr "Retourner"
+
+msgid "Failed"
+msgstr "Échoué"
+
+msgid "On Hold"
+msgstr "En attente"
+
+msgid "Awaiting Payment"
+msgstr "En attente de paiement"
+
+msgid "Partially Shipped"
+msgstr "Partiellement expédié"

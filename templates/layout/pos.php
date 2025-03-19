@@ -242,7 +242,7 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
     </div>
 
     <!-- Bootstrap core JavaScript-->
-
+    
     <?php echo $this->Html->script('../jquery/jquery.min.js'); ?>
     <?php echo $this->Html->script('../bootstrap/js/bootstrap.bundle.min.js'); ?>
     <?php echo $this->Html->script('../jquery-easing/jquery.easing.min.js'); ?>
@@ -250,13 +250,14 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
     <?php echo $this->Html->script('sb-admin-2.min.js'); ?>
     <?php echo $this->Html->script('demo/chart-area-demo.js'); ?>
     <?php echo $this->Html->script('demo/chart-pie-demo.js'); ?>
-    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
-    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-theme/0.1.0-beta.10/select2-bootstrap.min.css" rel="stylesheet" />
+    <?= $this->Html->script('jquery-3.7.0.min.js') ?>
+    <?= $this->Html->script('jquery.dataTables.min.js') ?>
+    <?= $this->Html->script('dataTables.scroller.min.js') ?>
+    <?= $this->Html->script('dataTables.fixedHeader.min.js') ?>
+    <?= $this->Html->script('select2.min.js') ?>
+    <?= $this->Html->script('sweetalert2.js') ?>
 
-
+    <?= $this->element('select-2-script'); ?>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <?= $this->element('select-2-script'); ?>
     <script>

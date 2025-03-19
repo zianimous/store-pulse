@@ -142,7 +142,7 @@ class PosController extends AppController
             $totalPrice += floatval($sale['quantity']) * floatval($sale['price']);
         }
         $newOrder->order_date = date('Y-m-d');
-        $newOrder->customer_id = ($customerId) ?? null;
+        $newOrder->customer_id = ($customerId) ? $customerId : null;
         $newOrder->total_quantity = $totalQuantity;
         $newOrder->total_tva = $newOrder->total_discount = 0;
         $newOrder->total_discount = (floatval($discount)) ?? 0;

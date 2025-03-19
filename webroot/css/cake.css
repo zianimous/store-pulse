@@ -302,3 +302,41 @@ input[type='color'] {
     font-size: 14px;
 }
 
+/* Make sure the file input is styled properly */
+.custom-file-input {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Style the file input button */
+.custom-file-input::-webkit-file-upload-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.custom-file-input::-webkit-file-upload-button:hover {
+    background-color: #0056b3;
+}
+
+.custom-file-input::file-selector-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.custom-file-input::file-selector-button:hover {
+    background-color: #0056b3;
+}
+
+.side-top-logo {
+    filter: invert(1) grayscale(100%) brightness(100%);
+}

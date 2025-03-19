@@ -68,7 +68,13 @@
         </div>
         <div class="row">
             <div class="col-sm-6"><?= $this->Form->control('description', ['class' => 'form-control bg-light border-0 small']); ?></div>
-            <div class="col-sm-6"><?= $this->Form->control('picture', ['type' => 'file', 'class' => 'bg-light border-0 small form-control form-control-lg']) ?></div>
+            <div class="col-sm-6">
+                <?= $this->Form->control('picture', [
+                    'type' => 'file',
+                    'class' => 'bg-light border-0 small form-control form-control-lg',
+                    'label' => __('Picture')
+                ]) ?>
+            </div>
         </div><br>
         <div class="row">
             <div class="col-sm-12">
