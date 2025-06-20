@@ -1,0 +1,8660 @@
+[
+  {
+    "entry_number": 1,
+    "product_id": 1,
+    "barcode": "6131350000632",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 3,
+    "product_id": 2,
+    "barcode": "6923172581990",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 5,
+    "product_id": 3,
+    "barcode": "1",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 6,
+    "product_id": 3,
+    "barcode": "2",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 7,
+    "product_id": 4,
+    "barcode": "3",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 8,
+    "product_id": 4,
+    "barcode": "LB",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 9,
+    "product_id": 5,
+    "barcode": "6132004900827",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 10,
+    "product_id": 6,
+    "barcode": "6132004900834",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 11,
+    "product_id": 7,
+    "barcode": "6132004900582",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 12,
+    "product_id": 8,
+    "barcode": "6132004900599",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 13,
+    "product_id": 9,
+    "barcode": "6132004900643",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 14,
+    "product_id": 10,
+    "barcode": "6132003301311",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 15,
+    "product_id": 11,
+    "barcode": "6132004900452",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 16,
+    "product_id": 12,
+    "barcode": "6132004900445",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 17,
+    "product_id": 13,
+    "barcode": "6132004900780",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 18,
+    "product_id": 14,
+    "barcode": "6132004900810",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 19,
+    "product_id": 15,
+    "barcode": "6132004900049",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 20,
+    "product_id": 16,
+    "barcode": "6132004900056",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 21,
+    "product_id": 17,
+    "barcode": "6136776000013",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 22,
+    "product_id": 18,
+    "barcode": "6132004900025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 23,
+    "product_id": 19,
+    "barcode": "6132004900018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 24,
+    "product_id": 20,
+    "barcode": "6132004900704",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 25,
+    "product_id": 21,
+    "barcode": "6132002800815",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 26,
+    "product_id": 22,
+    "barcode": "6132002800822",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 27,
+    "product_id": 23,
+    "barcode": "6132002800891",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 28,
+    "product_id": 24,
+    "barcode": "6132003300024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 29,
+    "product_id": 25,
+    "barcode": "6135933000095",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 30,
+    "product_id": 26,
+    "barcode": "6132543820051",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 31,
+    "product_id": 27,
+    "barcode": "6136115000124",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 32,
+    "product_id": 28,
+    "barcode": "6135933000675",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 33,
+    "product_id": 29,
+    "barcode": "6135933000354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 34,
+    "product_id": 30,
+    "barcode": "6131404000083",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 35,
+    "product_id": 31,
+    "barcode": "6135834000125",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 36,
+    "product_id": 32,
+    "barcode": "6136776000044",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 37,
+    "product_id": 33,
+    "barcode": "6135367000036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 38,
+    "product_id": 34,
+    "barcode": "6135367000234",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 39,
+    "product_id": 35,
+    "barcode": "6135359000549",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 40,
+    "product_id": 36,
+    "barcode": "6135359000310",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 41,
+    "product_id": 37,
+    "barcode": "6130711000076",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 42,
+    "product_id": 38,
+    "barcode": "6132485500011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 43,
+    "product_id": 39,
+    "barcode": "6130560000067",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 44,
+    "product_id": 40,
+    "barcode": "6130711000502",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 45,
+    "product_id": 41,
+    "barcode": "6130194000037",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 46,
+    "product_id": 42,
+    "barcode": "6132528200014",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 47,
+    "product_id": 43,
+    "barcode": "6130194000600",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 48,
+    "product_id": 44,
+    "barcode": "6130080004538",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 49,
+    "product_id": 45,
+    "barcode": "6130080004637",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 50,
+    "product_id": 46,
+    "barcode": "6132004900650",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 51,
+    "product_id": 47,
+    "barcode": "6136195000076",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 52,
+    "product_id": 48,
+    "barcode": "6133320000413",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 53,
+    "product_id": 49,
+    "barcode": "6130382000177",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 54,
+    "product_id": 50,
+    "barcode": "6132003300376",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 55,
+    "product_id": 51,
+    "barcode": "6134598003151",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 56,
+    "product_id": 52,
+    "barcode": "6130384001349",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 57,
+    "product_id": 53,
+    "barcode": "6136195000069",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 58,
+    "product_id": 54,
+    "barcode": "6130766703557",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 59,
+    "product_id": 55,
+    "barcode": "6136195000083",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 60,
+    "product_id": 56,
+    "barcode": "6130294002153",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 61,
+    "product_id": 57,
+    "barcode": "6133320000307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 62,
+    "product_id": 58,
+    "barcode": "6133106000842",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 63,
+    "product_id": 59,
+    "barcode": "6130766703694",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 64,
+    "product_id": 60,
+    "barcode": "6130384000434",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 65,
+    "product_id": 61,
+    "barcode": "6130098012846",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 66,
+    "product_id": 62,
+    "barcode": "6133106000897",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 67,
+    "product_id": 63,
+    "barcode": "6134643000142",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 68,
+    "product_id": 64,
+    "barcode": "6132003301373",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 69,
+    "product_id": 65,
+    "barcode": "6130384000250",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 70,
+    "product_id": 66,
+    "barcode": "6130382000016",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 71,
+    "product_id": 67,
+    "barcode": "6130382001617",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 72,
+    "product_id": 68,
+    "barcode": "6133991000071",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 73,
+    "product_id": 69,
+    "barcode": "6130234005640",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 74,
+    "product_id": 70,
+    "barcode": "6132181600015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 75,
+    "product_id": 71,
+    "barcode": "6130294002160",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 76,
+    "product_id": 72,
+    "barcode": "6134960001242",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 77,
+    "product_id": 73,
+    "barcode": "6133106001061",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 78,
+    "product_id": 74,
+    "barcode": "6133212000088",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 79,
+    "product_id": 75,
+    "barcode": "6130294000135",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 80,
+    "product_id": 76,
+    "barcode": "6130294001392",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 81,
+    "product_id": 77,
+    "barcode": "6130294001378",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 82,
+    "product_id": 78,
+    "barcode": "6130098001741",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 83,
+    "product_id": 79,
+    "barcode": "6130294001354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 84,
+    "product_id": 80,
+    "barcode": "6133106000934",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 85,
+    "product_id": 81,
+    "barcode": "6130294001385",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 86,
+    "product_id": 82,
+    "barcode": "6132457700098",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 87,
+    "product_id": 83,
+    "barcode": "6130294001323",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 88,
+    "product_id": 84,
+    "barcode": "6130294001330",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 89,
+    "product_id": 85,
+    "barcode": "6130294002290",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 90,
+    "product_id": 86,
+    "barcode": "6134960000177",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 91,
+    "product_id": 87,
+    "barcode": "6130351001433",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 92,
+    "product_id": 88,
+    "barcode": "6132458700103",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 93,
+    "product_id": 89,
+    "barcode": "6130492000050",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 94,
+    "product_id": 90,
+    "barcode": "6130492000029",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 95,
+    "product_id": 91,
+    "barcode": "6130837000233",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 96,
+    "product_id": 92,
+    "barcode": "6134971000340",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 97,
+    "product_id": 3,
+    "barcode": "30",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 98,
+    "product_id": 93,
+    "barcode": "6130492000593",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 99,
+    "product_id": 94,
+    "barcode": "6130492000791",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 100,
+    "product_id": 95,
+    "barcode": "6130777000805",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 101,
+    "product_id": 96,
+    "barcode": "6132003100174",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 102,
+    "product_id": 97,
+    "barcode": "6132108100222",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 103,
+    "product_id": 98,
+    "barcode": "6132108100567",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 104,
+    "product_id": 99,
+    "barcode": "6135933000248",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 105,
+    "product_id": 100,
+    "barcode": "6130351001501",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 106,
+    "product_id": 101,
+    "barcode": "6130351001402",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 107,
+    "product_id": 102,
+    "barcode": "6130351000696",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 108,
+    "product_id": 103,
+    "barcode": "6130351001518",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 109,
+    "product_id": 104,
+    "barcode": "6130351001457",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 110,
+    "product_id": 105,
+    "barcode": "6130351001419",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 111,
+    "product_id": 106,
+    "barcode": "6130351001495",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 112,
+    "product_id": 107,
+    "barcode": "6130492000098",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 113,
+    "product_id": 108,
+    "barcode": "6130492000128",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 114,
+    "product_id": 109,
+    "barcode": "6130492000371",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 115,
+    "product_id": 110,
+    "barcode": "6130492000364",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 116,
+    "product_id": 111,
+    "barcode": "6130492000302",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 117,
+    "product_id": 112,
+    "barcode": "6130492000159",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 118,
+    "product_id": 113,
+    "barcode": "6130492000340",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 119,
+    "product_id": 114,
+    "barcode": "6130492000142",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 120,
+    "product_id": 115,
+    "barcode": "6134971000210",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 121,
+    "product_id": 116,
+    "barcode": "6134971000258",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 122,
+    "product_id": 117,
+    "barcode": "6134971000180",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 123,
+    "product_id": 118,
+    "barcode": "6134971000326",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 124,
+    "product_id": 119,
+    "barcode": "6134971000241",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 125,
+    "product_id": 120,
+    "barcode": "6134971000234",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 126,
+    "product_id": 121,
+    "barcode": "6134971000401",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 127,
+    "product_id": 122,
+    "barcode": "6134971000555",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 128,
+    "product_id": 123,
+    "barcode": "6134971000203",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 129,
+    "product_id": 124,
+    "barcode": "6134971001040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 130,
+    "product_id": 125,
+    "barcode": "6130492000630",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 131,
+    "product_id": 126,
+    "barcode": "6130492000890",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 132,
+    "product_id": 127,
+    "barcode": "6130492000692",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 133,
+    "product_id": 128,
+    "barcode": "6130492000876",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 134,
+    "product_id": 129,
+    "barcode": "6130492000654",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 135,
+    "product_id": 130,
+    "barcode": "6130492000616",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 136,
+    "product_id": 131,
+    "barcode": "6130492000661",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 137,
+    "product_id": 132,
+    "barcode": "6130492000623",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 138,
+    "product_id": 133,
+    "barcode": "6130492000883",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 139,
+    "product_id": 134,
+    "barcode": "6130433000200",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 140,
+    "product_id": 135,
+    "barcode": "6130433000972",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 141,
+    "product_id": 136,
+    "barcode": "6130433000385",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 142,
+    "product_id": 137,
+    "barcode": "6130433000217",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 143,
+    "product_id": 138,
+    "barcode": "6130433000019",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 144,
+    "product_id": 139,
+    "barcode": "6130433000026",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 145,
+    "product_id": 140,
+    "barcode": "6130760003189",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 146,
+    "product_id": 141,
+    "barcode": "6130560902002",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 147,
+    "product_id": 142,
+    "barcode": "6130560002030",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 148,
+    "product_id": 143,
+    "barcode": "6130661000317",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 149,
+    "product_id": 144,
+    "barcode": "6130433001764",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 150,
+    "product_id": 145,
+    "barcode": "6130433000279",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 151,
+    "product_id": 146,
+    "barcode": "6008155000498",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 152,
+    "product_id": 147,
+    "barcode": "6132480500320",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 153,
+    "product_id": 148,
+    "barcode": "6130093066318",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 154,
+    "product_id": 149,
+    "barcode": "6130093066257",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 155,
+    "product_id": 150,
+    "barcode": "6130093066066",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 156,
+    "product_id": 151,
+    "barcode": "6130093066165",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 157,
+    "product_id": 152,
+    "barcode": "6134091915784",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 158,
+    "product_id": 153,
+    "barcode": "6134091916132",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 159,
+    "product_id": 154,
+    "barcode": "6134091915760",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 160,
+    "product_id": 155,
+    "barcode": "6134091916101",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 161,
+    "product_id": 156,
+    "barcode": "6134091915135",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 162,
+    "product_id": 157,
+    "barcode": "6134091915159",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 163,
+    "product_id": 158,
+    "barcode": "6133018000701",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 164,
+    "product_id": 159,
+    "barcode": "6130002006176",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 165,
+    "product_id": 160,
+    "barcode": "6130002001058",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 166,
+    "product_id": 161,
+    "barcode": "6130002000136",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 167,
+    "product_id": 162,
+    "barcode": "6130002000549",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 168,
+    "product_id": 163,
+    "barcode": "6134427001143",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 169,
+    "product_id": 164,
+    "barcode": "6134091915647",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 170,
+    "product_id": 165,
+    "barcode": "6130093066271",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 171,
+    "product_id": 166,
+    "barcode": "6130093066233",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 172,
+    "product_id": 167,
+    "barcode": "6130720000128",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 173,
+    "product_id": 168,
+    "barcode": "6130720000203",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 174,
+    "product_id": 169,
+    "barcode": "6132381600068",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 175,
+    "product_id": 170,
+    "barcode": "6132108100024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 176,
+    "product_id": 170,
+    "barcode": "6132108100109",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 177,
+    "product_id": 170,
+    "barcode": "6132108100017",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 178,
+    "product_id": 170,
+    "barcode": "6132108100185",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 179,
+    "product_id": 170,
+    "barcode": "6132108100062",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 180,
+    "product_id": 170,
+    "barcode": "6132108100116",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 181,
+    "product_id": 170,
+    "barcode": "6132108100031",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 182,
+    "product_id": 171,
+    "barcode": "6133839001055",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 183,
+    "product_id": 172,
+    "barcode": "6132108100086",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 184,
+    "product_id": 173,
+    "barcode": "6132108100581",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 185,
+    "product_id": 174,
+    "barcode": "6132108100628",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 186,
+    "product_id": 175,
+    "barcode": "6132108100635",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 187,
+    "product_id": 176,
+    "barcode": "6132108100390",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 188,
+    "product_id": 177,
+    "barcode": "6132108100420",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 189,
+    "product_id": 178,
+    "barcode": "6132108100482",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 190,
+    "product_id": 179,
+    "barcode": "6135206002306",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 191,
+    "product_id": 179,
+    "barcode": "6135206002313",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 192,
+    "product_id": 178,
+    "barcode": "6132108100598",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 193,
+    "product_id": 178,
+    "barcode": "6132108100529",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 194,
+    "product_id": 178,
+    "barcode": "6132108100505",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 195,
+    "product_id": 180,
+    "barcode": "6132500893487",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 196,
+    "product_id": 181,
+    "barcode": "6132500893449",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 197,
+    "product_id": 182,
+    "barcode": "6130014300200",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 198,
+    "product_id": 183,
+    "barcode": "6130014300224",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 199,
+    "product_id": 184,
+    "barcode": "6130015060837",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 200,
+    "product_id": 185,
+    "barcode": "6133414011455",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 201,
+    "product_id": 186,
+    "barcode": "6133414011080",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 202,
+    "product_id": 187,
+    "barcode": "6133414009834",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 203,
+    "product_id": 188,
+    "barcode": "6133414009568",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 204,
+    "product_id": 189,
+    "barcode": "6134555000131",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 205,
+    "product_id": 190,
+    "barcode": "6132501540533",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 206,
+    "product_id": 191,
+    "barcode": "6132501540434",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 207,
+    "product_id": 192,
+    "barcode": "6132125100014",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 208,
+    "product_id": 193,
+    "barcode": "6130015060325",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 209,
+    "product_id": 194,
+    "barcode": "6132501543138",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 210,
+    "product_id": 195,
+    "barcode": "6130015060035",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 211,
+    "product_id": 196,
+    "barcode": "6133337004718",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 212,
+    "product_id": 197,
+    "barcode": "6130015061032",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 213,
+    "product_id": 198,
+    "barcode": "6130014300422",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 214,
+    "product_id": 199,
+    "barcode": "6130505000282",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 215,
+    "product_id": 200,
+    "barcode": "745604654111",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 216,
+    "product_id": 201,
+    "barcode": "6134961001111",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 217,
+    "product_id": 202,
+    "barcode": "6134961001180",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 218,
+    "product_id": 203,
+    "barcode": "6134961000343",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 219,
+    "product_id": 204,
+    "barcode": "6134427001150",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 220,
+    "product_id": 205,
+    "barcode": "6134236000627",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 221,
+    "product_id": 206,
+    "barcode": "6134236000641",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 222,
+    "product_id": 207,
+    "barcode": "6132501705086",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 223,
+    "product_id": 208,
+    "barcode": "6131842000683",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 224,
+    "product_id": 209,
+    "barcode": "6131842000720",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 225,
+    "product_id": 210,
+    "barcode": "8410087650036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 226,
+    "product_id": 211,
+    "barcode": "6135585000115",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 227,
+    "product_id": 212,
+    "barcode": "6135585000092",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 228,
+    "product_id": 213,
+    "barcode": "6135585000245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 229,
+    "product_id": 214,
+    "barcode": "6130015061537",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 230,
+    "product_id": 215,
+    "barcode": "6133414005935",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 231,
+    "product_id": 216,
+    "barcode": "6133414006079",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 232,
+    "product_id": 217,
+    "barcode": "6133414009261",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 233,
+    "product_id": 218,
+    "barcode": "6135812000260",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 234,
+    "product_id": 219,
+    "barcode": "6133414009254",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 235,
+    "product_id": 220,
+    "barcode": "6133414010212",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 236,
+    "product_id": 221,
+    "barcode": "6134211000291",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 237,
+    "product_id": 222,
+    "barcode": "6132501547600",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 238,
+    "product_id": 223,
+    "barcode": "6133453000182",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 239,
+    "product_id": 224,
+    "barcode": "6133414003115",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 240,
+    "product_id": 225,
+    "barcode": "6133414010052",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 241,
+    "product_id": 226,
+    "barcode": "6133414001708",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 242,
+    "product_id": 227,
+    "barcode": "6133414004709",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 243,
+    "product_id": 228,
+    "barcode": "6133414009841",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 244,
+    "product_id": 229,
+    "barcode": "6132500891254",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 245,
+    "product_id": 230,
+    "barcode": "6130015063074",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 246,
+    "product_id": 231,
+    "barcode": "6130015060615",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 247,
+    "product_id": 232,
+    "barcode": "6132501549949",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 248,
+    "product_id": 233,
+    "barcode": "6132501549215",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 249,
+    "product_id": 234,
+    "barcode": "6134825000335",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 250,
+    "product_id": 235,
+    "barcode": "6130619003056",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 251,
+    "product_id": 235,
+    "barcode": "6130619003049",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 252,
+    "product_id": 236,
+    "barcode": "6133414005607",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 253,
+    "product_id": 237,
+    "barcode": "6133414007113",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 254,
+    "product_id": 238,
+    "barcode": "6133414008219",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 255,
+    "product_id": 239,
+    "barcode": "8690632060392",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 256,
+    "product_id": 239,
+    "barcode": "8690632059150",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 257,
+    "product_id": 240,
+    "barcode": "6133414012872",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 259,
+    "product_id": 241,
+    "barcode": "6132543030528",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 260,
+    "product_id": 242,
+    "barcode": "80761761",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 261,
+    "product_id": 243,
+    "barcode": "6133414008837",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 262,
+    "product_id": 244,
+    "barcode": "6132543030467",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 263,
+    "product_id": 245,
+    "barcode": "6132543030375",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 264,
+    "product_id": 246,
+    "barcode": "5900951311321",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 265,
+    "product_id": 247,
+    "barcode": "5000159565073",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 266,
+    "product_id": 248,
+    "barcode": "6132521470018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 267,
+    "product_id": 249,
+    "barcode": "6134845005785",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 268,
+    "product_id": 250,
+    "barcode": "6134825000311",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 269,
+    "product_id": 251,
+    "barcode": "6132413700032",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 270,
+    "product_id": 252,
+    "barcode": "6134961000336",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 271,
+    "product_id": 253,
+    "barcode": "6130619003384",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 272,
+    "product_id": 254,
+    "barcode": "6132501541462",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 273,
+    "product_id": 255,
+    "barcode": "6132512830517",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 274,
+    "product_id": 256,
+    "barcode": "6135197001081",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 275,
+    "product_id": 257,
+    "barcode": "6134845002395",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 276,
+    "product_id": 258,
+    "barcode": "6132175402687",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 277,
+    "product_id": 259,
+    "barcode": "6133414001999",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 278,
+    "product_id": 260,
+    "barcode": "6132501705093",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 279,
+    "product_id": 261,
+    "barcode": "6133414007991",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 280,
+    "product_id": 262,
+    "barcode": "6132501540311",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 281,
+    "product_id": 263,
+    "barcode": "6134845000513",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 282,
+    "product_id": 264,
+    "barcode": "6134574000815",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 283,
+    "product_id": 265,
+    "barcode": "87108019",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 284,
+    "product_id": 266,
+    "barcode": "8410087143538",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 285,
+    "product_id": 267,
+    "barcode": "6132413700179",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 286,
+    "product_id": 268,
+    "barcode": "6130505000015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 287,
+    "product_id": 269,
+    "barcode": "6131697000036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 288,
+    "product_id": 270,
+    "barcode": "6132543030399",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 289,
+    "product_id": 271,
+    "barcode": "6134387000170",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 290,
+    "product_id": 272,
+    "barcode": "8410087650050",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 291,
+    "product_id": 273,
+    "barcode": "6133414011585",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 292,
+    "product_id": 274,
+    "barcode": "6130505000251",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 293,
+    "product_id": 275,
+    "barcode": "6134961000077",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 294,
+    "product_id": 276,
+    "barcode": "6133414012193",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 295,
+    "product_id": 277,
+    "barcode": "6133414010038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 296,
+    "product_id": 278,
+    "barcode": "133414007137",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 297,
+    "product_id": 279,
+    "barcode": "6132543030504",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 298,
+    "product_id": 280,
+    "barcode": "6134961000084",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 299,
+    "product_id": 281,
+    "barcode": "6134845003934",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 300,
+    "product_id": 282,
+    "barcode": "6133414002675",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 301,
+    "product_id": 283,
+    "barcode": "6132521470056",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 302,
+    "product_id": 284,
+    "barcode": "6132333500095",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 303,
+    "product_id": 285,
+    "barcode": "6135197001104",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 304,
+    "product_id": 286,
+    "barcode": "6133414012209",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 305,
+    "product_id": 287,
+    "barcode": "6132521470063",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 306,
+    "product_id": 288,
+    "barcode": "6133414001791",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 307,
+    "product_id": 288,
+    "barcode": "6133414001807",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 308,
+    "product_id": 288,
+    "barcode": "6133414001746",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 309,
+    "product_id": 289,
+    "barcode": "6132543030320",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 310,
+    "product_id": 290,
+    "barcode": "6132543030047",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 311,
+    "product_id": 291,
+    "barcode": "6132543030061",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 312,
+    "product_id": 292,
+    "barcode": "6132543030078",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 313,
+    "product_id": 293,
+    "barcode": "6132543030344",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 314,
+    "product_id": 293,
+    "barcode": "6132543030252",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 315,
+    "product_id": 293,
+    "barcode": "6132543030238",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 316,
+    "product_id": 293,
+    "barcode": "6132543030245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 317,
+    "product_id": 293,
+    "barcode": "6132543030207",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 318,
+    "product_id": 294,
+    "barcode": "6134961000008",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 319,
+    "product_id": 295,
+    "barcode": "6134961000961",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 320,
+    "product_id": 296,
+    "barcode": "6130015061933",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 321,
+    "product_id": 297,
+    "barcode": "6130426000026",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 322,
+    "product_id": 298,
+    "barcode": "6130426001245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 323,
+    "product_id": 299,
+    "barcode": "6130426001252",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 324,
+    "product_id": 300,
+    "barcode": "6133414012049",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 325,
+    "product_id": 301,
+    "barcode": "6132501545279",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 326,
+    "product_id": 302,
+    "barcode": "6132501543893",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 327,
+    "product_id": 303,
+    "barcode": "6130015061131",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 328,
+    "product_id": 304,
+    "barcode": "6130015061834",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 329,
+    "product_id": 305,
+    "barcode": "6130426001184",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 330,
+    "product_id": 306,
+    "barcode": "2025060214215925",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 331,
+    "product_id": 307,
+    "barcode": "6133611051841",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 332,
+    "product_id": 308,
+    "barcode": "6133611051728",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 333,
+    "product_id": 309,
+    "barcode": "6135197001586",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 334,
+    "product_id": 310,
+    "barcode": "6132517680018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 335,
+    "product_id": 311,
+    "barcode": "6133414012926",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 336,
+    "product_id": 312,
+    "barcode": "6133414011592",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 337,
+    "product_id": 313,
+    "barcode": "6133414008677",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 338,
+    "product_id": 314,
+    "barcode": "6133414010045",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 339,
+    "product_id": 315,
+    "barcode": "6131842000225",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 340,
+    "product_id": 315,
+    "barcode": "6131842000416",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 342,
+    "product_id": 317,
+    "barcode": "6132333500057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 341,
+    "product_id": 316,
+    "barcode": "30174719",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 343,
+    "product_id": 316,
+    "barcode": "7613036645430",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 344,
+    "product_id": 236,
+    "barcode": "6133414007540",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 345,
+    "product_id": 318,
+    "barcode": "6135197001616",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 258,
+    "product_id": 319,
+    "barcode": "6133414010366",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 346,
+    "product_id": 320,
+    "barcode": "6133414012889",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 347,
+    "product_id": 321,
+    "barcode": "6133414008073",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 348,
+    "product_id": 322,
+    "barcode": "8690632994802",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 349,
+    "product_id": 323,
+    "barcode": "8691707090122",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 350,
+    "product_id": 324,
+    "barcode": "6133414011714",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 351,
+    "product_id": 325,
+    "barcode": "6134067007390",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 352,
+    "product_id": 326,
+    "barcode": "6134845003118",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 353,
+    "product_id": 327,
+    "barcode": "6136046000309",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 354,
+    "product_id": 328,
+    "barcode": "42070399",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 355,
+    "product_id": 328,
+    "barcode": "42189657",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 356,
+    "product_id": 328,
+    "barcode": "40099293",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 357,
+    "product_id": 329,
+    "barcode": "6132374800055",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 358,
+    "product_id": 330,
+    "barcode": "6132374800031",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 359,
+    "product_id": 331,
+    "barcode": "6132374800017",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 360,
+    "product_id": 332,
+    "barcode": "6132521470094",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 361,
+    "product_id": 333,
+    "barcode": "6134845002180",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 362,
+    "product_id": 334,
+    "barcode": "6134845000933",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 363,
+    "product_id": 335,
+    "barcode": "6132501840015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 364,
+    "product_id": 336,
+    "barcode": "6132501840091",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 365,
+    "product_id": 337,
+    "barcode": "6132501840053",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 366,
+    "product_id": 338,
+    "barcode": "6135197001340",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 367,
+    "product_id": 339,
+    "barcode": "6132413700124",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 368,
+    "product_id": 340,
+    "barcode": "80916659",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 369,
+    "product_id": 341,
+    "barcode": "80906025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 370,
+    "product_id": 342,
+    "barcode": "6134845000858",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 371,
+    "product_id": 343,
+    "barcode": "6134570000505",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 372,
+    "product_id": 344,
+    "barcode": "6132950481210",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 373,
+    "product_id": 345,
+    "barcode": "6134427000122",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 374,
+    "product_id": 346,
+    "barcode": "6134067001022",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 375,
+    "product_id": 346,
+    "barcode": "6134067001015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 376,
+    "product_id": 347,
+    "barcode": "6133414006307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 377,
+    "product_id": 348,
+    "barcode": "6135129000458",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 378,
+    "product_id": 348,
+    "barcode": "6135129000557",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 379,
+    "product_id": 349,
+    "barcode": "769503971605",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 380,
+    "product_id": 350,
+    "barcode": "6132333500354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 381,
+    "product_id": 351,
+    "barcode": "6052018498670",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 382,
+    "product_id": 352,
+    "barcode": "6135129000168",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 383,
+    "product_id": 353,
+    "barcode": "6132374800093",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 384,
+    "product_id": 354,
+    "barcode": "6132374800116",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 385,
+    "product_id": 355,
+    "barcode": "6133414006512",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 386,
+    "product_id": 356,
+    "barcode": "6132148300514",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 387,
+    "product_id": 356,
+    "barcode": "6132148300101",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 388,
+    "product_id": 356,
+    "barcode": "6132148300118",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 389,
+    "product_id": 356,
+    "barcode": "6132148300545",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 390,
+    "product_id": 356,
+    "barcode": "6132148300422",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 391,
+    "product_id": 356,
+    "barcode": "6132148300668",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 392,
+    "product_id": 356,
+    "barcode": "6132148300095",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 393,
+    "product_id": 356,
+    "barcode": "6132148300170",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 394,
+    "product_id": 356,
+    "barcode": "6132148300163",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 395,
+    "product_id": 356,
+    "barcode": "6132148300552",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 396,
+    "product_id": 356,
+    "barcode": "6132148300071",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 397,
+    "product_id": 356,
+    "barcode": "6132148300033",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 398,
+    "product_id": 356,
+    "barcode": "6132148300279",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 399,
+    "product_id": 356,
+    "barcode": "6132148300255",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 400,
+    "product_id": 356,
+    "barcode": "6132148300316",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 401,
+    "product_id": 356,
+    "barcode": "6132148300392",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 402,
+    "product_id": 356,
+    "barcode": "6132148300354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 403,
+    "product_id": 357,
+    "barcode": "6135418001661",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 404,
+    "product_id": 357,
+    "barcode": "6135418001760",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 405,
+    "product_id": 357,
+    "barcode": "6135418001692",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 406,
+    "product_id": 357,
+    "barcode": "6135418001579",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 407,
+    "product_id": 358,
+    "barcode": "6130336004183",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 408,
+    "product_id": 358,
+    "barcode": "6130336002516",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 409,
+    "product_id": 358,
+    "barcode": "6130336001977",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 410,
+    "product_id": 358,
+    "barcode": "6130336003261",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 411,
+    "product_id": 359,
+    "barcode": "6130336004930",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 412,
+    "product_id": 359,
+    "barcode": "6130336002356",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 413,
+    "product_id": 359,
+    "barcode": "6130336004978",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 414,
+    "product_id": 359,
+    "barcode": "6130336003537",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 415,
+    "product_id": 360,
+    "barcode": "6130336004305",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 416,
+    "product_id": 360,
+    "barcode": "6130336001861",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 417,
+    "product_id": 360,
+    "barcode": "6130336000475",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 418,
+    "product_id": 361,
+    "barcode": "6130336003513",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 419,
+    "product_id": 362,
+    "barcode": "6130336003469",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 420,
+    "product_id": 362,
+    "barcode": "6130336002066",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 421,
+    "product_id": 362,
+    "barcode": "6130336003810",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 422,
+    "product_id": 363,
+    "barcode": "6130336003278",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 423,
+    "product_id": 363,
+    "barcode": "6130336003544",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 424,
+    "product_id": 363,
+    "barcode": "6130336002325",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 425,
+    "product_id": 363,
+    "barcode": "6130336002615",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 426,
+    "product_id": 363,
+    "barcode": "6130336004329",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 427,
+    "product_id": 363,
+    "barcode": "6130336002905",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 428,
+    "product_id": 364,
+    "barcode": "6130336005630",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 429,
+    "product_id": 365,
+    "barcode": "6130336004671",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 430,
+    "product_id": 365,
+    "barcode": "6130336004831",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 431,
+    "product_id": 366,
+    "barcode": "6134387000774",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 432,
+    "product_id": 271,
+    "barcode": "6134387000422",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 433,
+    "product_id": 367,
+    "barcode": "6132374800130",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 434,
+    "product_id": 368,
+    "barcode": "6132271600048",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 435,
+    "product_id": 369,
+    "barcode": "6132376100191",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 436,
+    "product_id": 370,
+    "barcode": "6111018501480",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 437,
+    "product_id": 371,
+    "barcode": "6130833000305",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 438,
+    "product_id": 372,
+    "barcode": "6130833001180",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 439,
+    "product_id": 373,
+    "barcode": "6130234007576",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 440,
+    "product_id": 374,
+    "barcode": "6132500710425",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 441,
+    "product_id": 375,
+    "barcode": "6130049000038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 442,
+    "product_id": 376,
+    "barcode": "6130672000139",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 443,
+    "product_id": 376,
+    "barcode": "6130672000177",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 444,
+    "product_id": 377,
+    "barcode": "6130672000368",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 445,
+    "product_id": 378,
+    "barcode": "6130234002366",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 446,
+    "product_id": 379,
+    "barcode": "6130234005121",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 447,
+    "product_id": 380,
+    "barcode": "6130234002373",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 448,
+    "product_id": 381,
+    "barcode": "6130763000024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 449,
+    "product_id": 381,
+    "barcode": "6130763000642",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 450,
+    "product_id": 381,
+    "barcode": "6130763000796",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 451,
+    "product_id": 381,
+    "barcode": "6130763000017",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 452,
+    "product_id": 382,
+    "barcode": "6132503870102",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 453,
+    "product_id": 383,
+    "barcode": "6132500710395",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 454,
+    "product_id": 384,
+    "barcode": "6132500710135",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 455,
+    "product_id": 385,
+    "barcode": "6142500026013",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 456,
+    "product_id": 386,
+    "barcode": "6133222000016",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 457,
+    "product_id": 387,
+    "barcode": "6132537740181",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 458,
+    "product_id": 388,
+    "barcode": "6132148300699",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 459,
+    "product_id": 389,
+    "barcode": "6132549810360",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 460,
+    "product_id": 390,
+    "barcode": "6133136000461",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 461,
+    "product_id": 391,
+    "barcode": "6130234003349",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 462,
+    "product_id": 392,
+    "barcode": "6133316000014",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 463,
+    "product_id": 393,
+    "barcode": "6133316000403",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 464,
+    "product_id": 394,
+    "barcode": "6130294000104",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 465,
+    "product_id": 395,
+    "barcode": "6133070900179",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 466,
+    "product_id": 396,
+    "barcode": "6132523350028",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 467,
+    "product_id": 397,
+    "barcode": "6130234003523",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 468,
+    "product_id": 398,
+    "barcode": "6135713000055",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 469,
+    "product_id": 399,
+    "barcode": "6135713000062",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 470,
+    "product_id": 400,
+    "barcode": "6951221166775",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 471,
+    "product_id": 401,
+    "barcode": "6135359000587",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 472,
+    "product_id": 402,
+    "barcode": "6130214300307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 473,
+    "product_id": 403,
+    "barcode": "6130318000707",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 474,
+    "product_id": 404,
+    "barcode": "6132148300590",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 475,
+    "product_id": 405,
+    "barcode": "6133190000018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 476,
+    "product_id": 406,
+    "barcode": "6132321000163",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 477,
+    "product_id": 407,
+    "barcode": "6130216050217",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 478,
+    "product_id": 408,
+    "barcode": "6130445001493",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 479,
+    "product_id": 409,
+    "barcode": "6130216050774",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 480,
+    "product_id": 410,
+    "barcode": "6130216050798",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 481,
+    "product_id": 411,
+    "barcode": "6130216050781",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 482,
+    "product_id": 412,
+    "barcode": "6130099000057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 483,
+    "product_id": 413,
+    "barcode": "6131303005417",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 484,
+    "product_id": 414,
+    "barcode": "6130445006634",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 485,
+    "product_id": 415,
+    "barcode": "6132503463540",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 486,
+    "product_id": 416,
+    "barcode": "6132500252239",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 487,
+    "product_id": 417,
+    "barcode": "6130216052853",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 488,
+    "product_id": 418,
+    "barcode": "6135533003755",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 489,
+    "product_id": 419,
+    "barcode": "6132500252161",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 490,
+    "product_id": 420,
+    "barcode": "6132500258682",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 491,
+    "product_id": 421,
+    "barcode": "6130216052716",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 492,
+    "product_id": 422,
+    "barcode": "6130216052907",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 493,
+    "product_id": 423,
+    "barcode": "6130445004234",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 494,
+    "product_id": 424,
+    "barcode": "6130216052198",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 495,
+    "product_id": 425,
+    "barcode": "6130430006151",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 496,
+    "product_id": 426,
+    "barcode": "6130430006168",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 497,
+    "product_id": 427,
+    "barcode": "6130430006274",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 498,
+    "product_id": 428,
+    "barcode": "6130430006700",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 499,
+    "product_id": 429,
+    "barcode": "6130793009103",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 500,
+    "product_id": 430,
+    "barcode": "6130793009080",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 501,
+    "product_id": 431,
+    "barcode": "6130793009110",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 502,
+    "product_id": 432,
+    "barcode": "6130793009684",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 503,
+    "product_id": 433,
+    "barcode": "6130430006175",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 504,
+    "product_id": 434,
+    "barcode": "6130793010260",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 505,
+    "product_id": 435,
+    "barcode": "6130430005413",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 506,
+    "product_id": 436,
+    "barcode": "6131303011111",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 507,
+    "product_id": 437,
+    "barcode": "6132503465674",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 508,
+    "product_id": 437,
+    "barcode": "6132503465681",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 509,
+    "product_id": 438,
+    "barcode": "6130216052181",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 510,
+    "product_id": 438,
+    "barcode": "6130216051245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 511,
+    "product_id": 438,
+    "barcode": "6130216052174",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 512,
+    "product_id": 439,
+    "barcode": "6132356302577",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 513,
+    "product_id": 439,
+    "barcode": "6132356301051",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 514,
+    "product_id": 439,
+    "barcode": "6132356301044",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 515,
+    "product_id": 440,
+    "barcode": "6132500259115",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 516,
+    "product_id": 441,
+    "barcode": "6134598002208",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 517,
+    "product_id": 442,
+    "barcode": "6134598002338",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 518,
+    "product_id": 443,
+    "barcode": "6130216051955",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 519,
+    "product_id": 444,
+    "barcode": "6131091000045",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 520,
+    "product_id": 445,
+    "barcode": "6134598010012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 521,
+    "product_id": 446,
+    "barcode": "6130216050545",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 522,
+    "product_id": 446,
+    "barcode": "6130216050552",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 523,
+    "product_id": 446,
+    "barcode": "6130216051306",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 524,
+    "product_id": 447,
+    "barcode": "6131917001041",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 525,
+    "product_id": 448,
+    "barcode": "6130216050071",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 526,
+    "product_id": 449,
+    "barcode": "6133630000011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 527,
+    "product_id": 450,
+    "barcode": "6133630000400",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 528,
+    "product_id": 451,
+    "barcode": "6130216050224",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 529,
+    "product_id": 452,
+    "barcode": "6130216051474",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 530,
+    "product_id": 453,
+    "barcode": "6134598004448",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 531,
+    "product_id": 453,
+    "barcode": "6134598004431",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 532,
+    "product_id": 454,
+    "barcode": "6130216051597",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 533,
+    "product_id": 455,
+    "barcode": "6130430005291",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 534,
+    "product_id": 456,
+    "barcode": "6134598001737",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 535,
+    "product_id": 457,
+    "barcode": "6130216052723",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 536,
+    "product_id": 458,
+    "barcode": "6130216052655",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 537,
+    "product_id": 458,
+    "barcode": "6130216052662",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 538,
+    "product_id": 459,
+    "barcode": "6133630000684",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 539,
+    "product_id": 459,
+    "barcode": "6133630000479",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 540,
+    "product_id": 459,
+    "barcode": "6133630000233",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 541,
+    "product_id": 460,
+    "barcode": "6130216052617",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 542,
+    "product_id": 458,
+    "barcode": "6133630000240",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 543,
+    "product_id": 458,
+    "barcode": "6133630000226",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 544,
+    "product_id": 461,
+    "barcode": "6130793011144",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 545,
+    "product_id": 461,
+    "barcode": "6130793011151",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 546,
+    "product_id": 462,
+    "barcode": "6135533004042",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 547,
+    "product_id": 462,
+    "barcode": "6135533004028",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 548,
+    "product_id": 463,
+    "barcode": "6135533003502",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 549,
+    "product_id": 464,
+    "barcode": "6132500252017",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 550,
+    "product_id": 465,
+    "barcode": "6130216050057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 551,
+    "product_id": 466,
+    "barcode": "6135533002512",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 552,
+    "product_id": 466,
+    "barcode": "6132500252567",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 553,
+    "product_id": 467,
+    "barcode": "6135533002307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 554,
+    "product_id": 468,
+    "barcode": "6132500258507",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 555,
+    "product_id": 468,
+    "barcode": "6132500256459",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 556,
+    "product_id": 469,
+    "barcode": "6136140000731",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 557,
+    "product_id": 470,
+    "barcode": "marseille",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 558,
+    "product_id": 471,
+    "barcode": "caille",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 559,
+    "product_id": 471,
+    "barcode": "aigle",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 560,
+    "product_id": 472,
+    "barcode": "6130520009017",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 561,
+    "product_id": 473,
+    "barcode": "6132506950177",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 562,
+    "product_id": 473,
+    "barcode": "6132506950467",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 563,
+    "product_id": 473,
+    "barcode": "6132506950443",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 564,
+    "product_id": 474,
+    "barcode": "6130793010697",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 565,
+    "product_id": 475,
+    "barcode": "26132273600040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 566,
+    "product_id": 476,
+    "barcode": "6132500257876",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 567,
+    "product_id": 476,
+    "barcode": "6132500257869",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 568,
+    "product_id": 477,
+    "barcode": "6130430006144",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 569,
+    "product_id": 478,
+    "barcode": "6130430006137",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 570,
+    "product_id": 479,
+    "barcode": "6130793011236",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 571,
+    "product_id": 480,
+    "barcode": "6132500252079",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 572,
+    "product_id": 481,
+    "barcode": "6135533002291",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 573,
+    "product_id": 482,
+    "barcode": "6132500252505",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 574,
+    "product_id": 483,
+    "barcode": "6130430006540",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 575,
+    "product_id": 484,
+    "barcode": "6130793010475",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 576,
+    "product_id": 485,
+    "barcode": "6130793011632",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 577,
+    "product_id": 486,
+    "barcode": "6133630000615",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 578,
+    "product_id": 487,
+    "barcode": "6130430006298",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 579,
+    "product_id": 488,
+    "barcode": "6130430006281",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 580,
+    "product_id": 489,
+    "barcode": "6130656000063",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 581,
+    "product_id": 490,
+    "barcode": "6135533002352",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 582,
+    "product_id": 491,
+    "barcode": "6130430006199",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 583,
+    "product_id": 492,
+    "barcode": "6132500251980",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 584,
+    "product_id": 493,
+    "barcode": "6133630000035",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 585,
+    "product_id": 494,
+    "barcode": "6130793009233",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 586,
+    "product_id": 495,
+    "barcode": "6134598001355",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 587,
+    "product_id": 496,
+    "barcode": "6134598002703",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 588,
+    "product_id": 497,
+    "barcode": "6130793011205",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 589,
+    "product_id": 498,
+    "barcode": "6130793011618",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 590,
+    "product_id": 499,
+    "barcode": "6130793012394",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 591,
+    "product_id": 500,
+    "barcode": "6130793009196",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 592,
+    "product_id": 501,
+    "barcode": "6134598003533",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 593,
+    "product_id": 503,
+    "barcode": "6135533003083",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 594,
+    "product_id": 504,
+    "barcode": "6130601013582",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 595,
+    "product_id": 505,
+    "barcode": "6135533003038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 596,
+    "product_id": 506,
+    "barcode": "6130793010628",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 597,
+    "product_id": 507,
+    "barcode": "6130793008809",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 598,
+    "product_id": 508,
+    "barcode": "6130601011670",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 599,
+    "product_id": 509,
+    "barcode": "6134598010227",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 600,
+    "product_id": 509,
+    "barcode": "6134598010135",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 601,
+    "product_id": 509,
+    "barcode": "6134598010159",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 602,
+    "product_id": 509,
+    "barcode": "6134598010180",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 603,
+    "product_id": 509,
+    "barcode": "6134598010128",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 604,
+    "product_id": 510,
+    "barcode": "6134598009900",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 605,
+    "product_id": 510,
+    "barcode": "6134598005148",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 606,
+    "product_id": 510,
+    "barcode": "6134598005315",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 607,
+    "product_id": 510,
+    "barcode": "6134598005179",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 608,
+    "product_id": 511,
+    "barcode": "6134598005537",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 609,
+    "product_id": 511,
+    "barcode": "6134598005575",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 610,
+    "product_id": 511,
+    "barcode": "6134598005568",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 611,
+    "product_id": 512,
+    "barcode": "6130430006069",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 612,
+    "product_id": 512,
+    "barcode": "6130430006052",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 613,
+    "product_id": 513,
+    "barcode": "6134598005193",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 614,
+    "product_id": 514,
+    "barcode": "6134598002314",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 615,
+    "product_id": 515,
+    "barcode": "6130430006458",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 616,
+    "product_id": 515,
+    "barcode": "6130430006267",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 617,
+    "product_id": 515,
+    "barcode": "6130430003877",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 618,
+    "product_id": 516,
+    "barcode": "6130793013032",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 619,
+    "product_id": 516,
+    "barcode": "6130793013049",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 620,
+    "product_id": 517,
+    "barcode": "6133630000660",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 621,
+    "product_id": 518,
+    "barcode": "6130601013261",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 622,
+    "product_id": 519,
+    "barcode": "6130793012424",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 623,
+    "product_id": 520,
+    "barcode": "6130793008915",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 624,
+    "product_id": 521,
+    "barcode": "6130430006304",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 625,
+    "product_id": 522,
+    "barcode": "6134598002086",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 626,
+    "product_id": 523,
+    "barcode": "6136099000165",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 627,
+    "product_id": 524,
+    "barcode": "6132500259672",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 628,
+    "product_id": 525,
+    "barcode": "6130793011250",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 629,
+    "product_id": 526,
+    "barcode": "6134598003038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 630,
+    "product_id": 527,
+    "barcode": "6134598000372",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 631,
+    "product_id": 528,
+    "barcode": "6134598001331",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 632,
+    "product_id": 529,
+    "barcode": "6134598004929",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 633,
+    "product_id": 530,
+    "barcode": "6130793010055",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 634,
+    "product_id": 531,
+    "barcode": "6130430005420",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 635,
+    "product_id": 529,
+    "barcode": "6134598004967",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 636,
+    "product_id": 529,
+    "barcode": "6134598004943",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 637,
+    "product_id": 532,
+    "barcode": "6133630000301",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 638,
+    "product_id": 532,
+    "barcode": "6133630000271",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 639,
+    "product_id": 532,
+    "barcode": "6133630000288",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 640,
+    "product_id": 533,
+    "barcode": "6130793011458",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 641,
+    "product_id": 533,
+    "barcode": "6130793011465",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 642,
+    "product_id": 534,
+    "barcode": "6130216051467",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 643,
+    "product_id": 535,
+    "barcode": "6134876952355",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 644,
+    "product_id": 535,
+    "barcode": "6134876952119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 645,
+    "product_id": 536,
+    "barcode": "6132110600062",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 646,
+    "product_id": 537,
+    "barcode": "6134876952188",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 647,
+    "product_id": 537,
+    "barcode": "6134876952386",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 648,
+    "product_id": 538,
+    "barcode": "6130464001702",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 649,
+    "product_id": 539,
+    "barcode": "6130656001251",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 650,
+    "product_id": 540,
+    "barcode": "6130778001184",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 651,
+    "product_id": 541,
+    "barcode": "6130793009424",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 652,
+    "product_id": 542,
+    "barcode": "6130552001379",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 653,
+    "product_id": 543,
+    "barcode": "6130778000996",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 654,
+    "product_id": 544,
+    "barcode": "6130778000965",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 655,
+    "product_id": 545,
+    "barcode": "6133496000941",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 656,
+    "product_id": 546,
+    "barcode": "6133496000958",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 657,
+    "product_id": 547,
+    "barcode": "6133496000965",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 658,
+    "product_id": 548,
+    "barcode": "6130793012332",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 659,
+    "product_id": 549,
+    "barcode": "6130778000989",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 660,
+    "product_id": 550,
+    "barcode": "6130793010154",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 661,
+    "product_id": 551,
+    "barcode": "6130793008212",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 662,
+    "product_id": 552,
+    "barcode": "6130793010161",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 663,
+    "product_id": 553,
+    "barcode": "6130552002925",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 664,
+    "product_id": 554,
+    "barcode": "6132500074275",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 665,
+    "product_id": 555,
+    "barcode": "6130552006053",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 666,
+    "product_id": 556,
+    "barcode": "6130552002994",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 667,
+    "product_id": 557,
+    "barcode": "6133496000989",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 668,
+    "product_id": 558,
+    "barcode": "6130793007536",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 669,
+    "product_id": 559,
+    "barcode": "6133496000873",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 670,
+    "product_id": 560,
+    "barcode": "6133496000897",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 671,
+    "product_id": 561,
+    "barcode": "6133496000910",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 672,
+    "product_id": 562,
+    "barcode": "6130793009509",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 673,
+    "product_id": 563,
+    "barcode": "6130793009400",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 674,
+    "product_id": 564,
+    "barcode": "6130778001146",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 675,
+    "product_id": 565,
+    "barcode": "6130778001696",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 676,
+    "product_id": 566,
+    "barcode": "6130778001122",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 677,
+    "product_id": 567,
+    "barcode": "6130793009448",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 678,
+    "product_id": 568,
+    "barcode": "6130793009387",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 679,
+    "product_id": 569,
+    "barcode": "6130793008663",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 680,
+    "product_id": 570,
+    "barcode": "6130778000903",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 681,
+    "product_id": 571,
+    "barcode": "6130793009394",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 682,
+    "product_id": 572,
+    "barcode": "6130793007475",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 683,
+    "product_id": 573,
+    "barcode": "6130793010307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 684,
+    "product_id": 574,
+    "barcode": "6130793010291",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 685,
+    "product_id": 575,
+    "barcode": "6130778001504",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 686,
+    "product_id": 576,
+    "barcode": "6130552006190",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 687,
+    "product_id": 577,
+    "barcode": "6130552001409",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 688,
+    "product_id": 578,
+    "barcode": "6130778001214",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 689,
+    "product_id": 579,
+    "barcode": "6130778001238",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 690,
+    "product_id": 580,
+    "barcode": "6130793004191",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 691,
+    "product_id": 581,
+    "barcode": "6132500074114",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 692,
+    "product_id": 582,
+    "barcode": "6130552006183",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 693,
+    "product_id": 583,
+    "barcode": "6130552001416",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 694,
+    "product_id": 584,
+    "barcode": "6130024167794",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 695,
+    "product_id": 585,
+    "barcode": "6135873000384",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 696,
+    "product_id": 586,
+    "barcode": "6130552003908",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 697,
+    "product_id": 587,
+    "barcode": "6132500070659",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 698,
+    "product_id": 588,
+    "barcode": "6135873000438",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 699,
+    "product_id": 589,
+    "barcode": "6130552003793",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 700,
+    "product_id": 590,
+    "barcode": "6136126000304",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 701,
+    "product_id": 591,
+    "barcode": "6135712000858",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 702,
+    "product_id": 592,
+    "barcode": "6130793012004",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 703,
+    "product_id": 593,
+    "barcode": "6132389000419",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 704,
+    "product_id": 594,
+    "barcode": "6130601007178",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 705,
+    "product_id": 595,
+    "barcode": "6130601009066",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 706,
+    "product_id": 596,
+    "barcode": "6130601010659",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 707,
+    "product_id": 597,
+    "barcode": "6130184004908",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 708,
+    "product_id": 598,
+    "barcode": "6130184004625",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 709,
+    "product_id": 599,
+    "barcode": "6135032000170",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 710,
+    "product_id": 600,
+    "barcode": "6130601010802",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 711,
+    "product_id": 601,
+    "barcode": "6134598003496",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 712,
+    "product_id": 602,
+    "barcode": "6130024161105",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 713,
+    "product_id": 603,
+    "barcode": "6130184002959",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 714,
+    "product_id": 604,
+    "barcode": "6130601010765",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 715,
+    "product_id": 605,
+    "barcode": "6130024169217",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 716,
+    "product_id": 606,
+    "barcode": "6130024071237",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 717,
+    "product_id": 605,
+    "barcode": "6130024169545",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 718,
+    "product_id": 607,
+    "barcode": "8718951069589",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 719,
+    "product_id": 607,
+    "barcode": "8718951069664",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 720,
+    "product_id": 608,
+    "barcode": "6130024161747",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 721,
+    "product_id": 609,
+    "barcode": "3760268542410",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 722,
+    "product_id": 610,
+    "barcode": "6130024014234",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 723,
+    "product_id": 611,
+    "barcode": "6130024161518",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 724,
+    "product_id": 612,
+    "barcode": "6130184003604",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 725,
+    "product_id": 613,
+    "barcode": "6130184003512",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 726,
+    "product_id": 614,
+    "barcode": "6130184002478",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 727,
+    "product_id": 615,
+    "barcode": "6130601007956",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 728,
+    "product_id": 616,
+    "barcode": "6131600000078",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 729,
+    "product_id": 617,
+    "barcode": "6134860000383",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 730,
+    "product_id": 618,
+    "barcode": "6130520007181",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 731,
+    "product_id": 618,
+    "barcode": "6130520007204",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 732,
+    "product_id": 619,
+    "barcode": "6135570000236",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 733,
+    "product_id": 620,
+    "barcode": "6132494501269",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 734,
+    "product_id": 621,
+    "barcode": "6132468301611",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 735,
+    "product_id": 622,
+    "barcode": "6132472500024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 736,
+    "product_id": 623,
+    "barcode": "6130601010666",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 737,
+    "product_id": 624,
+    "barcode": "6130520009239",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 738,
+    "product_id": 625,
+    "barcode": "6130520003794",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 739,
+    "product_id": 626,
+    "barcode": "6130601012387",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 740,
+    "product_id": 627,
+    "barcode": "6130024161853",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 741,
+    "product_id": 628,
+    "barcode": "6130216052730",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 742,
+    "product_id": 627,
+    "barcode": "6130024161860",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 743,
+    "product_id": 620,
+    "barcode": "6132494501290",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 744,
+    "product_id": 620,
+    "barcode": "6132494501313",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 745,
+    "product_id": 620,
+    "barcode": "6132494501306",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 746,
+    "product_id": 629,
+    "barcode": "6132115202018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 747,
+    "product_id": 630,
+    "barcode": "6132502981168",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 748,
+    "product_id": 631,
+    "barcode": "6130730005113",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 749,
+    "product_id": 631,
+    "barcode": "6130730005090",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 750,
+    "product_id": 631,
+    "barcode": "6130730001511",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 751,
+    "product_id": 631,
+    "barcode": "6136000000031",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 752,
+    "product_id": 631,
+    "barcode": "6134949000075",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 753,
+    "product_id": 631,
+    "barcode": "6130730000231",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 754,
+    "product_id": 632,
+    "barcode": "6135666002113",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 755,
+    "product_id": 633,
+    "barcode": "6135204000311",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 756,
+    "product_id": 288,
+    "barcode": "6133414001739",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 757,
+    "product_id": 634,
+    "barcode": "6130273001085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 758,
+    "product_id": 635,
+    "barcode": "6130273001115",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 759,
+    "product_id": 636,
+    "barcode": "6130818000016",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 760,
+    "product_id": 637,
+    "barcode": "6134261001248",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 761,
+    "product_id": 638,
+    "barcode": "6130492000579",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 762,
+    "product_id": 639,
+    "barcode": "6130351001891",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 763,
+    "product_id": 640,
+    "barcode": "6130492000562",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 764,
+    "product_id": 641,
+    "barcode": "6130492000388",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 765,
+    "product_id": 642,
+    "barcode": "6130492000807",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 766,
+    "product_id": 643,
+    "barcode": "6134971000012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 767,
+    "product_id": 644,
+    "barcode": "6130519000056",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 768,
+    "product_id": 645,
+    "barcode": "6130336001953",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 769,
+    "product_id": 646,
+    "barcode": "6130759001738",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 770,
+    "product_id": 647,
+    "barcode": "6130759000892",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 771,
+    "product_id": 648,
+    "barcode": "6134261001354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 772,
+    "product_id": 649,
+    "barcode": "6130759000885",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 773,
+    "product_id": 650,
+    "barcode": "6130433001818",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 774,
+    "product_id": 651,
+    "barcode": "6130433001825",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 775,
+    "product_id": 652,
+    "barcode": "6130433001832",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 776,
+    "product_id": 653,
+    "barcode": "6130413004914",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 777,
+    "product_id": 654,
+    "barcode": "6130413004921",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 778,
+    "product_id": 655,
+    "barcode": "6130273001122",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 779,
+    "product_id": 656,
+    "barcode": " 6134261001620",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 780,
+    "product_id": 657,
+    "barcode": "6134261001484",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 781,
+    "product_id": 658,
+    "barcode": "6130413002293",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 782,
+    "product_id": 659,
+    "barcode": "6130413002286",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 783,
+    "product_id": 660,
+    "barcode": "6132480500054",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 784,
+    "product_id": 661,
+    "barcode": "6130413003757",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 785,
+    "product_id": 662,
+    "barcode": "6130273000347",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 786,
+    "product_id": 663,
+    "barcode": "6132480500030",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 787,
+    "product_id": 664,
+    "barcode": "6134261000814",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 788,
+    "product_id": 665,
+    "barcode": "6130759000410",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 789,
+    "product_id": 666,
+    "barcode": "6130759001011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 790,
+    "product_id": 667,
+    "barcode": "6130759001462",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 791,
+    "product_id": 668,
+    "barcode": "6132503530013",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 792,
+    "product_id": 669,
+    "barcode": "6130834000038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 793,
+    "product_id": 670,
+    "barcode": "6130760003769",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 794,
+    "product_id": 671,
+    "barcode": "6130759001486",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 795,
+    "product_id": 672,
+    "barcode": "6132069200085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 796,
+    "product_id": 673,
+    "barcode": "6132069200030",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 797,
+    "product_id": 674,
+    "barcode": "6130413004716",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 798,
+    "product_id": 675,
+    "barcode": "6130003003037",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 799,
+    "product_id": 676,
+    "barcode": "6130003006038",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 800,
+    "product_id": 677,
+    "barcode": "6130003007035",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 801,
+    "product_id": 678,
+    "barcode": "6132007700578",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 802,
+    "product_id": 679,
+    "barcode": "6130003000036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 803,
+    "product_id": 680,
+    "barcode": "6130003014729",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 804,
+    "product_id": 681,
+    "barcode": "6130003000029",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 805,
+    "product_id": 682,
+    "barcode": "6130003014989",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 806,
+    "product_id": 683,
+    "barcode": "6130003014828",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 807,
+    "product_id": 684,
+    "barcode": "6130003014668",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 808,
+    "product_id": 685,
+    "barcode": "6130003016457",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 809,
+    "product_id": 686,
+    "barcode": "6130003016471",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 810,
+    "product_id": 687,
+    "barcode": "6130003014842",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 811,
+    "product_id": 688,
+    "barcode": "6130003016488",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 812,
+    "product_id": 631,
+    "barcode": "6135542000875",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 813,
+    "product_id": 631,
+    "barcode": "6135542000844",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 814,
+    "product_id": 631,
+    "barcode": "6132518360438",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 815,
+    "product_id": 631,
+    "barcode": "6130548015830",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 816,
+    "product_id": 631,
+    "barcode": "6132518361169",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 817,
+    "product_id": 631,
+    "barcode": "6130024166193",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 818,
+    "product_id": 631,
+    "barcode": "6134437000631",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 819,
+    "product_id": 631,
+    "barcode": "6130730004420",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 820,
+    "product_id": 631,
+    "barcode": "3760268543196",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 821,
+    "product_id": 631,
+    "barcode": "6130024161280",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 822,
+    "product_id": 631,
+    "barcode": "6130271004057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 823,
+    "product_id": 631,
+    "barcode": "6130271004064",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 824,
+    "product_id": 631,
+    "barcode": "6130024160337",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 825,
+    "product_id": 631,
+    "barcode": "6130730004451",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 826,
+    "product_id": 631,
+    "barcode": "6130271010201",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 827,
+    "product_id": 631,
+    "barcode": "6130271003272",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 828,
+    "product_id": 631,
+    "barcode": "6130271002817",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 829,
+    "product_id": 631,
+    "barcode": "6130548015649",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 830,
+    "product_id": 631,
+    "barcode": "6130730000552",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 832,
+    "product_id": 690,
+    "barcode": "6130601008663",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 833,
+    "product_id": 690,
+    "barcode": "6130601006867",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 834,
+    "product_id": 691,
+    "barcode": "6291069701951",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 831,
+    "product_id": 689,
+    "barcode": "6130024161846",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 835,
+    "product_id": 692,
+    "barcode": "6135085001384",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 836,
+    "product_id": 693,
+    "barcode": "6135085001407",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 837,
+    "product_id": 694,
+    "barcode": "6130548017285",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 838,
+    "product_id": 694,
+    "barcode": "6133007001863",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 839,
+    "product_id": 694,
+    "barcode": "6130548017230",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 840,
+    "product_id": 695,
+    "barcode": "6130548015243",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 841,
+    "product_id": 695,
+    "barcode": "6130548015083",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 842,
+    "product_id": 695,
+    "barcode": "6130548015328",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 843,
+    "product_id": 695,
+    "barcode": "6130520010136",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 844,
+    "product_id": 695,
+    "barcode": "6130520010112",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 845,
+    "product_id": 695,
+    "barcode": "6130520010075",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 846,
+    "product_id": 695,
+    "barcode": "6130520010051",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 847,
+    "product_id": 696,
+    "barcode": "6135085001094",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 848,
+    "product_id": 696,
+    "barcode": "6135085001100",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 849,
+    "product_id": 697,
+    "barcode": "6133414002002",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 850,
+    "product_id": 698,
+    "barcode": "6130601012189",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 851,
+    "product_id": 698,
+    "barcode": "6130601012165",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 852,
+    "product_id": 699,
+    "barcode": "6130574002293",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 853,
+    "product_id": 700,
+    "barcode": "6130601009912",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 854,
+    "product_id": 700,
+    "barcode": "6130601009929",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 855,
+    "product_id": 700,
+    "barcode": "6130601013018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 856,
+    "product_id": 701,
+    "barcode": "6130024166049",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 857,
+    "product_id": 702,
+    "barcode": "6130601006775",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 858,
+    "product_id": 702,
+    "barcode": "6130601009813",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 859,
+    "product_id": 702,
+    "barcode": "6130601013025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 860,
+    "product_id": 702,
+    "barcode": "6130601006782",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 861,
+    "product_id": 702,
+    "barcode": "6130601009837",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 862,
+    "product_id": 703,
+    "barcode": "6130601007888",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 863,
+    "product_id": 704,
+    "barcode": "6130520006702",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 864,
+    "product_id": 705,
+    "barcode": "6134598003786",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 865,
+    "product_id": 706,
+    "barcode": "6130216050705",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 866,
+    "product_id": 707,
+    "barcode": "6132333500316",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 867,
+    "product_id": 707,
+    "barcode": "6132333500071",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 868,
+    "product_id": 708,
+    "barcode": "6135533002024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 869,
+    "product_id": 710,
+    "barcode": "6131600000085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 870,
+    "product_id": 711,
+    "barcode": "6132502392353",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 871,
+    "product_id": 710,
+    "barcode": "6131600000092",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 872,
+    "product_id": 712,
+    "barcode": "6135708000459",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 873,
+    "product_id": 713,
+    "barcode": "6133414007137",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 874,
+    "product_id": 714,
+    "barcode": "1234567890135",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 875,
+    "product_id": 715,
+    "barcode": "6131111111119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 876,
+    "product_id": 716,
+    "barcode": "5900017304007",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 877,
+    "product_id": 716,
+    "barcode": "5900017304076",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 878,
+    "product_id": 717,
+    "barcode": "9780210379622",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 879,
+    "product_id": 718,
+    "barcode": "6133414013640",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 880,
+    "product_id": 719,
+    "barcode": "6133414008967",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 881,
+    "product_id": 719,
+    "barcode": "6133414008981",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 882,
+    "product_id": 720,
+    "barcode": "6133414012155",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 883,
+    "product_id": 721,
+    "barcode": "6130391000366",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 884,
+    "product_id": 721,
+    "barcode": "6130391000359",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 885,
+    "product_id": 721,
+    "barcode": "6130391000441",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 886,
+    "product_id": 722,
+    "barcode": "6133414000848",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 887,
+    "product_id": 722,
+    "barcode": "6133414000831",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 888,
+    "product_id": 722,
+    "barcode": "6133414000824",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 889,
+    "product_id": 723,
+    "barcode": "6133414011684",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 890,
+    "product_id": 723,
+    "barcode": "6133414011660",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 891,
+    "product_id": 723,
+    "barcode": "6133414011653",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 892,
+    "product_id": 724,
+    "barcode": "6133414007045",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 893,
+    "product_id": 724,
+    "barcode": "6133414006963",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 894,
+    "product_id": 724,
+    "barcode": "6133414007007",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 895,
+    "product_id": 724,
+    "barcode": "6133414004051",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 896,
+    "product_id": 724,
+    "barcode": "6133414006987",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 897,
+    "product_id": 725,
+    "barcode": "6133414012834",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 898,
+    "product_id": 725,
+    "barcode": "6133414012841",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 899,
+    "product_id": 726,
+    "barcode": "6132501544371",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 900,
+    "product_id": 727,
+    "barcode": "6132175403165",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 901,
+    "product_id": 725,
+    "barcode": "6133414012858",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 902,
+    "product_id": 728,
+    "barcode": "8690504143727",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 903,
+    "product_id": 729,
+    "barcode": "6130014080010",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 904,
+    "product_id": 729,
+    "barcode": "6130014080119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 905,
+    "product_id": 730,
+    "barcode": "6130014080614",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 906,
+    "product_id": 731,
+    "barcode": "6130304000131",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 907,
+    "product_id": 732,
+    "barcode": "6130014350120",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 908,
+    "product_id": 733,
+    "barcode": "6132516860060",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 909,
+    "product_id": 734,
+    "barcode": "6133414001388",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 910,
+    "product_id": 735,
+    "barcode": "6133414012162",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 911,
+    "product_id": 726,
+    "barcode": "6132501543602",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 912,
+    "product_id": 736,
+    "barcode": "6132175402724",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 913,
+    "product_id": 737,
+    "barcode": "6134261001323",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 914,
+    "product_id": 738,
+    "barcode": "6134261001293",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 915,
+    "product_id": 739,
+    "barcode": "6134261001316",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 916,
+    "product_id": 740,
+    "barcode": "6134261000746",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 917,
+    "product_id": 741,
+    "barcode": "6134261001330",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 918,
+    "product_id": 742,
+    "barcode": "6130413003528",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 919,
+    "product_id": 743,
+    "barcode": "6135748",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 920,
+    "product_id": 744,
+    "barcode": "6130433001962",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 921,
+    "product_id": 745,
+    "barcode": "6134500000032",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 922,
+    "product_id": 746,
+    "barcode": "6132002900461",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 923,
+    "product_id": 747,
+    "barcode": "6133932000078",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 924,
+    "product_id": 748,
+    "barcode": "6133932000115",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 925,
+    "product_id": 749,
+    "barcode": "6130586001482",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 926,
+    "product_id": 750,
+    "barcode": "6136036000012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 927,
+    "product_id": 751,
+    "barcode": "745240170808",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 928,
+    "product_id": 752,
+    "barcode": "745240170815",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 929,
+    "product_id": 753,
+    "barcode": "6130586003240",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 930,
+    "product_id": 754,
+    "barcode": "6132500710128",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 931,
+    "product_id": 755,
+    "barcode": "6132500710364",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 932,
+    "product_id": 756,
+    "barcode": "6130234007620",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 933,
+    "product_id": 757,
+    "barcode": "6132500711156",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 934,
+    "product_id": 758,
+    "barcode": "6133337001250",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 935,
+    "product_id": 759,
+    "barcode": "6132500711170",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 936,
+    "product_id": 760,
+    "barcode": "6133414001173",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 937,
+    "product_id": 761,
+    "barcode": "6130014350199",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 938,
+    "product_id": 762,
+    "barcode": "6132500710852",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 939,
+    "product_id": 763,
+    "barcode": "6133337002813",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 940,
+    "product_id": 764,
+    "barcode": "6132500711163",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 941,
+    "product_id": 765,
+    "barcode": "6133414001593",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 942,
+    "product_id": 766,
+    "barcode": "6132500711187",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 943,
+    "product_id": 767,
+    "barcode": "6133414001395",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 944,
+    "product_id": 768,
+    "barcode": "6131044000221",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 945,
+    "product_id": 769,
+    "barcode": "6132504820106",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 946,
+    "product_id": 770,
+    "barcode": "6132371500156",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 947,
+    "product_id": 771,
+    "barcode": "6132504820489",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 948,
+    "product_id": 772,
+    "barcode": "6137183000474",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 949,
+    "product_id": 773,
+    "barcode": "6134446000202",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 950,
+    "product_id": 774,
+    "barcode": "6134446000851",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 951,
+    "product_id": 775,
+    "barcode": "6132501549871",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 952,
+    "product_id": 776,
+    "barcode": "6132255900140",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 953,
+    "product_id": 777,
+    "barcode": "6132119200430",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 954,
+    "product_id": 778,
+    "barcode": "6132283101533",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 955,
+    "product_id": 779,
+    "barcode": "6132458700042",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 956,
+    "product_id": 780,
+    "barcode": "6134499011811",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 957,
+    "product_id": 781,
+    "barcode": "6135215000058",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 958,
+    "product_id": 782,
+    "barcode": "6134845005419",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 959,
+    "product_id": 783,
+    "barcode": "6130763000130",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 960,
+    "product_id": 784,
+    "barcode": "8691241004029",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 961,
+    "product_id": 785,
+    "barcode": "8691241004012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 962,
+    "product_id": 786,
+    "barcode": "6132148300460",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 963,
+    "product_id": 787,
+    "barcode": "6132148300491",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 964,
+    "product_id": 788,
+    "barcode": "6133414012728",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 965,
+    "product_id": 789,
+    "barcode": "6137183000085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 966,
+    "product_id": 790,
+    "barcode": "6132427700162",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 967,
+    "product_id": 791,
+    "barcode": "6132512830845",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 968,
+    "product_id": 792,
+    "barcode": "6132500710371",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 969,
+    "product_id": 793,
+    "barcode": "6132500711040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 970,
+    "product_id": 794,
+    "barcode": "6133414012711",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 971,
+    "product_id": 795,
+    "barcode": "6132404000011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 972,
+    "product_id": 796,
+    "barcode": "6130234001666",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 973,
+    "product_id": 797,
+    "barcode": "6130234002168",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 974,
+    "product_id": 798,
+    "barcode": "6132500711378",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 975,
+    "product_id": 798,
+    "barcode": "6132500711460",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 976,
+    "product_id": 798,
+    "barcode": "6132500711408",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 977,
+    "product_id": 798,
+    "barcode": "6132500711248",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 978,
+    "product_id": 798,
+    "barcode": "6132500711347",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 979,
+    "product_id": 799,
+    "barcode": "6130430006328",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 980,
+    "product_id": 800,
+    "barcode": "6130793010840",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 981,
+    "product_id": 798,
+    "barcode": "6132500711316",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 982,
+    "product_id": 801,
+    "barcode": "6133337004749",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 983,
+    "product_id": 802,
+    "barcode": "6133516000647",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 984,
+    "product_id": 803,
+    "barcode": "6133516000630",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 985,
+    "product_id": 804,
+    "barcode": "6133337004282",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 986,
+    "product_id": 805,
+    "barcode": "6133414011295",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 987,
+    "product_id": 806,
+    "barcode": "6132512830739",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 988,
+    "product_id": 807,
+    "barcode": "6134067001152",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 989,
+    "product_id": 808,
+    "barcode": "6132119200522",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 990,
+    "product_id": 809,
+    "barcode": "6130347000419",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 991,
+    "product_id": 810,
+    "barcode": "6134905000354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 992,
+    "product_id": 811,
+    "barcode": "6134196000613",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 993,
+    "product_id": 812,
+    "barcode": "6134196000637",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 994,
+    "product_id": 813,
+    "barcode": "6135345000355",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 995,
+    "product_id": 814,
+    "barcode": "6133516000418",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 996,
+    "product_id": 815,
+    "barcode": "6135231000346",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 997,
+    "product_id": 816,
+    "barcode": "6132119200300",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 998,
+    "product_id": 817,
+    "barcode": "6132119200027",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 999,
+    "product_id": 818,
+    "barcode": "745604652858",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1000,
+    "product_id": 819,
+    "barcode": "6133070900162",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1001,
+    "product_id": 820,
+    "barcode": "6133516000401",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1002,
+    "product_id": 821,
+    "barcode": "6135231000254",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1003,
+    "product_id": 822,
+    "barcode": "6935897626467",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1004,
+    "product_id": 823,
+    "barcode": "6133516000616",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1005,
+    "product_id": 824,
+    "barcode": "6133516000456",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1006,
+    "product_id": 825,
+    "barcode": "6133516000586",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1007,
+    "product_id": 826,
+    "barcode": "6134196000958",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1008,
+    "product_id": 827,
+    "barcode": "6133516000609",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1009,
+    "product_id": 828,
+    "barcode": "6135345000157",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1010,
+    "product_id": 829,
+    "barcode": "6130234007521",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1011,
+    "product_id": 831,
+    "barcode": "6135345000058",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1012,
+    "product_id": 832,
+    "barcode": "6130234004971",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1013,
+    "product_id": 833,
+    "barcode": "6135345000089",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1014,
+    "product_id": 834,
+    "barcode": "6135345000072",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1015,
+    "product_id": 835,
+    "barcode": "6135345000041",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1016,
+    "product_id": 836,
+    "barcode": "6130234004988",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1017,
+    "product_id": 837,
+    "barcode": "6135345000102",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1018,
+    "product_id": 838,
+    "barcode": "6135345000119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1019,
+    "product_id": 839,
+    "barcode": "6130234004964",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1020,
+    "product_id": 840,
+    "barcode": "6135345000010",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1021,
+    "product_id": 841,
+    "barcode": "6130234004957",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1022,
+    "product_id": 842,
+    "barcode": "6135603000073",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1024,
+    "product_id": 842,
+    "barcode": "6135603000066",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1023,
+    "product_id": 842,
+    "barcode": "6135603000424",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1025,
+    "product_id": 843,
+    "barcode": "6132331100099",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1026,
+    "product_id": 843,
+    "barcode": "6132331100082",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1027,
+    "product_id": 844,
+    "barcode": "6132518460039",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1028,
+    "product_id": 845,
+    "barcode": "6130649001190",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1029,
+    "product_id": 846,
+    "barcode": "8857122685187",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1030,
+    "product_id": 847,
+    "barcode": "6132050000243",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1031,
+    "product_id": 848,
+    "barcode": "6132108100048",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1032,
+    "product_id": 849,
+    "barcode": "6132950132020",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1033,
+    "product_id": 850,
+    "barcode": "6130649001213",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1034,
+    "product_id": 851,
+    "barcode": "6131734000562",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1035,
+    "product_id": 852,
+    "barcode": "6132950059020",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1036,
+    "product_id": 853,
+    "barcode": "6130649002104",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1037,
+    "product_id": 854,
+    "barcode": "6130649001985",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1038,
+    "product_id": 855,
+    "barcode": "6130649000490",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1039,
+    "product_id": 856,
+    "barcode": "6135873000506",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1040,
+    "product_id": 857,
+    "barcode": "6132525300236",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1041,
+    "product_id": 858,
+    "barcode": "6135359000570",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1042,
+    "product_id": 859,
+    "barcode": "6132528200052",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1043,
+    "product_id": 860,
+    "barcode": "6135359000532",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1044,
+    "product_id": 861,
+    "barcode": "6135359000488",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1045,
+    "product_id": 862,
+    "barcode": "6133566000154",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1046,
+    "product_id": 863,
+    "barcode": "6133566000093",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1047,
+    "product_id": 864,
+    "barcode": "6135873000858",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1048,
+    "product_id": 865,
+    "barcode": "6130649000469",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1049,
+    "product_id": 866,
+    "barcode": "6130552001997",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1050,
+    "product_id": 867,
+    "barcode": "6135873000773",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1051,
+    "product_id": 868,
+    "barcode": "6135925000119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1052,
+    "product_id": 868,
+    "barcode": "6135925000157",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1053,
+    "product_id": 869,
+    "barcode": "6135925000126",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1054,
+    "product_id": 869,
+    "barcode": "6135925000164",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1055,
+    "product_id": 870,
+    "barcode": "6135819000676",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1056,
+    "product_id": 871,
+    "barcode": "6135819000331",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1057,
+    "product_id": 872,
+    "barcode": "6130816005587",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1058,
+    "product_id": 872,
+    "barcode": "6130816005570",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1059,
+    "product_id": 873,
+    "barcode": "6130816010062",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1060,
+    "product_id": 873,
+    "barcode": "6130816010031",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1061,
+    "product_id": 874,
+    "barcode": "6130816005037",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1062,
+    "product_id": 875,
+    "barcode": "6130816010932",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1063,
+    "product_id": 875,
+    "barcode": "6130816010949",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1064,
+    "product_id": 876,
+    "barcode": "6130816011526",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1065,
+    "product_id": 876,
+    "barcode": "6130816011502",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1066,
+    "product_id": 877,
+    "barcode": "6135925000614",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1067,
+    "product_id": 878,
+    "barcode": "6130816011618",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1068,
+    "product_id": 879,
+    "barcode": "6130816010154",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1069,
+    "product_id": 880,
+    "barcode": "6130816010161",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1070,
+    "product_id": 881,
+    "barcode": "6130816010147",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1071,
+    "product_id": 882,
+    "barcode": "6133027000365",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1072,
+    "product_id": 883,
+    "barcode": "6135819000058",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1073,
+    "product_id": 885,
+    "barcode": "6135819000300",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1074,
+    "product_id": 885,
+    "barcode": "6131698000431",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1075,
+    "product_id": 886,
+    "barcode": "6135819000317",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1076,
+    "product_id": 886,
+    "barcode": "6131698000448",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1077,
+    "product_id": 887,
+    "barcode": "6130816001695",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1078,
+    "product_id": 888,
+    "barcode": "6133136000515",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1079,
+    "product_id": 888,
+    "barcode": "6133136000577",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1080,
+    "product_id": 889,
+    "barcode": "6135925000782",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1081,
+    "product_id": 890,
+    "barcode": "6130816010475",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1082,
+    "product_id": 891,
+    "barcode": "6135925000898",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1083,
+    "product_id": 892,
+    "barcode": "6135925000584",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1084,
+    "product_id": 893,
+    "barcode": "6135819000157",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1085,
+    "product_id": 893,
+    "barcode": "6135819000164",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1086,
+    "product_id": 894,
+    "barcode": "6135819000171",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1087,
+    "product_id": 894,
+    "barcode": "6135819000188",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1088,
+    "product_id": 895,
+    "barcode": "6130816011663",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1089,
+    "product_id": 896,
+    "barcode": "6135819000362",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1090,
+    "product_id": 897,
+    "barcode": "6135925000881",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1091,
+    "product_id": 898,
+    "barcode": "8410111011741",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1092,
+    "product_id": 899,
+    "barcode": "6135819000348",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1093,
+    "product_id": 900,
+    "barcode": "6130816010468",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1094,
+    "product_id": 901,
+    "barcode": "6132002200011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1095,
+    "product_id": 902,
+    "barcode": "6135819000379",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1096,
+    "product_id": 903,
+    "barcode": "6131734000098",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1097,
+    "product_id": 904,
+    "barcode": "6131734000203",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1098,
+    "product_id": 905,
+    "barcode": "6130649000186",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1099,
+    "product_id": 906,
+    "barcode": "6130649000223",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1100,
+    "product_id": 907,
+    "barcode": "6130649000735",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1101,
+    "product_id": 908,
+    "barcode": "6131734000012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1102,
+    "product_id": 909,
+    "barcode": "6131734000036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1103,
+    "product_id": 910,
+    "barcode": "6131734000111",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1104,
+    "product_id": 911,
+    "barcode": "6132095400145",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1105,
+    "product_id": 912,
+    "barcode": "6132355900095",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1106,
+    "product_id": 913,
+    "barcode": "213673440244106",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1107,
+    "product_id": 914,
+    "barcode": "6130560014040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1108,
+    "product_id": 915,
+    "barcode": "6130433000958",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1109,
+    "product_id": 916,
+    "barcode": "6130760006029",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1110,
+    "product_id": 917,
+    "barcode": "6130560014033",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1111,
+    "product_id": 918,
+    "barcode": "6130433001184",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1112,
+    "product_id": 919,
+    "barcode": "6132004000015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1113,
+    "product_id": 920,
+    "barcode": "6131575000011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1114,
+    "product_id": 921,
+    "barcode": "6132242600145",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1115,
+    "product_id": 922,
+    "barcode": "6131575000028",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1116,
+    "product_id": 923,
+    "barcode": "745178757034",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1117,
+    "product_id": 924,
+    "barcode": "745178757287",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1118,
+    "product_id": 925,
+    "barcode": "745178757058",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1119,
+    "product_id": 926,
+    "barcode": "745178757003",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1120,
+    "product_id": 927,
+    "barcode": "6133566000062",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1121,
+    "product_id": 928,
+    "barcode": "6133566000079",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1122,
+    "product_id": 929,
+    "barcode": "6132004000022",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1123,
+    "product_id": 930,
+    "barcode": "6130807000157",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1124,
+    "product_id": 931,
+    "barcode": "6130807000140",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1125,
+    "product_id": 932,
+    "barcode": "6130234003790",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1126,
+    "product_id": 933,
+    "barcode": "6130234000607",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1127,
+    "product_id": 934,
+    "barcode": "6130413005072",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1128,
+    "product_id": 935,
+    "barcode": "6134261001613",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1129,
+    "product_id": 936,
+    "barcode": "6134261001590",
+    "cost_flag": 1
+  },
+  {
+    "entry_number": 1130,
+    "product_id": 937,
+    "barcode": "6130433001948",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1131,
+    "product_id": 938,
+    "barcode": "6132404000080",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1132,
+    "product_id": 939,
+    "barcode": "6130234000645",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1133,
+    "product_id": 940,
+    "barcode": "6132505350251",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1134,
+    "product_id": 941,
+    "barcode": "6131697000272",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1135,
+    "product_id": 942,
+    "barcode": "6130234004667",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1136,
+    "product_id": 943,
+    "barcode": "745178757195",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1137,
+    "product_id": 944,
+    "barcode": "745178757171",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1138,
+    "product_id": 945,
+    "barcode": "745178757188",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1139,
+    "product_id": 946,
+    "barcode": "745178757201",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1140,
+    "product_id": 947,
+    "barcode": "6132398000011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1141,
+    "product_id": 948,
+    "barcode": "6132507374026",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1142,
+    "product_id": 949,
+    "barcode": "6134200000233",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1143,
+    "product_id": 950,
+    "barcode": "6134200000257",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1144,
+    "product_id": 951,
+    "barcode": "6130433001993",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1145,
+    "product_id": 952,
+    "barcode": "6131320000204",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1146,
+    "product_id": 953,
+    "barcode": "6130879002981",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1147,
+    "product_id": 954,
+    "barcode": "6130234000676",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1148,
+    "product_id": 955,
+    "barcode": "6130093067322",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1149,
+    "product_id": 956,
+    "barcode": "6134091916019",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1150,
+    "product_id": 957,
+    "barcode": "6130760000430",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1151,
+    "product_id": 957,
+    "barcode": "6130760006074",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1152,
+    "product_id": 958,
+    "barcode": "6130646006662",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1153,
+    "product_id": 959,
+    "barcode": "6130093067865",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1154,
+    "product_id": 960,
+    "barcode": "6134091914435",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1155,
+    "product_id": 961,
+    "barcode": "6132502914081",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1156,
+    "product_id": 962,
+    "barcode": "6130093069265",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1157,
+    "product_id": 963,
+    "barcode": "6130093068787",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1158,
+    "product_id": 964,
+    "barcode": "6130646005306",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1159,
+    "product_id": 965,
+    "barcode": "6132502919185",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1160,
+    "product_id": 966,
+    "barcode": "6130560002092",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1161,
+    "product_id": 966,
+    "barcode": "6130560002085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1162,
+    "product_id": 967,
+    "barcode": "6132501549512",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1163,
+    "product_id": 968,
+    "barcode": "6130093065946",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1164,
+    "product_id": 969,
+    "barcode": "6130093056807",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1165,
+    "product_id": 970,
+    "barcode": "6130760001604",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1166,
+    "product_id": 970,
+    "barcode": "6130760001598",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1167,
+    "product_id": 970,
+    "barcode": "6130760001611",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1168,
+    "product_id": 970,
+    "barcode": "6130760001628",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1169,
+    "product_id": 971,
+    "barcode": "6130093067353",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1170,
+    "product_id": 971,
+    "barcode": "6130093069173",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1171,
+    "product_id": 971,
+    "barcode": "6130093068138",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1172,
+    "product_id": 972,
+    "barcode": "6130834001677",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1173,
+    "product_id": 972,
+    "barcode": "6130834002278",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1174,
+    "product_id": 973,
+    "barcode": "6130695113892",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1175,
+    "product_id": 973,
+    "barcode": "6130695113885",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1176,
+    "product_id": 974,
+    "barcode": "6130834002148",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1177,
+    "product_id": 975,
+    "barcode": "6130002005759",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1178,
+    "product_id": 975,
+    "barcode": "6130002003632",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1179,
+    "product_id": 976,
+    "barcode": "6134091914336",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1180,
+    "product_id": 977,
+    "barcode": "6134091914596",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1181,
+    "product_id": 974,
+    "barcode": "6130834001400",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1182,
+    "product_id": 978,
+    "barcode": "6130760000805",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1183,
+    "product_id": 978,
+    "barcode": "6130760000829",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1184,
+    "product_id": 978,
+    "barcode": "6130760001130",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1185,
+    "product_id": 978,
+    "barcode": "6130760001383",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1186,
+    "product_id": 979,
+    "barcode": "6133051000089",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1187,
+    "product_id": 980,
+    "barcode": "6130646006136",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1188,
+    "product_id": 981,
+    "barcode": "6130760000102",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1189,
+    "product_id": 982,
+    "barcode": "6130760002809",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1190,
+    "product_id": 983,
+    "barcode": "6130760002939",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1191,
+    "product_id": 983,
+    "barcode": "6130760002922",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1192,
+    "product_id": 984,
+    "barcode": "6130760002236",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1193,
+    "product_id": 984,
+    "barcode": "6130760003523",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1194,
+    "product_id": 984,
+    "barcode": "6130760001505",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1195,
+    "product_id": 983,
+    "barcode": "6130760002915",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1196,
+    "product_id": 985,
+    "barcode": "6130760004070",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1197,
+    "product_id": 986,
+    "barcode": "6130551002988",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1198,
+    "product_id": 987,
+    "barcode": "6130760002533",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1199,
+    "product_id": 987,
+    "barcode": "6130760001703",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1200,
+    "product_id": 987,
+    "barcode": "6130760001680",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1201,
+    "product_id": 987,
+    "barcode": "6130760001635",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1202,
+    "product_id": 987,
+    "barcode": "6130760001642",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1203,
+    "product_id": 988,
+    "barcode": "6130760006715",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1204,
+    "product_id": 989,
+    "barcode": "6130760000256",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1205,
+    "product_id": 990,
+    "barcode": "6130760000515",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1206,
+    "product_id": 991,
+    "barcode": "6130760000171",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1207,
+    "product_id": 992,
+    "barcode": "6130646002930",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1208,
+    "product_id": 992,
+    "barcode": "6130646002954",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1209,
+    "product_id": 993,
+    "barcode": "6130646006709",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1210,
+    "product_id": 994,
+    "barcode": "6130760003875",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1211,
+    "product_id": 994,
+    "barcode": "6130760003776",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1212,
+    "product_id": 995,
+    "barcode": "6130646005870",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1213,
+    "product_id": 995,
+    "barcode": "6130646005887",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1214,
+    "product_id": 996,
+    "barcode": "6130760003349",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1215,
+    "product_id": 997,
+    "barcode": "6130646007119",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1216,
+    "product_id": 998,
+    "barcode": "6130760003646",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1217,
+    "product_id": 998,
+    "barcode": "6130760002427",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1218,
+    "product_id": 998,
+    "barcode": "6130760002410",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1219,
+    "product_id": 999,
+    "barcode": "6132344700057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1220,
+    "product_id": 999,
+    "barcode": "6134427001495",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1221,
+    "product_id": 962,
+    "barcode": "6130093066172",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1222,
+    "product_id": 1000,
+    "barcode": "6130002005865",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1223,
+    "product_id": 1001,
+    "barcode": "6130834001011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1224,
+    "product_id": 1002,
+    "barcode": "6130433001771",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1225,
+    "product_id": 1003,
+    "barcode": "6130759001776",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1226,
+    "product_id": 1004,
+    "barcode": "6130760004353",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1227,
+    "product_id": 1004,
+    "barcode": "6130760006067",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1228,
+    "product_id": 1004,
+    "barcode": "6130760001864",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1229,
+    "product_id": 1005,
+    "barcode": "6130760006784",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1230,
+    "product_id": 1005,
+    "barcode": "6130760006791",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1231,
+    "product_id": 1005,
+    "barcode": "6130760006807",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1232,
+    "product_id": 1005,
+    "barcode": "6130760004643",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1233,
+    "product_id": 1006,
+    "barcode": "6130760003196",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1234,
+    "product_id": 1007,
+    "barcode": "6130834000960",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1235,
+    "product_id": 1008,
+    "barcode": "6130760006746",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1236,
+    "product_id": 1009,
+    "barcode": "6130834001035",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1237,
+    "product_id": 1010,
+    "barcode": "6130093010335",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1238,
+    "product_id": 1010,
+    "barcode": "6130093068190",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1239,
+    "product_id": 1011,
+    "barcode": "6130234001161",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1240,
+    "product_id": 1011,
+    "barcode": "6130758000015",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1241,
+    "product_id": 1011,
+    "barcode": "6133275000025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1242,
+    "product_id": 1011,
+    "barcode": "6133561000050",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1243,
+    "product_id": 1011,
+    "barcode": "6130794000109",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1244,
+    "product_id": 1012,
+    "barcode": "6130758000077",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1245,
+    "product_id": 1013,
+    "barcode": "6132007100729",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1246,
+    "product_id": 1014,
+    "barcode": "6132502914463",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1247,
+    "product_id": 1015,
+    "barcode": "6130003016143",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1248,
+    "product_id": 1015,
+    "barcode": "6130003016150",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1249,
+    "product_id": 1015,
+    "barcode": "6130003016136",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1250,
+    "product_id": 1015,
+    "barcode": "6130003016402",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 4,
+    "product_id": 1016,
+    "barcode": "6130695113939",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 2,
+    "product_id": 1016,
+    "barcode": "6130695113922",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1251,
+    "product_id": 1016,
+    "barcode": "6130695113946",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1252,
+    "product_id": 1017,
+    "barcode": "6130003015764",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1253,
+    "product_id": 1017,
+    "barcode": "6130003015801",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1254,
+    "product_id": 1018,
+    "barcode": "6130003015429",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1255,
+    "product_id": 1018,
+    "barcode": "6130003014385",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1256,
+    "product_id": 1018,
+    "barcode": "6130003016419",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1257,
+    "product_id": 1019,
+    "barcode": "6130093067261",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1258,
+    "product_id": 1019,
+    "barcode": "6130093063720",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1259,
+    "product_id": 1019,
+    "barcode": "6130093067629",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1260,
+    "product_id": 1019,
+    "barcode": "6130093067254",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1261,
+    "product_id": 1020,
+    "barcode": "6130003000258",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1262,
+    "product_id": 1021,
+    "barcode": "6130003015146",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1263,
+    "product_id": 1022,
+    "barcode": "6134091916934",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1264,
+    "product_id": 1023,
+    "barcode": "6130003016044",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1265,
+    "product_id": 1024,
+    "barcode": "6130003015306",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1266,
+    "product_id": 1025,
+    "barcode": "6130003014620",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1267,
+    "product_id": 1026,
+    "barcode": "6130003015221",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1268,
+    "product_id": 1026,
+    "barcode": "6130003014347",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1269,
+    "product_id": 1027,
+    "barcode": "6132007700608",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1270,
+    "product_id": 1028,
+    "barcode": "6130003000012",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1271,
+    "product_id": 1029,
+    "barcode": "6130003015061",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1272,
+    "product_id": 1030,
+    "barcode": "6130003014927",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1273,
+    "product_id": 1030,
+    "barcode": "6130003014941",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1274,
+    "product_id": 1031,
+    "barcode": "6130234004247",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1275,
+    "product_id": 1032,
+    "barcode": "6134091000046",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1276,
+    "product_id": 1033,
+    "barcode": "6131189000308",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1277,
+    "product_id": 1034,
+    "barcode": "6131842000676",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1278,
+    "product_id": 1035,
+    "barcode": "6131842000669",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1279,
+    "product_id": 1036,
+    "barcode": "6130743018346",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1280,
+    "product_id": 1037,
+    "barcode": "6130003014682",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1281,
+    "product_id": 1038,
+    "barcode": "6133166000011",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1282,
+    "product_id": 1039,
+    "barcode": "6130695111362",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1283,
+    "product_id": 1040,
+    "barcode": "6130003016358",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1284,
+    "product_id": 1041,
+    "barcode": "6132007700684",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1285,
+    "product_id": 1042,
+    "barcode": "6130003016433",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1286,
+    "product_id": 1043,
+    "barcode": "6130743016776",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1287,
+    "product_id": 1044,
+    "barcode": "6130743012245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1288,
+    "product_id": 1045,
+    "barcode": "6130743002246",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1289,
+    "product_id": 1046,
+    "barcode": "6130003010004",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1290,
+    "product_id": 1047,
+    "barcode": "6130743004240",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1291,
+    "product_id": 1048,
+    "barcode": "6130743005247",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1292,
+    "product_id": 1049,
+    "barcode": "6130743003243",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1293,
+    "product_id": 1050,
+    "barcode": "6130065050949",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1294,
+    "product_id": 1050,
+    "barcode": "6130065050352",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1295,
+    "product_id": 357,
+    "barcode": "6135418001852",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1296,
+    "product_id": 357,
+    "barcode": "6135418001685",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1297,
+    "product_id": 357,
+    "barcode": "6135418001753",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1298,
+    "product_id": 357,
+    "barcode": "6135418001647",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1299,
+    "product_id": 357,
+    "barcode": "6135418001807",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1300,
+    "product_id": 1051,
+    "barcode": "6132007100118",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1301,
+    "product_id": 1052,
+    "barcode": "6130695113571",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1302,
+    "product_id": 1053,
+    "barcode": "6130720000319",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1303,
+    "product_id": 1054,
+    "barcode": "6132007100644",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1304,
+    "product_id": 1055,
+    "barcode": "6130732003377",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1305,
+    "product_id": 1055,
+    "barcode": "6130732003322",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1306,
+    "product_id": 1055,
+    "barcode": "6130732003353",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1307,
+    "product_id": 1056,
+    "barcode": "6134091916354",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1308,
+    "product_id": 1056,
+    "barcode": "6134091002255",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1309,
+    "product_id": 1014,
+    "barcode": "6132502912315",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1310,
+    "product_id": 1014,
+    "barcode": "6132502912308",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1311,
+    "product_id": 1057,
+    "barcode": "6132547570044",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1312,
+    "product_id": 1057,
+    "barcode": "6132007100651",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1313,
+    "product_id": 1058,
+    "barcode": "6130743018308",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1314,
+    "product_id": 1051,
+    "barcode": "6132007100347",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1315,
+    "product_id": 1059,
+    "barcode": "6130695113519",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1316,
+    "product_id": 1060,
+    "barcode": "6130065051809",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1317,
+    "product_id": 1060,
+    "barcode": "6130065051076",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1318,
+    "product_id": 1060,
+    "barcode": "6130065050895",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1319,
+    "product_id": 1060,
+    "barcode": "6130065050871",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1320,
+    "product_id": 1060,
+    "barcode": "6130065050079",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1321,
+    "product_id": 1060,
+    "barcode": "6130065050130",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1322,
+    "product_id": 1060,
+    "barcode": "6130065050703",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1323,
+    "product_id": 1050,
+    "barcode": "6130065050345",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1324,
+    "product_id": 1061,
+    "barcode": "6130743005261",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1325,
+    "product_id": 1061,
+    "barcode": "6130743003267",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1326,
+    "product_id": 1061,
+    "barcode": "6130743004264",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1327,
+    "product_id": 1053,
+    "barcode": "6130720000371",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1328,
+    "product_id": 1053,
+    "barcode": "6130720000494",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1329,
+    "product_id": 1062,
+    "barcode": "6135418001722",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1330,
+    "product_id": 1063,
+    "barcode": "6135418001494",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1331,
+    "product_id": 1064,
+    "barcode": "6780201376626",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1332,
+    "product_id": 1065,
+    "barcode": "6132508030266",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1333,
+    "product_id": 1066,
+    "barcode": "6780201389626",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1334,
+    "product_id": 1067,
+    "barcode": "6130234001024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1335,
+    "product_id": 1068,
+    "barcode": "6130234002212",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1336,
+    "product_id": 1069,
+    "barcode": "6133136000560",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1337,
+    "product_id": 1070,
+    "barcode": "6130234001031",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1338,
+    "product_id": 1071,
+    "barcode": "6130756000628",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1339,
+    "product_id": 1072,
+    "barcode": "6135770000036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1340,
+    "product_id": 1073,
+    "barcode": "6135770000081",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1341,
+    "product_id": 1074,
+    "barcode": "745178650007",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1342,
+    "product_id": 1074,
+    "barcode": "6132500255438",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1343,
+    "product_id": 1075,
+    "barcode": "6134054000069",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1344,
+    "product_id": 1076,
+    "barcode": "brosse",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1345,
+    "product_id": 1077,
+    "barcode": "6132165700175",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1346,
+    "product_id": 1078,
+    "barcode": "6132389000228",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1347,
+    "product_id": 1079,
+    "barcode": "6134285558070",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1348,
+    "product_id": 1080,
+    "barcode": "6132291900043",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1349,
+    "product_id": 1081,
+    "barcode": "6135703000607",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1350,
+    "product_id": 1082,
+    "barcode": "6132505330307",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1351,
+    "product_id": 1083,
+    "barcode": "6135703001000",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1352,
+    "product_id": 1084,
+    "barcode": "6132502720224",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1353,
+    "product_id": 1085,
+    "barcode": "6132502670079",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1354,
+    "product_id": 1086,
+    "barcode": "6937894517779",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1355,
+    "product_id": 1087,
+    "barcode": "6132389000372",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1356,
+    "product_id": 1087,
+    "barcode": "6132350400040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1357,
+    "product_id": 1085,
+    "barcode": "6132502670086",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1358,
+    "product_id": 1088,
+    "barcode": "6132551300057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1359,
+    "product_id": 1089,
+    "barcode": "6132389000518",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1360,
+    "product_id": 1090,
+    "barcode": "6132504820021",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1361,
+    "product_id": 1091,
+    "barcode": "6130234000614",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1362,
+    "product_id": 1092,
+    "barcode": "6132500710418",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1363,
+    "product_id": 1093,
+    "barcode": "6132500710098",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1364,
+    "product_id": 1094,
+    "barcode": "6132500710272",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1365,
+    "product_id": 1095,
+    "barcode": "6130234007583",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1366,
+    "product_id": 1096,
+    "barcode": "6132075100317",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1367,
+    "product_id": 1097,
+    "barcode": "6132138100018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1368,
+    "product_id": 1097,
+    "barcode": "6132138100056",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1369,
+    "product_id": 1097,
+    "barcode": "6132138100025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1370,
+    "product_id": 1098,
+    "barcode": "6132502910571",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1371,
+    "product_id": 1098,
+    "barcode": "6134091916156",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1372,
+    "product_id": 1099,
+    "barcode": "6130093057002",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1373,
+    "product_id": 1100,
+    "barcode": "6132457700166",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1374,
+    "product_id": 459,
+    "barcode": "6133630000325",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1375,
+    "product_id": 1101,
+    "barcode": "6134500000025",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1376,
+    "product_id": 1102,
+    "barcode": "6134318002259",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1377,
+    "product_id": 1103,
+    "barcode": "6132502917839",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1378,
+    "product_id": 1104,
+    "barcode": "6130234004148",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1379,
+    "product_id": 1105,
+    "barcode": "6130234004070",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1380,
+    "product_id": 1105,
+    "barcode": "6130234004032",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1381,
+    "product_id": 1106,
+    "barcode": "6134091915203",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1382,
+    "product_id": 1107,
+    "barcode": "6130093057040",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1383,
+    "product_id": 1108,
+    "barcode": "6130002005278",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1384,
+    "product_id": 1109,
+    "barcode": "6134318002242",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1385,
+    "product_id": 1110,
+    "barcode": "6132504570179",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1386,
+    "product_id": 1111,
+    "barcode": "6132504571176",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1387,
+    "product_id": 1105,
+    "barcode": "6130234004100",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1388,
+    "product_id": 1112,
+    "barcode": "6134905000095",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1389,
+    "product_id": 1112,
+    "barcode": "6134905000019",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1390,
+    "product_id": 148,
+    "barcode": "6130093068428",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1391,
+    "product_id": 1113,
+    "barcode": "6130961003353",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1392,
+    "product_id": 1114,
+    "barcode": "6134091916682",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1393,
+    "product_id": 1106,
+    "barcode": "6134091916057",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1394,
+    "product_id": 1115,
+    "barcode": "6132508460100",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1395,
+    "product_id": 1110,
+    "barcode": "6132504570452",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1396,
+    "product_id": 1116,
+    "barcode": "6132457700142",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1397,
+    "product_id": 1117,
+    "barcode": "6130003015245",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1398,
+    "product_id": 1117,
+    "barcode": "6130003015924",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1399,
+    "product_id": 1118,
+    "barcode": "6132007700080",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1400,
+    "product_id": 1119,
+    "barcode": "6130519001091",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1402,
+    "product_id": 1121,
+    "barcode": "6130818000030",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1401,
+    "product_id": 1120,
+    "barcode": "6130818000023",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1403,
+    "product_id": 1122,
+    "barcode": "6130784000331",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1404,
+    "product_id": 1123,
+    "barcode": "6130774001317",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1405,
+    "product_id": 1124,
+    "barcode": "6130784000171",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1406,
+    "product_id": 1125,
+    "barcode": "6130413003535",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1407,
+    "product_id": 1126,
+    "barcode": "6132389300014",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1408,
+    "product_id": 1127,
+    "barcode": "6130534000031",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1409,
+    "product_id": 1128,
+    "barcode": "6130093010069",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1410,
+    "product_id": 1129,
+    "barcode": "6130758000022",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1411,
+    "product_id": 1130,
+    "barcode": "6133211000041",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1412,
+    "product_id": 1131,
+    "barcode": "6130517000362",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1413,
+    "product_id": 1132,
+    "barcode": "6136286000022",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1414,
+    "product_id": 1133,
+    "barcode": "6133275000018",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1415,
+    "product_id": 1134,
+    "barcode": "6130794000116",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1416,
+    "product_id": 1135,
+    "barcode": "6136291000024",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1417,
+    "product_id": 1136,
+    "barcode": "6130003002023",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1418,
+    "product_id": 1137,
+    "barcode": "6130576000044",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1419,
+    "product_id": 1138,
+    "barcode": "6130217010036",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1420,
+    "product_id": 1139,
+    "barcode": "6130534000222",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1421,
+    "product_id": 1140,
+    "barcode": "louz",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1422,
+    "product_id": 1141,
+    "barcode": "kawkaw",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1423,
+    "product_id": 1142,
+    "barcode": "kawkaw2",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1424,
+    "product_id": 1143,
+    "barcode": "djouz",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1425,
+    "product_id": 1144,
+    "barcode": "frik",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1426,
+    "product_id": 1145,
+    "barcode": "akri",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1427,
+    "product_id": 1146,
+    "barcode": "akri2",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1428,
+    "product_id": 1147,
+    "barcode": "kemoun",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1429,
+    "product_id": 1148,
+    "barcode": "zbib",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1431,
+    "product_id": 1150,
+    "barcode": "djeldjlen",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1430,
+    "product_id": 1149,
+    "barcode": "nwacoco",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1432,
+    "product_id": 1149,
+    "barcode": "nwakoko",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1433,
+    "product_id": 1151,
+    "barcode": "zitoun",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1434,
+    "product_id": 1152,
+    "barcode": "cornichon",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1435,
+    "product_id": 1153,
+    "barcode": "champinion",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1436,
+    "product_id": 1153,
+    "barcode": "champi",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1437,
+    "product_id": 1154,
+    "barcode": "kawkawfumi",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1438,
+    "product_id": 1154,
+    "barcode": "kawkawfm",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1439,
+    "product_id": 1155,
+    "barcode": "pistache",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1440,
+    "product_id": 1155,
+    "barcode": "6132376100085",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1441,
+    "product_id": 1156,
+    "barcode": "6132376100078",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1442,
+    "product_id": 1157,
+    "barcode": "6132370900919",
+    "cost_flag": 0
+  },
+  {
+    "entry_number": 1443,
+    "product_id": 1158,
+    "barcode": "6132376100092",
+    "cost_flag": 0
+  }
+]

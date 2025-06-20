@@ -22,6 +22,7 @@ class CreateProductBrandsTable extends AbstractMigration
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 modified_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             );
+            ALTER TABLE product_brands ENGINE = InnoDB;
         ");
     }
 }

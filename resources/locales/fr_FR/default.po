@@ -866,3 +866,215 @@ msgstr "En attente de paiement"
 
 msgid "Partially Shipped"
 msgstr "Partiellement expédié"
+
+msgid "Order_status"
+msgstr "Statut de la commande"
+
+msgid "Change Status"
+msgstr "Changer le statut"
+
+msgid "No Order Selected"
+msgstr "Aucune commande sélectionnée"
+
+msgid "Please select at least one order to change the status."
+msgstr "Veuillez sélectionner au moins une commande pour changer le statut."
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "No statuses available. Please check system settings."
+msgstr "Aucun statut disponible. Veuillez vérifier les paramètres du système."
+
+msgid "Change Order Status"
+msgstr "Changer le statut de la commande"
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Status Updated"
+msgstr "Statut mis à jour"
+
+msgid "The order status has been successfully updated."
+msgstr "Le statut de la commande a été mis à jour avec succès."
+
+msgid "An error occurred while updating the status."
+msgstr "Une erreur s'est produite lors de la mise à jour du statut."
+msgid "Add Order Address"
+msgstr "Ajouter une adresse de commande"
+
+msgid "Select a customer"
+msgstr "Sélectionnez un client"
+
+msgid "Select a supplier"
+msgstr "Sélectionnez un fournisseur"
+
+msgid "Select a country"
+msgstr "Sélectionnez un pays"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "Street"
+msgstr "Rue"
+
+msgid "Zipcode"
+msgstr "Código postal"
+
+msgid "State/Province"
+msgstr "État / Province"
+
+msgid "Select a state..."
+msgstr "Sélectionnez un état..."
+
+msgid "Enter manually..."
+msgstr "Entrer manuellement..."
+
+msgid "Enter state manually"
+msgstr "Entrez l'état manuellement"
+
+msgid "City"
+msgstr "Ville"
+
+msgid "Select a city..."
+msgstr "Sélectionnez une ville..."
+
+msgid "Enter city manually"
+msgstr "Entrez la ville manuellement"
+
+msgid "Set as default address"
+msgstr "Définir comme adresse par défaut"
+
+msgid "Submit"
+msgstr "Soumettre"
+
+msgid "Cancel"
+msgstr "Annuler"
+msgid "Choose Your Store Type"
+msgstr "Choisissez le type de magasin"
+
+msgid "In-App Store Management"
+msgstr "Gestion de magasin via l'application"
+
+msgid "Manage your business inside the app without an online storefront."
+msgstr "Gérez votre entreprise dans l'application sans boutique en ligne."
+
+msgid "E-Commerce Store"
+msgstr "Magasin en ligne"
+
+msgid "Sell your products online and manage your shop from anywhere."
+msgstr "Vendez vos produits en ligne et gérez votre boutique de n'importe où."
+
+msgid "In App Store"
+msgstr "Magasin intégré"
+
+msgid "E-commerce Store"
+msgstr "Magasin en ligne"
+
+// resources/locales/fr/default.po
+msgid "Login"
+msgstr "Connexion"
+
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Register"
+msgstr "S'inscrire"
+
+msgid "Register"
+msgstr "S'inscrire"
+
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Back to login"
+msgstr "Retour à la connexion"
+
+msgid "Create Your Store"
+msgstr "Créez votre boutique"
+
+msgid "Step 1: Store Information"
+msgstr "Étape 1 : Informations sur la boutique"
+
+msgid "Store Name"
+msgstr "Nom de la boutique"
+
+msgid "Enter the name of your store"
+msgstr "Entrez le nom de votre boutique"
+
+msgid "Store Description"
+msgstr "Description de la boutique"
+
+msgid "Provide a brief description of your store"
+msgstr "Fournissez une brève description de votre boutique"
+
+msgid "Store Slug (used in URLs)"
+msgstr "Slug de la boutique (utilisé dans les URL)"
+
+msgid "Enter a unique slug for your store"
+msgstr "Entrez un slug unique pour votre boutique"
+
+msgid "Step 2: Customize Your Store"
+msgstr "Étape 2 : Personnalisez votre boutique"
+
+msgid "Store Logo URL"
+msgstr "URL du logo de la boutique"
+
+msgid "Enter the logo URL or upload an image"
+msgstr "Entrez l'URL du logo ou téléchargez une image"
+
+msgid "Primary Theme Color"
+msgstr "Couleur principale du thème"
+
+msgid "Step 3: Final Settings"
+msgstr "Étape 3 : Paramètres finaux"
+
+msgid "Currency"
+msgstr "Devise"
+
+msgid "Enter the currency for your store"
+msgstr "Entrez la devise de votre boutique"
+
+msgid "Timezone"
+msgstr "Fuseau horaire"
+
+msgid "Select your store's timezone"
+msgstr "Sélectionnez le fuseau horaire de votre boutique"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "Please pick a store"
+msgstr "Veuillez choisir un magasin"
+
+msgid "Click to switch to this store"
+msgstr "Cliquez pour passer à ce magasin"
+
+msgid "Ready to Leave?"
+msgstr "Prêt à partir ?"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Select \"Logout\" below if you are ready to end your current session."
+msgstr "Sélectionnez « Déconnexion » ci-dessous si vous êtes prêt à terminer votre session."
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Logout"
+msgstr "Déconnexion"

@@ -24,6 +24,7 @@ class CreateUsersTable extends AbstractMigration
                 modified_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 FOREIGN KEY (role_id) REFERENCES user_roles(id)
             );
+            ALTER TABLE users ENGINE = InnoDB;
         ");
 
         $this->execute("
@@ -33,6 +34,7 @@ class CreateUsersTable extends AbstractMigration
                 created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 modified_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
             );
+            ALTER TABLE user_roles ENGINE = InnoDB;
         ");
     }
 }

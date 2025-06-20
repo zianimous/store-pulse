@@ -46,8 +46,14 @@ class ProductsTable extends Table
         $this->setTable('products');
         $this->setDisplayField('name');
         $this->setPrimaryKey('id');
+
+        $this->belongsTo('Stores', [
+            'foreignKey' => 'store_id',
+            'joinType' => 'INNER',
+        ]);
         
         $this->addBehavior('TrackUser');
+        $this->addBehavior('StoreAware');
         $this->addBehavior('Josegonzalez/Upload.Upload', [
             'picture' => [ 
                 'path' => 'img{DS}products{DS}', 

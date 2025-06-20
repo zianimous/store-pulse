@@ -19,13 +19,13 @@ $actionId = $this->request->getParam('pass.0');
                 </h6>
             </div>
         </div>
-        
+
     </div>
     <div class="card-body">
         <div class="table-responsive">
             <div class="row">
                 <div class="col">
-                    <a id="add-info" type="link" href="<?= $this->Url->build(['action' => 'add', ($actionId) ?? '' ]) ?>" class="btn btn-info btn-icon-split">
+                    <a id="add-info" type="link" href="<?= $this->Url->build(['action' => 'add', ($actionId) ?? '']) ?>" class="btn btn-info btn-icon-split">
                         <span class="icon text-white-50">
                             <i class="fas fa-plus"></i>
                         </span>
@@ -45,6 +45,22 @@ $actionId = $this->request->getParam('pass.0');
                                 <i class="fas fa-print"></i>
                             </span>
                             <span class="text"><?= __('Print Ticket') ?></span>
+                        </a>
+                        <a id="add-to-collection" type="link" class="btn btn-primary btn-icon-split" style="display: none;">
+                            <span class="icon text-white-50">
+                                <i class="fas fa-folder-plus"></i>
+                            </span>
+                            <span class="text"><?= __('Add To Collection') ?></span>
+                        </a>
+
+
+                    <?php } ?>
+                    <?php if ($entityName == "Order") { ?>
+                        <a id="change-status" type="link" class="btn btn-primary btn-icon-split" style="display: none;">
+                            <span class="icon text-white-50">
+                                <i class="fas fa-exchange-alt"></i>
+                            </span>
+                            <span class="text"><?= __('Change Status') ?></span>
                         </a>
 
                     <?php } ?>
@@ -114,12 +130,15 @@ $actionId = $this->request->getParam('pass.0');
                                 </div>
                                 <?php $count++; ?>
                                 <?php if ($count % 2 === 0) : ?>
-                                    </div><div class="row">
-                                <?php endif; ?>
-                            <?php endforeach; ?>
-                        <?php else : ?>
-                            <div class="d-flex justify-content-evenly"><p class="m-4"><?= __('No filters available.') ?></p></div>
-                        <?php endif; ?>
+                    </div>
+                    <div class="row">
+                    <?php endif; ?>
+                <?php endforeach; ?>
+            <?php else : ?>
+                <div class="d-flex justify-content-evenly">
+                    <p class="m-4"><?= __('No filters available.') ?></p>
+                </div>
+            <?php endif; ?>
                     </div>
                 </form>
             </div>
@@ -137,3 +156,87 @@ echo $this->element('data-table-script', [
     'enitityName' => strToLower($entityName),
 ]);
 ?>
+
+<script>
+    $(document).ready(function() {
+        let entityName = '<?= $entityName ?>';
+
+        $('#change-status').on('click', function() {
+            if (entityName !== 'order') return;
+
+            var selectedOrders = $('.select-checkbox:checked').map(function() {
+                var rowData = dataTable.row($(this).closest('tr')).data();
+                return rowData ? {
+                    id: rowData.id
+                } : null;
+            }).get();
+
+            if (selectedOrders.length === 0) {
+                Swal.fire({
+                    icon: 'info',
+                    title: 'No Order Selected',
+                    text: 'Please select at least one order to change the status.',
+                });
+                return;
+            }
+
+            // Ensure PHP array is converted to JSON correctly
+            var statuses = <?= json_encode($orderStatuses, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
+
+            if (!statuses || statuses.length === 0) {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Error',
+                    text: 'No statuses available. Please check system settings.',
+                });
+                return;
+            }
+
+            var statusOptions = statuses.map(status =>
+                `<option value="${status.id}">${status.name}</option>`
+            ).join('');
+
+            Swal.fire({
+                title: 'Change Order Status',
+                html: `<select id="order-status-select" class="swal2-input">${statusOptions}</select>`,
+                showCancelButton: true,
+                confirmButtonText: 'Apply',
+                cancelButtonText: 'Cancel',
+                preConfirm: () => {
+                    return document.getElementById('order-status-select')?.value;
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    var newStatusId = result.value;
+
+                    $.ajax({
+                        type: 'POST',
+                        url: '<?= $this->Url->build(['action' => 'changeStatus']) ?>',
+                        data: {
+                            selectedOrders: selectedOrders,
+                            statusId: newStatusId
+                        },
+                        headers: {
+                            'X-CSRF-Token': '<?= $this->request->getAttribute('csrfToken') ?>'
+                        },
+                        success: function() {
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Status Updated',
+                                text: 'The order status has been successfully updated.',
+                            }).then(() => location.reload());
+                        },
+                        error: function(xhr, textStatus, errorThrown) {
+                            console.error(errorThrown);
+                            Swal.fire({
+                                title: 'Error',
+                                text: 'An error occurred while updating the status.',
+                                icon: 'error',
+                            });
+                        }
+                    });
+                }
+            });
+        });
+    });
+</script>

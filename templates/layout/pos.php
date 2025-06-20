@@ -157,6 +157,15 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                         </li>
 
                         <div class="topbar-divider d-none d-sm-block"></div>
+                        <!-- Store Switcher Dropdown -->
+                        <li class="nav-item dropdown no-arrow mx-1">
+                            <a class="nav-link dropdown-toggle d-flex align-items-center " href="#" id="storeSwitcher" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <div class="border p-2 rounded">
+                                    <span class="d-none d-lg-inline text-gray-600 small mr-1"><?= h($currentStore->name ?? 'Select Store') ?></span>
+                                    <i class="fas fa-store fa-fw me-1"></i>
+                                </div>
+                            </a>
+                        </li>
 
                         <!-- Nav Item - User Information -->
                         <li class="nav-item dropdown no-arrow">
@@ -179,6 +188,10 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
                                     <?= __('Activity Log') ?>
                                 </a>
                                 <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="<?= $this->Url->build(['controller' => 'Stores', 'action' => 'choseStore']) ?>" data-toggle="modal" data-target="#storeSwitchModal">
+                                    <i class="fas fa-exchange-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    <?= __('Switch Store') ?>
+                                </a>
                                 <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
                                     <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
                                     <?= __('Logout') ?>
@@ -202,6 +215,9 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <!-- End of Main Content -->
 
             <!-- Footer -->
+            <div class="text-success">
+                <hr>
+            </div>
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
@@ -227,15 +243,40 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
         <div class="modal-dialog" role="document">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
-                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                    <h5 class="modal-title" id="exampleModalLabel"><?= __('Ready to Leave?') ?></h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="<?= __('Close') ?>">
                         <span aria-hidden="true">×</span>
                     </button>
                 </div>
-                <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                <div class="modal-body">
+                    <?= __('Select "Logout" below if you are ready to end your current session.') ?>
+                </div>
                 <div class="modal-footer">
-                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
-                    <a class="btn btn-primary" href="login.html">Logout</a>
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal"><?= __('Cancel') ?></button>
+                    <a class="btn btn-primary" href="<?= $this->Url->build(['controller' => 'Users', 'action' => 'logout']) ?>"><?= __('Logout') ?></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="storeSwitchModal" tabindex="-1" role="dialog" aria-labelledby="storeSwitchModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl" role="document">
+            <div class="modal-content transparent-modal-content">
+                <button type="button" class="close position-absolute text-white" style="top: 10px; right: 20px; z-index: 10;" data-dismiss="modal" aria-label="<?= __('Close') ?>">
+                    <span aria-hidden="true" style="font-size: 2rem;">&times;</span>
+                </button>
+
+                <div class="modal-body d-flex justify-content-center align-items-center flex-wrap p-4">
+                    <?php foreach ($userStores as $store): ?>
+                        <div class="store-card m-3" onclick="window.location.href='<?= $this->Url->build(['controller' => 'Stores', 'action' => 'switchStore', $store->id]) ?>'">
+                            <div class="card-body text-center">
+                                <h5 class="card-title text-darker"><?= h($store->name) ?></h5>
+                                <h5 class="card-title text-dark"><?= h($store->description) ?></h5>
+                                <p class="card-text text-dark"><?= __('Click to switch to this store') ?></p>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
                 </div>
             </div>
         </div>

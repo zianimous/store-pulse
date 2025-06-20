@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 namespace App\Model\Table;
 
+use Cake\Database\Schema\TableSchemaInterface;
 use Cake\ORM\Query\SelectQuery;
 use Cake\ORM\RulesChecker;
 use Cake\ORM\Table;
@@ -45,9 +46,22 @@ class UsersTable extends Table
         
         $this->addBehavior('TrackUser');
 
+        $this->addBehavior('Uuid', [
+            'fields' => ['id'] // or only 'id' if needed
+        ]);
+
         $this->belongsTo('UserRoles', [
             'foreignKey' => 'role_id',
         ]);
+    }
+
+    /**
+     * Force id to be CHAR(36) instead of integer
+     */
+    protected function _initializeSchema(TableSchemaInterface $schema): TableSchemaInterface
+    {
+        $schema->setColumnType('id', 'uuid');
+        return $schema;
     }
 
     /**
@@ -58,6 +72,10 @@ class UsersTable extends Table
      */
     public function validationDefault(Validator $validator): Validator
     {
+        $validator
+            ->uuid('id')
+            ->allowEmptyString('id', null, 'create');
+
         $validator
             ->scalar('username')
             ->maxLength('username', 50)

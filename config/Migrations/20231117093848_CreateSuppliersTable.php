@@ -25,6 +25,7 @@ class CreateSuppliersTable extends AbstractMigration
                 modified_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
                 FOREIGN KEY (contact_id) REFERENCES contacts(id)
             );
+            ALTER TABLE suppliers ENGINE = InnoDB;
         ");
     }
 }

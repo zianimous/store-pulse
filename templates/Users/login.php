@@ -6,25 +6,24 @@
             <div class="col-md-6">
                 <div class="card mt-5">
                     <div class="card-body">
-                        <h3 class="card-title mb-4">Login</h3>
+                        <h3 class="card-title mb-4"><?=__('Login')?></h3>
                         <?= $this->Form->create(null, ['class' => 'needs-validation', 'novalidate' => true]) ?>
                         <fieldset>
                             <div class="mb-3">
                                 <?= $this->Form->control('username', [
                                     'class' => 'form-control',
-                                    'required' => true,
-                                    'placeholder' => 'Username'
+                                    'required' => true
                                 ]) ?>
                             </div>
                             <div class="mb-3">
                                 <?= $this->Form->control('password', [
                                     'class' => 'form-control',
-                                    'required' => true,
-                                    'placeholder' => 'Password'
+                                    'required' => true
                                 ]) ?>
                             </div>
                         </fieldset>
                         <?= $this->Form->button(__('Login'), ['class' => 'btn btn-primary']); ?>
+                        <?= $this->Html->link(__('Register'), ['action' => 'register'], ['class' => 'btn btn-secondary ms-2']) ?>
                         <?= $this->Form->end() ?>
                     </div>
                 </div>

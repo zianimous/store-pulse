@@ -126,24 +126,39 @@ class UsersController extends AppController
     {
         $this->viewBuilder()->setLayout('login');
         $this->request->allowMethod(['get', 'post']);
-        // dd($this->request->getData());
+        
         $result = $this->Authentication->getResult();
-        // dd($result);
-        // regardless of POST or GET, redirect if user is logged in
+    
         if ($result && $result->isValid()) {
-            // redirect to /articles after login success
-            $redirect = $this->request->getQuery('redirect', [
-                'controller' => 'Dashboard',
-                'action' => 'index',
-            ]);
-
-            return $this->redirect($redirect);
+            $user = $this->Authentication->getIdentity();
+            $redirect = ['controller' => 'Dashboard', 'action' => 'index']; // Default
+    
+            if ($user->get('role_id') === 2) {
+                $stores = $this->fetchTable('Stores')->find()->where(['user_id' => $user->get('id')])->toArray();
+                if (!$stores) {
+                    $redirect = ['controller' => 'Stores', 'action' => 'createFirst'];
+                } elseif (count($stores) == 1) {
+                    $this->request->getSession()->write('store_id', $stores[0]->id);
+                    $redirect = $this->request->getQuery('redirect', [
+                        'controller' => 'Dashboard',
+                        'action' => 'index',
+                    ]);
+                } else {
+                    $redirect = $this->request->getQuery('redirect', [
+                        'controller' => 'Stores',
+                        'action' => 'ChoseStore',
+                    ]);
+                }
+            }
+    
+            return $this->redirect($redirect); // ✅ Here $redirect is a URL (array or string), not a Response
         }
-        // display error if user submitted and authentication failed
+    
         if ($this->request->is('post') && !$result->isValid()) {
             $this->Flash->error(__('Invalid username or password'));
         }
     }
+    
 
     public function logout()
     {
@@ -154,4 +169,25 @@ class UsersController extends AppController
             return $this->redirect(['controller' => 'Users', 'action' => 'login']);
         }
     }
+
+    public function register()
+    {
+        $this->viewBuilder()->setLayout('login');
+        $user = $this->Users->newEmptyEntity();
+        $roles = $this->Users->UserRoles->find('list');
+
+        if ($this->request->is('post')) {
+            $user = $this->Users->patchEntity($user, $this->request->getData());
+            $user->role_id = 2;
+            if ($this->Users->save($user)) {
+                $this->Flash->success('You have been registered!');
+                return $this->redirect(['action' => 'login']);
+            }
+
+            $this->Flash->error('Unable to register user.');
+        }
+
+        $this->set(compact('user', 'roles'));
+    }
+
 }

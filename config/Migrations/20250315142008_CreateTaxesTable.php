@@ -15,11 +15,11 @@ class CreateTaxesTable extends AbstractMigration
             'scale' => 2,
             'null' => false
         ]);
-        $table->addColumn('created', 'timestamp', [
+        $table->addColumn('created_at', 'timestamp', [
             'default' => 'CURRENT_TIMESTAMP',
             'null' => false
         ]);
-        $table->addColumn('modified', 'timestamp', [
+        $table->addColumn('modified_at', 'timestamp', [
             'default' => 'CURRENT_TIMESTAMP',
             'update' => 'CURRENT_TIMESTAMP',
             'null' => false

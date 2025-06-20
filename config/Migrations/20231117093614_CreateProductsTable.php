@@ -32,6 +32,7 @@ class CreateProductsTable extends AbstractMigration
                 FOREIGN KEY (category_id) REFERENCES product_categories(id),
                 FOREIGN KEY (brand_id) REFERENCES product_brands(id)
             );
+            ALTER TABLE products ENGINE = InnoDB;
         ");
     }
 }

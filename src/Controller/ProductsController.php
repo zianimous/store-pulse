@@ -4,6 +4,7 @@ declare(strict_types=1);
 namespace App\Controller;
 
 use Cake\Http\Exception\NotFoundException;
+use Cake\ORM\TableRegistry;
 use Mpdf\Mpdf;
 
 /**
@@ -348,6 +349,61 @@ class ProductsController extends AppController
         $this->response = $this->response->withType('application/json')
             ->withStringBody(json_encode(['response' => $response])); // Return data as JSON
         return $this->response;
+    }
+
+    
+    public function importJson()
+    {
+        $this->autoRender = false;
+        $productsFile = WWW_ROOT . 'json/products.json';
+            if (!file_exists($productsFile)) {
+                throw new NotFoundException(__('products file not found.'));
+            }
+        $productsData = json_decode(file_get_contents($productsFile), true);
+        
+        if (empty($productsData)) {
+            return $this->response->withStatus(400)->withStringBody('No products data provided');
+        }
+
+        $productsTable = TableRegistry::getTableLocator()->get('Products');
+        $results = [
+            'success' => 0,
+            'errors' => 0,
+            'error_details' => []
+        ];
+
+        foreach ($productsData as $productData) {
+            $product = $productsTable->newEmptyEntity();
+            // Map your JSON fields to entity fields
+            $product = $productsTable->patchEntity($product, [
+                'name' => $productData['name'] ?? '',
+                'ean_13' => $productData['Reference'] ?? null,
+                'price' => $productData['price'] ?? 0,
+                'pmp' => $productData['pmp'] ?? null,
+                'quantity' => $productData['quantity'] ?? 0,
+                'category_id' => $productData['category_id'] ?? null,
+                'store_id' => $productData['store_id'] ?? null,
+                'product_id_before_import' => $productData['id'] ?? null,
+                // Add other field mappings as needed
+            ]);
+
+            if ($productsTable->save($product)) {
+                $results['success']++;
+            } else {
+                $results['errors']++;
+                $results['error_details'][] = [
+                    'product_id' => $productData['IDProduit'] ?? null,
+                    'errors' => $product->getErrors()
+                ];
+            }
+        }
+        dd($results);
+
+        $this->set([
+            'success' => true,
+            'results' => $results,
+            '_serialize' => ['success', 'results']
+        ]);
     }
     
     

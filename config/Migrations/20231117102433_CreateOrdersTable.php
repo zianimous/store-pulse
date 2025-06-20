@@ -30,6 +30,7 @@ class CreateOrdersTable extends AbstractMigration
                 FOREIGN KEY (customer_id) REFERENCES customers(id),
                 FOREIGN KEY (supplier_id) REFERENCES suppliers(id)
             );
+            ALTER TABLE orders ENGINE = InnoDB;
         ");
     }
 }

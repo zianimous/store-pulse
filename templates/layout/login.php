@@ -15,6 +15,8 @@
  * @var \App\View\AppView $this
  */
 
+use Cake\Routing\Router;
+
 $cakeDescription = 'CakePHP: the rapid development php framework';
 ?>
 <!DOCTYPE html>
@@ -50,12 +52,44 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 </head>
 
 <body id="page-top">
+    <nav class="navbar navbar-expand navbar-light topbar mb-4 static-top pr-4">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item dropdown">
+                <a title="<?= __('Language') ?>" class="nav-link" data-toggle="dropdown" href="#" aria-expanded="false">
+                    <i class="far fa-flag"></i>
+                </a>
+                <div class="dropdown-menu dropdown-menu-right p-0" style="left: inherit; right: 0px;">
+                    <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('fr_FR');">
+                        <?= 'Français' ?>
+                    </a>
+                    <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('en_EN');">
+                        <?= 'English' ?>
+                    </a>
+                    <a href="#" class="dropdown-item" onclick="swicthLanguageAjax('ar_AR');">
+                        <?= 'عربي' ?>
+                    </a>
+                </div>
+            </li>
+        </ul>
+    </nav>
     <div class="login-page">
         <div class="container-fluid">
             <?= $this->Flash->render() ?>
             <?= $this->fetch('content') ?>
         </div>
     </div>
+
+    <div class="text-success">
+                <hr>
+            </div>
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>Copyright &copy; Your Website 2021</span>
+                    </div>
+                </div>
+            </footer>
+            <!-- End of Footer -->
 
     <!-- Bootstrap core JavaScript-->
 
@@ -75,6 +109,25 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <?= $this->element('select-2-script'); ?>
+    <script>
+        function swicthLanguageAjax(chosenLanguage) {
+            let url = '<?= Router::url(['controller' => 'App', 'action' => 'switchLanguageAjax']) ?>/' + chosenLanguage;
+            jQuery.ajax({
+                type: 'GET',
+                url: url,
+                headers: {
+                    'X-CSRF-Token': '<?= h($this->getRequest()->getParam('_csrfToken')); ?>'
+                },
+                async: !1,
+                dataType: 'json',
+                success: function(data) {
+                    if (data['success']) {
+                        location.reload();
+                    }
+                }
+            });
+        }
+    </script>
 </body>
 
 </html>

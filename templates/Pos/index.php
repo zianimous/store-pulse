@@ -66,7 +66,11 @@
                         <tbody class="products-selected">
                             <!-- Selected products will be displayed here dynamically -->
                         </tbody>
+                        
                     </table>
+                        <div class="row pl-2 mt-1">
+                            <button id="another-product" class="btn btn-info">+ <?=__('Another') ?></button>
+                        </div>
                 </div>
             </div>
         </div>
@@ -160,36 +164,97 @@
         let discountCalculationMethod = parseInt(<?= $settings['discount_calculation_method']?>);
         let totalWithDiscount = 0;
         
-        
         $('#customer-id').on('select2:select', function(e) {
             customerId = $(this).val();
         });
+        
         $('#amount-paid').on('focusout', function(e) {
-            $('discount').triggerHandler('focusout');
+            $('#discount').triggerHandler('focusout');
             remaining = parseFloat($("#remaining-balance").val());
             if (isNaN(remaining)) {
                 remaining = 0;
             }
         });
-        $('#discount').on('focusout', function(e) {
-            let totalWithoutDiscount = $('#processing-total-price').text();
-            discount = parseFloat($(this).val()) || 0; // Ensure discount is a valid number
-            let totalWithDiscount = totalWithoutDiscount;
-
-            if (discountCalculationMethod == 1) { 
-                discount = (discount * totalWithoutDiscount) / 100;
-                totalWithDiscount = totalWithoutDiscount - discount;
-            } else if (discountCalculationMethod == 2) { 
-                // Method 2: Discount by fixed value
-                totalWithDiscount = totalWithoutDiscount - discount;
-            }
-
-            // Ensure totalWithDiscount is not negative
-            totalWithDiscount = Math.max(0, totalWithDiscount);
-
-            $('#processing-total-price-after-discount').text(totalWithDiscount.toFixed(2)); // Format to 2 decimal places
-            $('#amount-paid').triggerHandler('input');
+        
+        $('#another-product').on('click', function(e) {
+            const productId = Date.now();
+            const defaultPrice = 0;
+            
+            // Add to selectedProducts map
+            selectedProducts.set(productId, {
+                name: 'PR' + productId,
+                price: defaultPrice,
+                quantity: 1
+            });
+            
+            updateSelectedProductsTable();
         });
+
+        // Global functions to handle quantity and price updates
+        window.updateQuantity = function(productId, amount) {
+            if (selectedProducts.has(productId)) {
+                const currentQuantity = selectedProducts.get(productId).quantity;
+                const newQuantity = Math.max(currentQuantity + amount, 1);
+                selectedProducts.set(productId, {
+                    ...selectedProducts.get(productId),
+                    quantity: newQuantity
+                });
+                updateSelectedProductsTable();
+            }
+        };
+
+        window.updatePrice = function(productId, newPrice) {
+            if (selectedProducts.has(productId)) {
+                selectedProducts.set(productId, {
+                    ...selectedProducts.get(productId),
+                    price: parseFloat(newPrice) || 0
+                });
+                updateSelectedProductsTable();
+            }
+        };
+
+        window.deleteRow = function(productId) {
+            selectedProducts.delete(productId);
+            updateSelectedProductsTable();
+        };
+
+
+        function updateSelectedProductsTable() {
+            $('.products-selected').empty();
+
+            let totalQuantity = 0;
+            let totalPrice = 0;
+
+            selectedProducts.forEach(function(product, productId) {
+                const subtotal = product.price * product.quantity;
+                totalQuantity += product.quantity;
+                totalPrice += subtotal;
+
+                const rowHtml = `<tr data-product-id="${productId}">
+                            <td>${product.name}</td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-danger" onclick="updateQuantity(${productId}, -1)">-</button>
+                                <span class="quantity" data-product-id="${productId}">${product.quantity}</span>
+                                <button class="btn btn-sm btn-outline-success" onclick="updateQuantity(${productId}, 1)">+</button>
+                            </td>
+                            <td width="25%">
+                                <input type="number" class="form-control price-input" value="${product.price}" step="0.01" data-product-id="${productId}" onfocusout="updatePrice(${productId}, this.value)" onchange="updatePrice(${productId}, this.value)">
+                            </td>
+                            <td class="subtotal-cell">${subtotal.toFixed(2)}</td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-danger" onclick="deleteRow(${productId})">
+                                    <i class="fa fa-trash"></i>
+                                </button>
+                            </td>
+                        </tr>`;
+                $('.products-selected').append(rowHtml);
+            });
+
+            // Update the total quantity and total price in the Processing Sales card
+            $('#processing-total-quantity').text(totalQuantity);
+            $('#processing-total-price').text(totalPrice.toFixed(2));
+            $('#discount').triggerHandler('focusout');
+        }
 
 
 

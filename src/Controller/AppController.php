@@ -18,6 +18,7 @@ namespace App\Controller;
 
 use Cake\Controller\Controller;
 use Cake\Core\Configure;
+use Cake\Http\Exception\NotFoundException;
 use Cake\I18n\I18n;
 
 /**
@@ -52,14 +53,21 @@ class AppController extends Controller
         $this->loadComponent('Stats');
         $this->viewBuilder()->setHelpers(['DataTableView', 'Math']);
         $this->loadComponent('Authentication.Authentication');
+        $this->Authentication->addUnauthenticatedActions(['register', 'switchLanguageAjax', 'login']);
+
         $this->AuthenticatedUserid = $this->request->getAttribute('identity')->id ?? null;
         $settingsFile = CONFIG . 'settings.json';
-
-        if (!file_exists($settingsFile)) {
-            throw new NotFoundException(__('Settings file not found.'));
+            if (!file_exists($settingsFile)) {
+                throw new NotFoundException(__('Settings file not found.'));
+            }
+            $defaultSettings = json_decode(file_get_contents($settingsFile), true);
+        $this->Settings = $defaultSettings;
+        if ($this->AuthenticatedUserid) {
+            
+            $this->loadComponent('StoreSettings');
+            $this->Settings = $this->StoreSettings->getAll();
         }
-        $settings = json_decode(file_get_contents($settingsFile), true);
-        $this->Settings = $settings;
+        $this->set('settings', $this->Settings);
         $chosenLanguage = $this->getRequest()->getQuery('lan');
             if (empty($chosenLanguage)){
                 $chosenLanguage = $this->getRequest()->getSession()->read('chosen-language');
@@ -71,7 +79,6 @@ class AppController extends Controller
                 I18n::setLocale($chosenLanguage);
             }
             $this->set('chosenLanguage', $chosenLanguage);
-            $this->set('settings', $settings);
         // $this->loadComponent('RequestHandler');
         // $this->loadComponent('Csrf');
 
@@ -89,7 +96,19 @@ class AppController extends Controller
     // actions public, skipping the authentication check
     $this->Authentication->addUnauthenticatedActions([]);
     $authenticatedUserid = $this->request->getAttribute('identity')->id ?? null;
-        $this->set(compact('authenticatedUserid'));
+    $userStores = [];
+    if ($authenticatedUserid !== null) {
+        $userStores = $this->fetchTable('Stores')
+            ->find('all')
+            ->where(['user_id' => $authenticatedUserid])
+            ->toArray();
+    }
+    $selectedStoreId = $this->getRequest()->getSession()->read('store_id');
+    if ($selectedStoreId) {
+        $store = $this->fetchTable('Stores')->get($selectedStoreId);
+        $this->set('currentStore', $store);
+    }
+    $this->set(compact('authenticatedUserid', 'userStores'));
 }
 
     public function beforeRender(\Cake\Event\EventInterface $event)
@@ -114,5 +133,7 @@ public function switchLanguageAjax($chosenLanguage)
     echo json_encode($response);
     exit();
 }
+
+
 
 }

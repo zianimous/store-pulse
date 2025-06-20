@@ -29,6 +29,7 @@ class CreateProductsOrdersTable extends AbstractMigration
                 FOREIGN KEY (order_id) REFERENCES orders(id),
                 FOREIGN KEY (product_id) REFERENCES products(id)
             );
+            ALTER TABLE products_orders ENGINE = InnoDB;
         ");
     }
 }

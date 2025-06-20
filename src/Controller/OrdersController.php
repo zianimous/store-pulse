@@ -20,6 +20,7 @@ class OrdersController extends AppController
     public function index($id = null)
     {
         $columns = $this->DataTableUtility->getTableColumns('Orders');
+
         unset($columns[3]);
         if ($id == 1) {
             unset($columns[1]);
@@ -27,12 +28,16 @@ class OrdersController extends AppController
             unset($columns[2]);
         }
         $columns = array_values($columns);
-        $columns = array_slice($columns, 0, count($columns) - 4);
+        $statusColumn = $columns[14];
+        $columns = array_slice($columns, 0, count($columns) - 6);
+        $columns[9] = $statusColumn;
+        $orderStatuses = $this->Orders->OrderStatuses->find('list');
         $associatedDatas = [
             'customer_id' => $this->Orders->Customers->find('list'),
-            'supplier_id' => $this->Orders->Suppliers->find('list')
+            'supplier_id' => $this->Orders->Suppliers->find('list'),
+            'order_status_id' => $orderStatuses
         ];
-        $this->set(compact('columns', 'associatedDatas'));
+        $this->set(compact('columns', 'associatedDatas', 'orderStatuses'));
     }
 
     /**
@@ -226,4 +231,53 @@ class OrdersController extends AppController
         }
         $this->set(compact('journal', 'selectedDate'));
     }
+
+    public function changeStatus()
+    {
+        $this->request->allowMethod(['post']); // Only allow POST requests
+        $this->autoRender = false; // No view file needed
+
+        $selectedOrders = $this->request->getData('selectedOrders');
+        $statusId = (int) $this->request->getData('statusId');
+
+        if (empty($selectedOrders) || empty($statusId)) {
+            return $this->response->withType('application/json')
+                ->withStringBody(json_encode([
+                    'status' => 'error',
+                    'message' => __('Invalid request. Please select orders and a status.')
+                ]));
+        }
+
+
+        try {
+            // Update order statuses in bulk
+
+            if ($selectedOrders[0] == 'on') {
+                $this->Orders->updateAll(
+                    ['order_status_id' => $statusId], 
+                    ['1 = 1']
+                );
+    
+            }else {
+                $this->Orders->updateAll(
+                    ['order_status_id' => $statusId], // Fields to update
+                    ['id IN' => $selectedOrders] // Condition: update only selected orders
+                );
+            }
+            
+
+            return $this->response->withType('application/json')
+                ->withStringBody(json_encode([
+                    'status' => 'success',
+                    'message' => __('Order statuses updated successfully.')
+                ]));
+        } catch (\Exception $e) {
+            return $this->response->withType('application/json')
+                ->withStringBody(json_encode([
+                    'status' => 'error',
+                    'message' => __('An error occurred while updating order statuses.')
+                ]));
+        }
+    }
+
 }

@@ -836,3 +836,216 @@ msgstr "في انتظار الدفع"
 
 msgid "Partially Shipped"
 msgstr "تم شحن جزئي"
+
+msgid "Order_status"
+msgstr "حالة الطلب"
+
+msgid "Change Status"
+msgstr "تغيير الحالة"
+
+msgid "No Order Selected"
+msgstr "لم يتم اختيار أي طلب"
+
+msgid "Please select at least one order to change the status."
+msgstr "يرجى تحديد طلب واحد على الأقل لتغيير الحالة."
+
+msgid "Error"
+msgstr "خطأ"
+
+msgid "No statuses available. Please check system settings."
+msgstr "لا توجد حالات متاحة. يرجى التحقق من إعدادات النظام."
+
+msgid "Change Order Status"
+msgstr "تغيير حالة الطلب"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Status Updated"
+msgstr "تم تحديث الحالة"
+
+msgid "The order status has been successfully updated."
+msgstr "تم تحديث حالة الطلب بنجاح."
+
+msgid "An error occurred while updating the status."
+msgstr "حدث خطأ أثناء تحديث الحالة."
+msgid "Add Order Address"
+msgstr "إضافة عنوان الطلب"
+
+msgid "Select a customer"
+msgstr "اختر عميلاً"
+
+msgid "Select a supplier"
+msgstr "اختر مورداً"
+
+msgid "Select a country"
+msgstr "اختر دولة"
+
+msgid "Country"
+msgstr "الدولة"
+
+msgid "Street"
+msgstr "الحي"
+
+msgid "Zipcode"
+msgstr "الرمز البريدي"
+
+msgid "State/Province"
+msgstr "الولاية / المقاطعة"
+
+msgid "Select a state..."
+msgstr "اختر ولاية..."
+
+msgid "Enter manually..."
+msgstr "إدخال يدوي..."
+
+msgid "Enter state manually"
+msgstr "أدخل الولاية يدويًا"
+
+msgid "City"
+msgstr "المدينة"
+
+msgid "Select a city..."
+msgstr "اختر مدينة..."
+
+msgid "Enter city manually"
+msgstr "أدخل المدينة يدويًا"
+
+msgid "Set as default address"
+msgstr "تعيين كعنوان أساسي"
+
+msgid "Submit"
+msgstr "إرسال"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Choose Your Store Type"
+msgstr "اختر نوع متجرك"
+
+msgid "In-App Store Management"
+msgstr "إدارة المتجر داخل التطبيق"
+
+msgid "Manage your business inside the app without an online storefront."
+msgstr "قم بإدارة عملك داخل التطبيق دون الحاجة إلى متجر إلكتروني."
+
+msgid "E-Commerce Store"
+msgstr "متجر إلكتروني"
+
+msgid "Sell your products online and manage your shop from anywhere."
+msgstr "قم ببيع منتجاتك عبر الإنترنت وإدارة متجرك من أي مكان."
+
+msgid "In App Store"
+msgstr "متجر داخل التطبيق"
+
+msgid "E-commerce Store"
+msgstr "متجر إلكتروني"
+
+// resources/locales/ar/default.po
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Register"
+msgstr "تسجيل"
+
+msgid "Register"
+msgstr "تسجيل"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Back to login"
+msgstr "العودة إلى تسجيل الدخول"
+
+msgid "Create Your Store"
+msgstr "أنشئ متجرك"
+
+msgid "Step 1: Store Information"
+msgstr "الخطوة 1: معلومات المتجر"
+
+msgid "Store Name"
+msgstr "اسم المتجر"
+
+msgid "Enter the name of your store"
+msgstr "أدخل اسم المتجر"
+
+msgid "Store Description"
+msgstr "وصف المتجر"
+
+msgid "Provide a brief description of your store"
+msgstr "قدم وصفًا مختصرًا لمتجرك"
+
+msgid "Store Slug (used in URLs)"
+msgstr "الرابط المختصر للمتجر (يستخدم في الروابط)"
+
+msgid "Enter a unique slug for your store"
+msgstr "أدخل رابطًا مختصرًا فريدًا لمتجرك"
+
+msgid "Step 2: Customize Your Store"
+msgstr "الخطوة 2: تخصيص المتجر"
+
+msgid "Store Logo URL"
+msgstr "رابط شعار المتجر"
+
+msgid "Enter the logo URL or upload an image"
+msgstr "أدخل رابط الشعار أو قم بتحميل صورة"
+
+msgid "Primary Theme Color"
+msgstr "اللون الرئيسي للمتجر"
+
+msgid "Step 3: Final Settings"
+msgstr "الخطوة 3: الإعدادات النهائية"
+
+msgid "Currency"
+msgstr "العملة"
+
+msgid "Enter the currency for your store"
+msgstr "أدخل عملة المتجر"
+
+msgid "Timezone"
+msgstr "المنطقة الزمنية"
+
+msgid "Select your store's timezone"
+msgstr "اختر المنطقة الزمنية لمتجرك"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Please pick a store"
+msgstr "يرجى اختيار متجر"
+
+msgid "Click to switch to this store"
+msgstr "انقر للتبديل إلى هذا المتجر"
+
+msgid "Ready to Leave?"
+msgstr "هل أنت مستعد للمغادرة؟"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Select \"Logout\" below if you are ready to end your current session."
+msgstr "اختر \"تسجيل الخروج\" أدناه إذا كنت مستعدًا لإنهاء الجلسة الحالية."
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Logout"
+msgstr "تسجيل الخروج"

@@ -58,6 +58,10 @@ return function (RouteBuilder $routes): void {
         $builder->connect('/', ['controller' => 'Dashboard', 'action' => 'index']);
         $builder->connect('/products/ajaxData', ['controller' => 'Products', 'action' => 'ajaxData']);
         $builder->connect('/customers/ajaxData', ['controller' => 'Customers', 'action' => 'ajaxData']);
+        $builder->connect('/addresses/get-city-state/:countryCode', ['controller' => 'Addresses', 'action' => 'getCityState'])
+       ->setPatterns(['countryCode' => '[A-Za-z]{2}']) // Optional: to allow only 2-letter country codes
+       ->setPass(['countryCode']);
+   
 
         $builder->connect('/:controller/:action/*', [], ['_locale' => '[a-z]{2}']);
 

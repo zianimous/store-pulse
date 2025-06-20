@@ -340,3 +340,48 @@ input[type='color'] {
 .side-top-logo {
     filter: invert(1) grayscale(100%) brightness(100%);
 }
+
+/* Modal background transparent */
+.modal.fade .modal-dialog {
+    /* background-color: rgba(0, 0, 0, 0.3);  */
+    border: none;
+    box-shadow: none;
+}
+
+/* Hide default modal box look */
+.transparent-modal-content {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* Store cards */
+.store-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    width: 250px;
+    height: 220px;
+    padding: 1.5rem;
+    width: 250px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.store-card:hover {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    transform: scale(1.05);
+}
+
+.card {
+    border-radius: 1rem;
+    box-shadow: 0 0.125rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.store-card .checkmark {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    color: green;
+}

@@ -11,6 +11,7 @@ use Cake\ORM\Entity;
  * @property int $id
  * @property int|null $customer_id
  * @property int|null $supplier_id
+ * @property int|null $order_status_id
  * @property int|null $tax_id
  * @property int|null $order_type
  * @property \Cake\I18n\Date $order_date
@@ -41,6 +42,7 @@ class Order extends Entity
     protected array $_accessible = [
         'customer_id' => true,
         'supplier_id' => true,
+        'order_status_id' => true,
         'tax_id' => true,
         'order_type' => true,
         'order_date' => true,

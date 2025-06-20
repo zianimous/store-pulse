@@ -13,6 +13,7 @@ use Cake\Validation\Validator;
  *
  * @property \App\Model\Table\CustomersTable&\Cake\ORM\Association\BelongsTo $Customers
  * @property \App\Model\Table\SuppliersTable&\Cake\ORM\Association\BelongsTo $Suppliers
+ * @property \App\Model\Table\OrderStatusesTable&\Cake\ORM\Association\BelongsTo $OrderStatuses
  * @property \App\Model\Table\TaxesTable&\Cake\ORM\Association\BelongsTo $Taxes
  * @property \App\Model\Table\ProductsOrdersTable&\Cake\ORM\Association\HasMany $ProductsOrders
  * @property \App\Model\Table\ProductsTable&\Cake\ORM\Association\BelongsToMany $Products
@@ -56,6 +57,9 @@ class OrdersTable extends Table
         ]);
         $this->belongsTo('Taxes', [
             'foreignKey' => 'tax_id',
+        ]);
+        $this->belongsTo('OrderStatuses', [
+            'foreignKey' => 'order_status_id',
         ]);
         $this->belongsToMany('Products', [
             'foreignKey' => 'order_id',
