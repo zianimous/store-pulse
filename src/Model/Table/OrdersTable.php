@@ -147,9 +147,6 @@ class OrdersTable extends Table
         return $rules;
     }
 
-    function getLastOrders($count) {
-        return $this->find('all')->limit($count)->orderBy(['order_date' => 'DESC'])->toArray();
-    }
 
     
 }

@@ -58,6 +58,31 @@ class StoresTable extends Table
         $this->setPrimaryKey('id');
 
         $this->addBehavior('Timestamp');
+        $this->addBehavior('Josegonzalez/Upload.Upload', [
+            'logo' => [
+                'path' => 'img{DS}stores{DS}logos{DS}',
+                'fields' => [
+                    'dir' => 'logo_dir',
+                    'size' => 'logo_size',
+                    'type' => 'logo_type',
+                ],
+                'filesystem' => [
+                    'root' => WWW_ROOT
+                ]
+            ],
+            'cover' => [
+                'path' => 'img{DS}stores{DS}covers{DS}',
+                'fields' => [
+                    'dir' => 'cover_dir',
+                    'size' => 'cover_size',
+                    'type' => 'cover_type',
+                ],
+                'filesystem' => [
+                    'root' => WWW_ROOT
+                ]
+            ]
+        ]);
+
 
         $this->belongsTo('Users', [
             'foreignKey' => 'user_id',
@@ -130,14 +155,10 @@ class StoresTable extends Table
             ->allowEmptyString('description');
 
         $validator
-            ->scalar('logo_url')
-            ->maxLength('logo_url', 255)
-            ->allowEmptyString('logo_url');
+            ->allowEmptyFile('logo');
 
         $validator
-            ->scalar('cover_image_url')
-            ->maxLength('cover_image_url', 255)
-            ->allowEmptyFile('cover_image_url');
+            ->allowEmptyFile('cover');
 
         $validator
             ->scalar('primary_color')

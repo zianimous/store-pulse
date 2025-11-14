@@ -75,7 +75,7 @@ class FlashHelper extends Helper
         }
 
         $out = '';
-        foreach ($messages as $message) {
+        foreach  ($messages as $message) {
             $message = $options + $message;
             $out .= $this->_View->element($message['element'], $message);
         }

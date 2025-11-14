@@ -1,5 +1,5 @@
 {
-  "name": "yourname/gridify",
+  "name": "zianimous/gridify",
   "description": "A CakePHP plugin that simplifies DataTable setup and data retrieval.",
   "type": "cakephp-plugin",
   "autoload": {
@@ -13,8 +13,8 @@
   "license": "MIT",
   "authors": [
     {
-      "name": "Your Name",
-      "email": "you@example.com"
+      "name": "ZianiMous",
+      "email": "zianimpro@gmail.com"
     }
   ]
 }

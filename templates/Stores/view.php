@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @var \App\View\AppView $this
  * @var \App\Model\Entity\Store $store
@@ -8,15 +9,22 @@
 <div class="container mt-4">
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h2 class="mb-0"><?= h($store->name) ?></h2>
-        <div>
-            <?= $this->Html->link(__('Edit'), ['action' => 'edit', $store->id], ['class' => 'btn btn-outline-primary me-2']) ?>
-            <?= $this->Html->link(__('Settings'), ['action' => 'settings', $store->id], ['class' => 'btn btn-outline-secondary me-2']) ?>
+        <div class="d-flex align-items-center">
+            
+            <?= $this->Html->link(__('Edit'), ['action' => 'edit', $store->id], ['class' => 'btn btn-outline-primary me-2 mr-1']) ?>
+            <?= $this->Html->link(__('Settings'), ['action' => 'settings', $store->id], ['class' => 'btn btn-outline-secondary me-2 mr-1']) ?>
+            <?= $this->Html->link(
+                __('View Public Store'),
+                ['controller' => 'Stores', 'action' => 'publicView', $store->id],
+                ['class' => 'btn btn-outline-success me-2 mr-1', 'target' => '_blank']
+            ) ?>
             <?= $this->Form->postLink(__('Delete'), ['action' => 'delete', $store->id], [
                 'confirm' => __('Are you sure you want to delete # {0}?', $store->name),
-                'class' => 'btn btn-outline-danger'
+                'class' => 'btn btn-outline-danger '
             ]) ?>
         </div>
     </div>
+
 
     <div class="card shadow-sm mb-4">
         <div class="card-body">
@@ -34,7 +42,7 @@
                     <p><strong><?= __('Modified') ?>:</strong> <?= h($store->modified) ?></p>
                 </div>
                 <div class="col-md-6">
-                    <p><strong><?= __('Primary Color') ?>:</strong> 
+                    <p><strong><?= __('Primary Color') ?>:</strong>
                         <span class="badge rounded-pill text-bg-light" style="background-color: <?= h($store->primary_color) ?>;">
                             <?= h($store->primary_color) ?>
                         </span>

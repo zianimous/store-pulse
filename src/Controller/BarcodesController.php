@@ -138,7 +138,7 @@ class BarcodesController extends AppController
             if (!$product) {
                 $results['errors']++;
                 $results['error_details'][] = [
-                    'barcode' => $barcodeData['barcode_value'],
+                    'barcode' => $barcodeData['barcode'] ?? null,
                     'error' => 'Product not found'
                 ];
                 continue;
@@ -161,12 +161,11 @@ class BarcodesController extends AppController
             }
         }
 
-        dd($results);
-
-        $this->set([
-            'success' => true,
-            'results' => $results,
-            '_serialize' => ['success', 'results']
-        ]);
+        $this->response = $this->response->withType('application/json')
+            ->withStringBody(json_encode([
+                'success' => true,
+                'results' => $results
+            ]));
+        return $this->response;
     }
 }

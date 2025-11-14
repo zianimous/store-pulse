@@ -36,16 +36,16 @@ class PosController extends AppController
      */
     public function index()
     {
-        $this->ProductCategories = $this->fetchTable('ProductCategories');
-        $this->ProductBrands = $this->fetchTable('ProductBrands');
-        $this->Products = $this->fetchTable('Products');
-        $this->Customers = $this->fetchTable('Customers');
+        $productCategoriesTable = $this->fetchTable('ProductCategories');
+        $productBrandsTable = $this->fetchTable('ProductBrands');
+        $productsTable = $this->fetchTable('Products');
+        $customersTable = $this->fetchTable('Customers');
         $this->viewBuilder()->setLayout('pos');
-        $categories = $this->ProductCategories->find('list', limit: 200)->all();
-        $brands = $this->ProductBrands->find('list', limit: 200)->all();
-        $products = $this->Products->find('all', limit: 20)->toArray();
-        $customers = $this->Customers->find('list', limit: 200)->toArray();
-        $productsList = $this->Products->getProductsListWithBrandsAndModelAndCatgories();
+        $categories = $productCategoriesTable->find('list', limit: 200)->all();
+        $brands = $productBrandsTable->find('list', limit: 200)->all();
+        $products = $productsTable->find('all', limit: 20)->toArray();
+        $customers = $customersTable->find('list', limit: 200)->toArray();
+        $productsList = $productsTable->getProductsListWithBrandsAndModelAndCatgories();
         $this->set(compact('brands', 'categories', 'products', 'productsList', 'customers'));
     }
 
@@ -127,10 +127,10 @@ class PosController extends AppController
     public function processSaleAjax()
     {
         $this->autoRender = false;
-        $this->Orders = $this->fetchTable('Orders');
-        $this->ProductsOrders = $this->fetchTable('ProductsOrders');
-        $this->Products = $this->fetchTable('Products');
-        $newOrder = $this->Orders->newEmptyEntity();
+        $ordersTable = $this->fetchTable('Orders');
+        $productsOrdersTable = $this->fetchTable('ProductsOrders');
+        $productsTable = $this->fetchTable('Products');
+        $newOrder = $ordersTable->newEmptyEntity();
         $sales = $this->getRequest()->getData('selectedProducts');
         $customerId = $this->getRequest()->getData('customerId');
         $remaining = $this->getRequest()->getData('remaining');
@@ -151,12 +151,12 @@ class PosController extends AppController
         $savingResult = [
             'passed' => false
         ];
-        $result = $this->Orders->save($newOrder);
+        $result = $ordersTable->save($newOrder);
         if ($result) {
             $saved = 0;
             foreach ($sales as $sale) {
-                $newOrderProduct = $this->ProductsOrders->newEmptyEntity();
-                $product = $this->Products->get($sale['productId']);
+                $newOrderProduct = $productsOrdersTable->newEmptyEntity();
+                $product = $productsTable->get($sale['productId']);
                 $newOrderProduct->order_id = $result->id;
                 $newOrderProduct->product_id = $sale['productId'];
                 $newOrderProduct->quantity = floatval($sale['quantity']);
@@ -165,9 +165,9 @@ class PosController extends AppController
                 $newOrderProduct->tva = 0;
                 $newOrderProduct->ht = floatval($sale['price']) * floatval($sale['quantity']);
                 $newOrderProduct->ttc = floatval($sale['price']) * floatval($sale['quantity']);
-                if ($this->ProductsOrders->save($newOrderProduct)) {
+                if ($productsOrdersTable->save($newOrderProduct)) {
                     $product->quantity -= floatval($sale['quantity']);
-                    $this->Products->save($product);
+                    $productsTable->save($product);
                     $saved++;
                 }
             }
@@ -189,9 +189,9 @@ class PosController extends AppController
     {
         $this->viewBuilder()->disableAutoLayout();
         $this->autoRender = false;
-        $this->Orders = $this->fetchTable('Orders');
+        $ordersTable = $this->fetchTable('Orders');
 
-        $order = $this->Orders->get($orderId, [
+        $order = $ordersTable->get($orderId, [
             'contain' => ['ProductsOrders', 'ProductsOrders.Products', 'Customers']
         ]);
 
@@ -212,7 +212,7 @@ class PosController extends AppController
     {
         $companyName = Configure::read('AppSettings.companyName');
         $currency = Configure::read('AppSettings.currency');
-        $customerName = !empty($order->customer) ?? '';
+        $customerName = (!empty($order->customer) && !empty($order->customer->name)) ? $order->customer->name : '';
         $html = '
         <html>
         <head>

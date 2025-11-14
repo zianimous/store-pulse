@@ -36,9 +36,9 @@ class ProductsController extends AppController
         $columns = array_values($columns);
         $columns = array_slice($columns, 0, count($columns) - 2);
         $associatedDatas = [
-            'brand_id' => $this->Products->ProductBrands->find('list'),
-            'category_id' => $this->Products->ProductCategories->find('list'),
-            'model_id' => $this->Products->ProductModels->find('list'),
+            'brand_id' => $this->Products->ProductBrands->find('list')->where(['store_id' => $this->SelectedStoreId ]),
+            'category_id' => $this->Products->ProductCategories->find('list')->where(['store_id' => $this->SelectedStoreId ]),
+            'model_id' => $this->Products->ProductModels->find('list')->where(['store_id' => $this->SelectedStoreId ]),
         ];
         $this->set(compact('columns', 'associatedDatas'));
     }
@@ -145,7 +145,7 @@ class ProductsController extends AppController
         $filters = $this->request->getQuery();
     
         // Start the query
-        $query = $this->Products->find('all')->contain(['ProductModels', 'ProductCategories', 'ProductBrands']);
+        $query = $this->Products->find('all')->where(['Products.store_id' => $this->SelectedStoreId ])->contain(['ProductModels', 'ProductCategories', 'ProductBrands']);
     
         // Apply filters dynamically
         if (!empty($filters['category'])) {

@@ -70,6 +70,7 @@ class TaxesTable extends Table
 
     function getTaxesList() {
         $taxesList = $this->find('all')->toArray();
+        $newTaxesList = [];
         foreach ($taxesList as $tax) {
             $newTaxesList[$tax->id] = $tax->rate; 
         }

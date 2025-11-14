@@ -21,11 +21,11 @@ class DashboardController extends AppController
         $productsTable = $this->fetchTable('Products');
         $productsOrdersTable = $this->fetchTable('ProductsOrders');
         $ordersTable = $this->fetchTable('Orders');
-        $stockValue = $productsTable->getStockValue();
-        $totalSales = $productsOrdersTable->getTotalSalesAndTurnover();
+        $stockValue = $this->Stats->getStockValue($productsTable);
+        $totalSales = $this->Stats->getTotalSalesAndTurnover($productsOrdersTable);
         $earningsData = $this->Stats->generateEarningsOverview(date('M'));
         $revenueSources = $this->Stats->generateRevenueSources();
-        $lastOrders = $ordersTable->getLastOrders(5);
+        $lastOrders = $this->Stats->getLastOrders($ordersTable, 5);
         $revenueSourcesColors = $this->generateRandomColors(count($revenueSources));
         $bestSellingItems = $this->Stats->generateBestSellingProducts(5);
         

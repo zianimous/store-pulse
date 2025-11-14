@@ -13,4 +13,6 @@ return [
     ],
     'Cake/Localized' => [],
     'Josegonzalez/Upload' => [],
+    'TableEase' => [],
+    'Gridify' => [],
 ];

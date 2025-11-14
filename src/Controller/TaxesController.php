@@ -17,8 +17,8 @@ class TaxesController extends AppController
      */
     public function index()
     {
-        $columns = $this->DataTableUtility->getTableColumns('taxes');
-        $columns = array_slice($columns, 0, count($columns) - 2);
+        $this->loadComponent('Gridify.Gridify');
+        $columns = $this->Gridify->getTableColumns('Taxes');
         $associatedDatas = [
         ];
         $this->set(compact('columns', 'associatedDatas'));

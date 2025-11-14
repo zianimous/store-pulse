@@ -13,8 +13,14 @@ use Cake\ORM\Entity;
  * @property string $name
  * @property string $slug
  * @property string|null $description
- * @property string|null $logo_url
- * @property string|null $cover_image_url
+ * @property string|null $logo
+ * @property string|null $logo_dir
+ * @property int|null $logo_size
+ * @property string|null $logo_type
+ * @property string|null $cover
+ * @property string|null $cover_dir
+ * @property int|null $cover_size
+ * @property string|null $cover_type
  * @property string|null $primary_color
  * @property string|null $currency
  * @property string|null $custom_domain
@@ -42,10 +48,6 @@ class Store extends Entity
     /**
      * Fields that can be mass assigned using newEntity() or patchEntity().
      *
-     * Note that when '*' is set to true, this allows all unspecified fields to
-     * be mass assigned. For security purposes, it is advised to set '*' to false
-     * (or remove it), and explicitly make individual fields accessible as needed.
-     *
      * @var array<string, bool>
      */
     protected array $_accessible = [
@@ -53,8 +55,14 @@ class Store extends Entity
         'name' => true,
         'slug' => true,
         'description' => true,
-        'logo_url' => true,
-        'cover_image_url' => true,
+        'logo' => true,
+        'logo_dir' => true,
+        'logo_size' => true,
+        'logo_type' => true,
+        'cover' => true,
+        'cover_dir' => true,
+        'cover_size' => true,
+        'cover_type' => true,
         'primary_color' => true,
         'currency' => true,
         'custom_domain' => true,

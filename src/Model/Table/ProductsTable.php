@@ -164,21 +164,6 @@ class ProductsTable extends Table
         return $rules;
     }
 
-    function getStockValue() {
-        $stockValue = [
-            'totalPrices' => 0,
-            'totalQuantities' => 0,
-        ];
-        $products = $this->find('all')->select(['quantity', 'last_buy_price', 'pmp'])->toArray();
-        foreach ($products as $product) {
-            $stockValue['totalPrices'] += floatval($product->quantity) * floatval(
-                !empty($product->pmp) ? $product->pmp : $product->last_buy_price
-            );
-            $stockValue['totalQuantities'] += floatval($product->quantity);
-        }
-        return $stockValue;
-    }
-
     function getProductsListWithBrandsAndModelAndCatgories() {
         $products = $this->find('all')->contain(['ProductBrands', 'ProductCategories'])->toArray();
         $productsList = [];

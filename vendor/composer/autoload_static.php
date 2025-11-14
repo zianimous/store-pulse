@@ -53,6 +53,8 @@ class ComposerStaticInit5f7df8e10355447567018e18a61081a6
         array (
             'Twig\\Extra\\Markdown\\' => 20,
             'Twig\\' => 5,
+            'TableEase\\Test\\' => 15,
+            'TableEase\\' => 10,
         ),
         'S' => 
         array (
@@ -120,6 +122,11 @@ class ComposerStaticInit5f7df8e10355447567018e18a61081a6
         'I' => 
         array (
             'Interop\\Container\\' => 18,
+        ),
+        'G' => 
+        array (
+            'Gridify\\Test\\' => 13,
+            'Gridify\\' => 8,
         ),
         'D' => 
         array (
@@ -191,6 +198,14 @@ class ComposerStaticInit5f7df8e10355447567018e18a61081a6
         'Twig\\' => 
         array (
             0 => __DIR__ . '/..' . '/twig/twig/src',
+        ),
+        'TableEase\\Test\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/plugins/TableEase/tests',
+        ),
+        'TableEase\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/plugins/TableEase/src',
         ),
         'Symfony\\Polyfill\\Php81\\' => 
         array (
@@ -377,6 +392,14 @@ class ComposerStaticInit5f7df8e10355447567018e18a61081a6
         'Interop\\Container\\' => 
         array (
             0 => __DIR__ . '/..' . '/container-interop/container-interop/src/Interop/Container',
+        ),
+        'Gridify\\Test\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/plugins/Gridify/tests',
+        ),
+        'Gridify\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/plugins/Gridify/src',
         ),
         'Doctrine\\SqlFormatter\\' => 
         array (

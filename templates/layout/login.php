@@ -78,14 +78,25 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <?= $this->fetch('content') ?>
         </div>
     </div>
-
+    <br><br>
     <div class="text-success">
                 <hr>
             </div>
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
-                    <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; Your Website 2021</span>
+                    <div class="row text-center my-auto">
+                        <div class="col-md-6">
+                            <div class="copyright">
+                                <span><?= __('Copyright') ?> &copy; ZianiMous 2024</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="copyright">
+                                <p><strong><?= __('Contact Us') ?>:</strong></p>
+                                <p><?= __('Email') ?>: <a href="mailto:zianimpro@gmail.com">zianimpro@gmail.com</a></p>
+                                <p><?= __('Phone') ?>: <a href="tel:+213673001563">06 73 00 15 63</a>, <a href="tel:+213673001563">+0 987 654 321</a></p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </footer>

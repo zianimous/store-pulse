@@ -34,6 +34,8 @@ class AppController extends Controller
     public $ChosenLanguage;
     public $Settings;
     public $AuthenticatedUserid;
+    public $SelectedStoreId;
+    public $CurrentStore;
     /**
      * Initialization hook method.
      *
@@ -104,9 +106,10 @@ class AppController extends Controller
             ->toArray();
     }
     $selectedStoreId = $this->getRequest()->getSession()->read('store_id');
+    $this->SelectedStoreId = $selectedStoreId;
     if ($selectedStoreId) {
-        $store = $this->fetchTable('Stores')->get($selectedStoreId);
-        $this->set('currentStore', $store);
+        $this->CurrentStore = $this->fetchTable('Stores')->get($selectedStoreId);
+        $this->set('currentStore', $this->CurrentStore);
     }
     $this->set(compact('authenticatedUserid', 'userStores'));
 }

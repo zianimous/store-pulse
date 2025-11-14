@@ -2,9 +2,11 @@
 /**
  * @var \App\View\AppView $this
  */
-?>
-<?php
-    echo $this->element('index-table', [
-        'entityName' => 'Tax'
-    ]);
+
+echo $this->element('Gridify.gridify-table', [
+    'columns' => $columns,
+    'entityName' => 'Tax', // or your entity
+    'associatedDatas' => $associatedDatas ?? []
+]);
+
 ?>

@@ -169,6 +169,37 @@ class StoreSettingsTable extends Table
             ->decimal('max_discount_percentage')
             ->allowEmptyString('max_discount_percentage');
 
+        // Theme fields
+        $validator
+            ->scalar('theme')
+            ->maxLength('theme', 100)
+            ->allowEmptyString('theme');
+
+        $validator
+            ->scalar('theme_primary_color')
+            ->maxLength('theme_primary_color', 20)
+            ->allowEmptyString('theme_primary_color');
+
+        $validator
+            ->scalar('theme_secondary_color')
+            ->maxLength('theme_secondary_color', 20)
+            ->allowEmptyString('theme_secondary_color');
+
+        $validator
+            ->scalar('theme_background_color')
+            ->maxLength('theme_background_color', 20)
+            ->allowEmptyString('theme_background_color');
+
+        $validator
+            ->scalar('theme_text_color')
+            ->maxLength('theme_text_color', 20)
+            ->allowEmptyString('theme_text_color');
+
+        $validator
+            ->scalar('theme_button_color')
+            ->maxLength('theme_button_color', 20)
+            ->allowEmptyString('theme_button_color');
+
         return $validator;
     }
 }

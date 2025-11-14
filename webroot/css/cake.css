@@ -385,3 +385,18 @@ input[type='color'] {
     font-size: 20px;
     color: green;
 }
+
+.custom-flash {
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  color: #fff;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.custom-flash.success { background-color: #28a745; }
+.custom-flash.error { background-color: #dc3545; }
+.custom-flash.warning { background-color: #ffc107; color: #222; }
+.custom-flash.info { background-color: #17a2b8; }

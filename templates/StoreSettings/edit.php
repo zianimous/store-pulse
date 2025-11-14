@@ -26,6 +26,12 @@
                     echo $this->Form->control('currency');
                     echo $this->Form->control('contact_email');
                     echo $this->Form->control('slogan');
+                    echo $this->Form->control('theme', ['type' => 'select', 'options' => ['default' => 'Default', 'minimal' => 'Minimal', 'bold' => 'Bold'], 'empty' => 'Select theme']);
+                    echo $this->Form->control('theme_primary_color', ['type' => 'color', 'label' => 'Primary color']);
+                    echo $this->Form->control('theme_secondary_color', ['type' => 'color', 'label' => 'Secondary color']);
+                    echo $this->Form->control('theme_background_color', ['type' => 'color', 'label' => 'Background color']);
+                    echo $this->Form->control('theme_text_color', ['type' => 'color', 'label' => 'Text color']);
+                    echo $this->Form->control('theme_button_color', ['type' => 'color', 'label' => 'Button color']);
                     echo $this->Form->control('name_in_header');
                     echo $this->Form->control('company_name');
                     echo $this->Form->control('company_logo');
